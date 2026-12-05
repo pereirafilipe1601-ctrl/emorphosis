@@ -7,6 +7,32 @@ Mantido separado do [GEMINI.md](./GEMINI.md) para respeitar o limite de `24.000`
 
 ---
 
+## [2026-12-05] — Motor de Metamorfose V5 no Chat Mutante (Aliados de Combate, 4 Bosses com Mecânicas Únicas e Cenário Dinâmico)
+**Responsável:** Equipe Emorphosis (+ Antigravity)
+**Arquivos principais:** `api/official_game.php`, `assets/js/official-game.js`, `assets/js/auth-user.js`, `scripts/build_marcas.py`, `sw.js`, `index.html`, `m4rcas.html`
+
+### O que mudou
+- **Companheiros Aliados com Combate Real (`assets/js/official-game.js` + `api/official_game.php`):**
+  - `companion_crow` (**🐦‍⬛ Corvo Aliado**): máquina de estados ativa (`orbit → dive → return`) que mergulha em rasante destruindo sentinelas e barreiras, causando dano (inclusive perfurando escudo) no Boss e coletando itens aéreos.
+  - `companion_drone` (**🛸 Drone Aliado**): mira com feixe laser, dispara rajadas de plasma em inimigos/barreiras/boss e **intercepta projéteis inimigos** no ar.
+  - `companion_hound` (**🐺 Lobo/Fera de Rua Aliado**): corre no asfalto, salta fendas automaticamente e dá investidas rasgando inimigos e barreiras terrestres.
+- **4 Arquétipos de Boss com Mecânicas Únicas + Sistema Global de ⚡ PARRY:**
+  - `boss_on` (**👑 Arquiteto Cinza**): **Escudo de Frequência** (quebrado com stomp ou refletindo o orbe dourado com `⚡ GOLPE` para 2x dano atordoado) + ondas sísmicas rasteiras + reativação na Fase 2.
+  - `boss_inferno` (**🔥👑 Colosso Infernal**): bolas de fogo parabólicas que criam **poças de lava** no asfalto + chuva de meteoros telegrafada na Fase 2.
+  - `boss_glitch` (**👾👑 Vírus Glitch**): **teleporte** entre faixas + **clones holográficos** (acertar o núcleo real estilhaça os clones e atordoa o Boss).
+  - `boss_titan` (**🤖👑 Mecha Titan**): **canhão laser de tela inteira** alternando faixa ALTA (`↓ SLIDE`) e BAIXA (`↑ PULO`) + drones de escolta.
+- **Mutações Reais de Cenário & Novos Poderes:**
+  - `buildings_fire_on` (**🔥 Prédios em Chamas**): labaredas animadas em 3 camadas nos telhados e janelas dos prédios dos fundos sincronizadas ao parallax, clarão quente, fumaça ascendente e brasas no céu (sem sequestrar a paleta para vermelho).
+  - Novos efeitos de mundo: `road_fire_on` (fogo/lava no asfalto), `meteors_on` (chuva de meteoros com aviso vermelho), `snow_on` (nevasca + telhados nevados), `helicopters_on` (helicópteros com holofotes volumétricos), `aurora_on` (aurora cyber) e `quake_on` (terremotos).
+  - Novos poderes: `power_fire` (chamas com dano contínuo 🔥), `power_lightning` (raio em cadeia ⚡) e `power_slowmo` (Crono-Reflexo / bullet time ⏱️).
+  - Parser V5 (`parsed_v5`) com descrição automática das mecânicas na **2ª Revisão Técnica** e correção do bug `finishCombatOrSpawnBoss()` → `finishCombatOrBoss()`.
+- Atualizados `ASSET_VER` para `20261205e`, loader em `assets/js/auth-user.js` (`official-game.js?v=20261205e`) e `sw.js` (`emorphosis-pwa-v18`).
+
+### Contexto / Porquê
+- Transformar os pedidos do Chat Mutante de ajustes puramente cosméticos em mudanças profundas de jogabilidade, combate e ambientação viva para tornar as partidas muito mais divertidas e recompensadoras.
+
+---
+
 ## [2026-12-05] — Busca por Peças Integrada em M4RCAS + Auditoria Ao Vivo de `garments_catalog.json`
 **Responsável:** Equipe Emorphosis (+ Antigravity)
 **Arquivos principais:** `database/garments_catalog.json`, `scripts/build_marcas.py`, `assets/js/marcas-app.js`, `assets/js/i18n.js`, `assets/css/style.css`, `m4rcas.html`, `assets/data/marcas.json`, `database/marcas.json`, `sw.js`

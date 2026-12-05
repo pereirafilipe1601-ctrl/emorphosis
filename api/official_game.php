@@ -369,48 +369,69 @@ function og_extract_clean_text_and_zone(string $rawText, string $explicitPreset)
 
 function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto', bool $isSloganFallbackAllowed = true): array {
     $presetLabels = [
-        'rain_on'        => '🌧️ + CHUVA ÁCIDA NEON',
-        'rain_off'       => '🌙 - LIMPAR CHUVA',
-        'fog_on'         => '🌫️ + NEBLINA DE BECO',
-        'fog_off'        => '✨ - DISSIPAR NEBLINA',
-        'lightning_on'   => '🌩️ + RELÂMPAGOS NO CÉU',
-        'lightning_off'  => '🌌 - SEM RELÂMPAGOS',
-        'big_moon_on'    => '🌕 + LUA GIGANTE NEON',
-        'big_moon_off'   => '🌑 - LUA NORMAL',
-        'stars_on'       => '✨ + CÉU ESTRELADO',
-        'glitch_on'      => '📺 + PULSO CRT / GLITCH',
-        'glitch_off'     => '🧼 - REMOVER GLITCH CRT',
-        'theme_punk'     => '💜 PALETA PUNK MAGENTA',
-        'theme_blood'    => '❤️ PALETA ALERTA VERMELHO',
-        'theme_noir'     => '🤍 PALETA NOIR UNDERGROUND',
-        'theme_cyan'     => '🩵 PALETA CIANO CYBER',
-        'theme_amber'    => '🧡 PALETA ÂMBAR NOTURNO',
-        'theme_matrix'   => '🟢 PALETA EMORPHOSIS MATRIX',
-        'gravity_low'    => '🪐 GRAVIDADE LUNAR',
-        'gravity_normal' => '⚓ GRAVIDADE PADRÃO',
-        'speed_turbo'    => '⚡ RITMO TURBO',
-        'speed_chill'    => '🎧 RITMO CHILL',
-        'speed_normal'   => '🎚️ RITMO PADRÃO',
+        'rain_on'          => '🌧️ + CHUVA ÁCIDA NEON',
+        'rain_off'         => '🌙 - LIMPAR CHUVA',
+        'fog_on'           => '🌫️ + NEBLINA DE BECO',
+        'fog_off'          => '✨ - DISSIPAR NEBLINA',
+        'lightning_on'     => '🌩️ + RELÂMPAGOS NO CÉU',
+        'lightning_off'    => '🌌 - SEM RELÂMPAGOS',
+        'big_moon_on'      => '🌕 + LUA GIGANTE NEON',
+        'big_moon_off'     => '🌑 - LUA NORMAL',
+        'stars_on'         => '✨ + CÉU ESTRELADO',
+        'stars_off'        => '🌑 - SEM ESTRELAS',
+        'glitch_on'        => '📺 + PULSO CRT / GLITCH',
+        'glitch_off'       => '🧼 - REMOVER GLITCH CRT',
+        'buildings_fire_on'=> '🔥 + PRÉDIOS EM CHAMAS',
+        'buildings_fire_off'=> '🧯 - APAGAR FOGO DOS PRÉDIOS',
+        'road_fire_on'     => '🌋 + FOGO NO ASFALTO',
+        'road_fire_off'    => '🧯 - APAGAR FOGO DA ESTRADA',
+        'meteors_on'       => '☄️ + CHUVA DE METEOROS',
+        'meteors_off'      => '🌌 - SEM METEOROS',
+        'snow_on'          => '❄️ + NEVASCA NEON',
+        'snow_off'         => '☀️ - SEM NEVE',
+        'helicopters_on'   => '🚁 + HELICÓPTEROS & HOLOFOTES',
+        'helicopters_off'  => '🌌 - SEM HELICÓPTEROS',
+        'aurora_on'        => '🌌 + AURORA CYBER NO CÉU',
+        'aurora_off'       => '🌑 - SEM AURORA',
+        'quake_on'         => '🌍 + TERREMOTO NA CIDADE',
+        'quake_off'        => '🧱 - CIDADE ESTÁVEL',
+        'theme_punk'       => '💜 PALETA PUNK MAGENTA',
+        'theme_blood'      => '❤️ PALETA ALERTA VERMELHO',
+        'theme_noir'       => '🤍 PALETA NOIR UNDERGROUND',
+        'theme_cyan'       => '🩵 PALETA CIANO CYBER',
+        'theme_amber'      => '🧡 PALETA ÂMBAR NOTURNO',
+        'theme_matrix'     => '🟢 PALETA EMORPHOSIS MATRIX',
+        'gravity_low'      => '🪐 GRAVIDADE LUNAR',
+        'gravity_normal'   => '⚓ GRAVIDADE PADRÃO',
+        'speed_turbo'      => '⚡ RITMO TURBO',
+        'speed_chill'      => '🎧 RITMO CHILL',
+        'speed_normal'     => '🎚️ RITMO PADRÃO',
         'enemies_more'     => '🚨 + SENTINELAS NA RUA',
         'enemies_less'     => '🕊️ - MENOS SENTINELAS',
         'enemies_stronger' => '💀 + INIMIGOS MAIS FORTES',
         'enemies_normal'   => '🔰 - INIMIGOS FORÇA PADRÃO',
-        'boss_on'          => '👑 + BOSS ESPECIAL',
+        'boss_on'          => '👑 + BOSS: ARQUITETO CINZA (ESCUDO + PARRY)',
+        'boss_inferno'     => '🔥👑 + BOSS: COLOSSO INFERNAL (METEOROS + LAVA)',
+        'boss_glitch'      => '👾👑 + BOSS: VÍRUS GLITCH (CLONES + TELEPORTE)',
+        'boss_titan'       => '🤖👑 + BOSS: MECHA TITAN (LASER ALTO/BAIXO)',
         'boss_off'         => '🏳️ - SEM BOSS ESPECIAL',
         'power_wave'       => '⚡ + PODER: ONDA DE ENERGIA',
         'power_shield'     => '🛡️ + PODER: ESCUDO NEON',
         'power_dash'       => '🪽 + PODER: PULO TRIPLO & DASH',
         'power_magnet'     => '🧲 + PODER: ÍMÃ DE LOOT',
+        'power_fire'       => '🔥 + PODER: CHAMAS DO ASFALTO',
+        'power_lightning'  => '⚡ + PODER: RAIO EM CADEIA',
+        'power_slowmo'     => '⏱️ + PODER: CRONO-REFLEXO',
         'power_clear'      => '🚫 - REMOVER PODERES EXTRAS',
         'road_gaps_on'     => '🕳️ + FENDAS NA ESTRADA',
         'road_gaps_off'    => '🛣️ - ESTRADA INTEIRA',
         'buildings_more'   => '🏙️ + MAIS PRÉDIOS NO FUNDO',
         'buildings_less'   => '🏚️ - MENOS PRÉDIOS NO FUNDO',
         'buildings_normal' => '🏘️ - PRÉDIOS PADRÃO',
-        'stars_off'        => '🌑 - SEM ESTRELAS',
         'loot_more'        => '🎨 + SPRAYS & RETALHOS 1OF1',
-        'companion_crow'   => '🐦‍⬛ + CORVO NEON ALIADO',
-        'companion_drone'  => '🛸 + DRONE ALIADO',
+        'companion_crow'   => '🐦‍⬛ + CORVO ALIADO (ATAQUE AÉREO)',
+        'companion_drone'  => '🛸 + DRONE ALIADO (LASER + INTERCEPTA)',
+        'companion_hound'  => '🐺 + LOBO DE RUA ALIADO (INVESTIDA)',
         'companion_none'   => '🚫 - SEM COMPANHEIRO',
         'building_text'    => '🏢 PRÉDIO DOS FUNDOS',
         'sky_text'         => '🌆 LETREIRO NO CÉU',
@@ -418,6 +439,26 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         'wall_art'         => '🧱 PICHAÇÃO NO MURO',
         'clear_texts'      => '🧽 - LIMPAR TEXTOS DO CENÁRIO',
         'custom_rule'      => '🧬 + COMANDO CUSTOMIZADO',
+    ];
+
+    $mechanicDetails = [
+        'companion_crow'     => 'Corvo aliado entra em combate real: mergulha em rasante para destruir sentinelas/barreiras, causa dano no Boss e coleta loot aéreo.',
+        'companion_drone'    => 'Drone aliado mira com laser e dispara rajadas de plasma contra inimigos/barreiras, além de interceptar projéteis do Boss.',
+        'companion_hound'    => 'Lobo/fera de rua corre ao seu lado, salta fendas automaticamente e dá investidas rasgando inimigos e barreiras no chão.',
+        'boss_on'            => 'Boss Arquiteto Cinza com mecânica única: Escudo de Frequência (quebre pulando na cabeça ou refletindo o orbe dourado com ⚡ GOLPE para 2x de dano) + ondas sísmicas.',
+        'boss_inferno'       => 'Boss Colosso Infernal com mecânica única: bolas de fogo parabólicas que criam poças de lava na rua + chuva de meteoros telegrafada na Fase 2.',
+        'boss_glitch'        => 'Boss Vírus Glitch com mecânica única: teleporte pela arena + clones holográficos (acerte o núcleo real para estilhaçar os clones e atordoá-lo).',
+        'boss_titan'         => 'Boss Mecha Titan com mecânica única: canhão laser de tela inteira em faixa ALTA (use ↓ SLIDE) ou BAIXA (use ↑ PULO) + drones de escolta.',
+        'buildings_fire_on'  => 'Cenário dinâmico: labaredas animadas nos telhados e janelas dos prédios dos fundos, fumaça ascendente, clarão quente e brasas voando pelo céu.',
+        'road_fire_on'       => 'Asfalto incendiado com rachaduras de lava brilhantes e labaredas interativas na pista.',
+        'meteors_on'         => 'Chuva de meteoros flamejantes riscando o céu e impactos telegrafados na rua para desviar.',
+        'snow_on'            => 'Nevasca neon com flocos caindo e topos gelados nos prédios.',
+        'helicopters_on'     => 'Helicópteros de patrulha sobrevoando o skyline com holofotes varrendo os prédios e a rua.',
+        'aurora_on'          => 'Aurora cyberpunk ondulante iluminando o céu noturno.',
+        'quake_on'           => 'Terremotos periódicos com tremores na cidade e estilhaços subindo do asfalto.',
+        'power_fire'         => 'Seus golpes lançam ondas flamejantes que incendeiam inimigos/boss causando dano contínuo (🔥).',
+        'power_lightning'    => 'Seus golpes disparam raios em cadeia atingindo múltiplos inimigos e drones próximos.',
+        'power_slowmo'       => 'Crono-reflexo automático: desacelera brevemente o tempo quando inimigos ou ataques do Boss se aproximam.',
     ];
 
     $textInfo       = og_extract_clean_text_and_zone($rawText, $explicitPreset);
@@ -429,12 +470,16 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
 
     $effects       = [];
     $labels        = [];
+    $mechanics     = [];
     $reviewReasons = [];
 
-    $addEff = static function (string $key) use (&$effects, &$labels, $presetLabels): void {
+    $addEff = static function (string $key) use (&$effects, &$labels, &$mechanics, $presetLabels, $mechanicDetails): void {
         if (!in_array($key, $effects, true) && isset($presetLabels[$key])) {
             $effects[] = $key;
             $labels[]  = $presetLabels[$key];
+            if (isset($mechanicDetails[$key])) {
+                $mechanics[] = $mechanicDetails[$key];
+            }
         }
     };
 
@@ -444,21 +489,20 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         $addEff($explicitPreset);
     }
 
-    // 2. Avalia comandos por cláusula para suportar negações independentes
-    // Ex: "tira a neblina e coloca chuva e relampagos no ceu"
+    // 2. Avalia comandos por cláusula para suportar negações e combinações ricas
+    // Ex: "adicionar um corvo aliado para destruir inimigos e colocar fogo nos predios"
     $scan = ($cleanText !== '') ? $cmdNorm : $fullNorm;
     $scanProtected = str_replace('preto e branco', 'preto_e_branco', $scan);
-    $clauses = preg_split('/\s*(?:,|;|\+|\.|\be\b|\bmas\b|\bcom\b)\s*/', $scanProtected) ?: [$scanProtected];
+    $clauses = preg_split('/\s*(?:,|;|\+|\.|\be\b|\bmas\b)\s*/', $scanProtected) ?: [$scanProtected];
 
     foreach ($clauses as $clause) {
         $clause = trim(str_replace('preto_e_branco', 'preto e branco', $clause));
         if ($clause === '') continue;
 
         $hasRemove = (bool)preg_match('/\b(tirar|tira|remover|remove|apagar|apaga|sem|desativar|desativa|desliga|desligar|parar|limpar|limpa|menos|tirando)\b/', $clause);
-        $hasAdd    = (bool)preg_match('/\b(coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|ativa|ativo|ativar|liga|ligar|deixa|deixe|muda|troca|mais)\b/', $clause);
+        $hasAdd    = (bool)preg_match('/\b(coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|ativa|ativo|ativar|liga|ligar|deixa|deixe|muda|troca|mais|cria|crie|criar|invoca|invocar|incendi\w*)\b/', $clause);
         $isRemove  = $hasRemove && !$hasAdd;
         if ($hasRemove && $hasAdd) {
-            // Ex: "tira neblina" numa frase com verbo posterior -> prioriza o verbo imediatamente antes do termo se houver dúvida
             $isRemove = (bool)preg_match('/\b(tirar|tira|remover|remove|apagar|apaga|sem|desativar|desativa|desliga|desligar|parar|limpar|limpa|menos)\s+(?:o|a|os|as|um|uma)?\s*[a-z]/', $clause);
         }
 
@@ -468,10 +512,52 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
             continue;
         }
 
-        if (preg_match('/\b(chuva|chuvas|chover|chuvoso|chuvosa|tempestade|toro|garoa|rain)\b/', $clause)) {
+        $matchedBuildingFire = false;
+        $matchedRoadFire     = false;
+        $matchedBoss         = false;
+        $matchedAlly         = false;
+        $matchedFirePower    = false;
+
+        // A. Prédios pegando fogo / cidade em chamas
+        if (
+            (preg_match('/\b(fogo|chama|chamas|incendio|incendi\w*|queimando|queimar|em\s+chamas|pegando\s+fogo|labareda\w*|brasas)\b/', $clause)
+                && preg_match('/\b(predio|predios|edificio|edificios|torre|torres|skyline|telhado|telhados|janela|janelas|cidade|cenario|fundo|fundos)\b/', $clause))
+            || preg_match('/\b(incendiar\s+(?:os\s+)?predios|predios\s+em\s+chamas|predios\s+pegando\s+fogo)\b/', $clause)
+        ) {
+            $addEff($isRemove ? 'buildings_fire_off' : 'buildings_fire_on');
+            $matchedBuildingFire = true;
+        }
+
+        // B. Fogo / lava no asfalto / estrada
+        if (
+            preg_match('/\b(fogo|chama|chamas|lava|magma|queimando|em\s+chamas|pegando\s+fogo)\b/', $clause)
+            && preg_match('/\b(estrada|asfalto|pista|chao|rua)\b/', $clause)
+        ) {
+            $addEff($isRemove ? 'road_fire_off' : 'road_fire_on');
+            $matchedRoadFire = true;
+        }
+
+        // C. Novos Cenários & Eventos Climáticos
+        if (preg_match('/\b(meteoro|meteoros|cometa|cometas|asteroide|asteroides|chuva\s+de\s+fogo|bolas?\s+de\s+fogo)\b/', $clause) && !preg_match('/\b(boss|chefe|chefao)\b/', $clause)) {
+            $addEff($isRemove ? 'meteors_off' : 'meteors_on');
+        }
+        if (preg_match('/\b(neve|nevar|nevando|nevasca|flocos?|snow)\b/', $clause)) {
+            $addEff($isRemove ? 'snow_off' : 'snow_on');
+        }
+        if (preg_match('/\b(helicoptero|helicopteros|holofote|holofotes|patrulha\s+aerea)\b/', $clause)) {
+            $addEff($isRemove ? 'helicopters_off' : 'helicopters_on');
+        }
+        if (preg_match('/\b(aurora|boreal|portal\s+no\s+ceu|nebulosa|galaxia)\b/', $clause)) {
+            $addEff($isRemove ? 'aurora_off' : 'aurora_on');
+        }
+        if (preg_match('/\b(terremoto|terremotos|tremor|tremores|abalo\s+sismico)\b/', $clause)) {
+            $addEff($isRemove ? 'quake_off' : 'quake_on');
+        }
+
+        if (preg_match('/\b(chuva|chuvas|chover|chuvoso|chuvosa|tempestade|toro|garoa|rain)\b/', $clause) && !preg_match('/\bchuva\s+de\s+(fogo|meteoro|meteoros)\b/', $clause)) {
             $addEff($isRemove ? 'rain_off' : 'rain_on');
         }
-        if (preg_match('/\b(raio|raios|trovao|trovoes|relampago|relampagos|trovoada|lightning)\b/', $clause)) {
+        if (preg_match('/\b(raio|raios|trovao|trovoes|relampago|relampagos|trovoada|lightning)\b/', $clause) && !preg_match('/\b(poder|ataque|golpe|cadeia)\b/', $clause)) {
             $addEff($isRemove ? 'lightning_off' : 'lightning_on');
         }
         if (preg_match('/\b(neblina|fumaca|nevoa|cerração|cerracao|smoke|fog)\b/', $clause)) {
@@ -483,16 +569,25 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         if (preg_match('/\b(lua grande|lua gigante|lua cheia|super lua|superlua)\b/', $clause)) {
             $addEff($isRemove ? 'big_moon_off' : 'big_moon_on');
         }
-        if (preg_match('/\b(glitch|crt|estatica|distorcao|psicodel\w*)\b/', $clause)) {
+        if (preg_match('/\b(glitch|crt|estatica|distorcao|psicodel\w*)\b/', $clause) && !preg_match('/\b(boss|chefe|chefao)\b/', $clause)) {
             $addEff($isRemove ? 'glitch_off' : 'glitch_on');
         }
+
+        // D. Paletas (nunca dispara theme_blood por acidente quando o pedido é fogo nos prédios/estrada ou boss/poder de fogo!)
         if (preg_match('/\b(roxo|roxa|magenta|punk|violeta|lilas|rosa)\b/', $clause)) {
             $addEff('theme_punk');
         }
-        if (preg_match('/\b(vermelho|vermelha|sangue|revolta|riot|fogo|chamas)\b/', $clause)) {
+        if (preg_match('/\b(vermelho|vermelha|sangue|revolta|riot)\b/', $clause)) {
+            $addEff('theme_blood');
+        } elseif (
+            preg_match('/\b(fogo|chamas)\b/', $clause)
+            && !$matchedBuildingFire && !$matchedRoadFire
+            && !preg_match('/\b(boss|chefe|chefao|poder|habilidade|golpe|ataque|meteoro|dragao|estrada|predio)\b/', $clause)
+            && preg_match('/\b(paleta|tema|cor|cores|visual|tudo)\b/', $clause)
+        ) {
             $addEff('theme_blood');
         }
-        if (preg_match('/\b(ciano|azul|cyber blue|ice|gelo)\b/', $clause)) {
+        if (preg_match('/\b(ciano|azul|cyber blue|ice)\b/', $clause)) {
             $addEff('theme_cyan');
         }
         if (preg_match('/\b(ambar|dourado|dourada|laranja|ouro|gold)\b/', $clause)) {
@@ -504,18 +599,104 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         if (preg_match('/\b(verde|matrix|original)\b/', $clause)) {
             $addEff('theme_matrix');
         }
+
+        // E. Física & Ritmo
         if (preg_match('/\b(gravidade|lunar|voar|flutuar|pulo alto)\b/', $clause)) {
             $addEff($isRemove ? 'gravity_normal' : 'gravity_low');
         }
         if (preg_match('/\b(rapido|rapida|turbo|adrenalina|acelerar|frenetico|veloz)\b/', $clause) && !preg_match('/\b(inimigo|inimigos|sentinela|sentinelas)\b/', $clause)) {
             $addEff('speed_turbo');
-        } elseif (preg_match('/\b(lento|lenta|calmo|calma|chill|devagar|suave)\b/', $clause)) {
+        } elseif (preg_match('/\b(lento|lenta|calmo|calma|chill|devagar|suave)\b/', $clause) && !preg_match('/\b(tempo\s+lento|camera\s+lenta|poder|reflexo)\b/', $clause)) {
             $addEff('speed_chill');
         } elseif (preg_match('/\bvelocidade\s+(?:normal|padrao)\b/', $clause)) {
             $addEff('speed_normal');
         }
-        // Inimigos mais fortes vs quantidade de inimigos
-        if (preg_match('/\b(inimigo|inimigos|sentinela|sentinelas|guarda|guardas|monstro|monstros)\b/', $clause)) {
+
+        // F. Boss Especial com 4 Arquétipos e Mecânicas Únicas!
+        if (preg_match('/\b(boss|chefe|chefao|miniboss|mega\s+sentinela|arquiteto|colosso|dragao\s+boss)\b/', $clause)) {
+            $matchedBoss = true;
+            if ($isRemove) {
+                $addEff('boss_off');
+            } elseif (preg_match('/\b(fogo|chama|chamas|inferno|infernal|dragao|lava|vulcao|incendi\w*|meteoro)\b/', $clause)) {
+                $addEff('boss_inferno');
+            } elseif (preg_match('/\b(glitch|virus|hacker|fantasma|sombra|espectro|cyber|clone|clones|teleporte|holograma)\b/', $clause)) {
+                $addEff('boss_glitch');
+            } elseif (preg_match('/\b(robo|mecha|laser|gigante|maquina|tanque|titan|tita|blindado|canhao)\b/', $clause)) {
+                $addEff('boss_titan');
+            } else {
+                $addEff('boss_on');
+            }
+        }
+
+        // G. Companheiros Aliados Ativos (Combate Real!)
+        if (preg_match('/\b(corvo|passaro|ave|aguia|falcao|coruja|fenix|crow)\b/', $clause)) {
+            $matchedAlly = true;
+            $addEff($isRemove ? 'companion_none' : 'companion_crow');
+        } elseif (preg_match('/\b(drone\s+aliado|mini\s+drone|drone\s+companheiro|drone\s+que\s+(?:atira|ajuda|ataca)|robozinho|drone\s+amigo)\b/', $clause)) {
+            $matchedAlly = true;
+            $addEff($isRemove ? 'companion_none' : 'companion_drone');
+        } elseif (preg_match('/\b(lobo|cachorro|cao|gato|pantera|tigre|fera|wolf|hound|pet\s+aliado)\b/', $clause)) {
+            $matchedAlly = true;
+            $addEff($isRemove ? 'companion_none' : 'companion_hound');
+        } elseif (preg_match('/\b(companheiro|aliado)\b/', $clause)) {
+            $matchedAlly = true;
+            if ($isRemove) {
+                $addEff('companion_none');
+            } elseif (!$matchedBoss) {
+                $addEff('companion_crow');
+            }
+        }
+
+        // H. Novos Poderes do Protagonista (incluindo Chamas, Raio em Cadeia e Crono-Reflexo)
+        if (
+            preg_match('/\b(poder|poderes|superpoder|superpoderes|habilidade|habilidades|skill|skills)\b/', $clause)
+            || preg_match('/\b(escudo|barreira\s+protetora|armadura\s+neon|onda\s+de\s+energia|rajada|projetil|pulo\s+triplo|triplo\s+pulo|dash|ima|magnet\w*|atrair\s+loot|raio\s+em\s+cadeia|choque|tempo\s+lento|camera\s+lenta|bullet\s+time|crono)\b/', $clause)
+        ) {
+            if ($isRemove && !preg_match('/\b(escudo|onda|rajada|laser|dash|ima|fogo|raio|tempo)\b/', $clause)) {
+                $addEff('power_clear');
+            } else {
+                $matchedSpecificPower = false;
+                if (preg_match('/\b(escudo|protecao|barreira\s+protetora|armadura|defesa|shield)\b/', $clause)) {
+                    $addEff('power_shield');
+                    $matchedSpecificPower = true;
+                }
+                if (preg_match('/\b(triplo|3\s+pulos|dash|teleporte|asas|voo)\b/', $clause) && !$matchedBoss) {
+                    $addEff('power_dash');
+                    $matchedSpecificPower = true;
+                }
+                if (preg_match('/\b(ima|magnet\w*|atrair|puxar)\b/', $clause)) {
+                    $addEff('power_magnet');
+                    $matchedSpecificPower = true;
+                }
+                if (preg_match('/\b(fogo|chama|chamas|queimar|incendi\w*|bola\s+de\s+fogo|flamejante)\b/', $clause) && !$matchedBuildingFire && !$matchedRoadFire && !$matchedBoss) {
+                    $addEff('power_fire');
+                    $matchedSpecificPower = true;
+                    $matchedFirePower = true;
+                }
+                if (preg_match('/\b(raio|raios|relampago|choque|eletric\w*|trovao|cadeia)\b/', $clause)) {
+                    $addEff('power_lightning');
+                    $matchedSpecificPower = true;
+                }
+                if (preg_match('/\b(tempo\s+lento|camera\s+lenta|bullet\s+time|crono|slowmo|slow\s+motion|desacelerar\s+o\s+tempo)\b/', $clause)) {
+                    $addEff('power_slowmo');
+                    $matchedSpecificPower = true;
+                }
+                if (preg_match('/\b(onda|rajada|laser|tiro|projetil|energia|espada|ataque\s+especial|wave)\b/', $clause) && !$matchedBoss) {
+                    $addEff('power_wave');
+                    $matchedSpecificPower = true;
+                }
+                if (!$matchedSpecificPower) {
+                    $addEff($isRemove ? 'power_clear' : 'power_wave');
+                }
+            }
+        }
+
+        // I. Inimigos mais fortes vs quantidade de inimigos
+        // NÃO dispara se "inimigos" só aparece como alvo de um aliado/poder ("corvo aliado para destruir os inimigos")!
+        $isAllyOrPowerTargetContext = ($matchedAlly || $matchedFirePower)
+            && preg_match('/\b(ajuda\w*|destru\w*|matar|mata|atacar|ataca|derrot\w*|eliminar|elimina|combater|contra)\b/', $clause);
+
+        if (!$isAllyOrPowerTargetContext && preg_match('/\b(inimigo|inimigos|sentinela|sentinelas|guarda|guardas|monstro|monstros)\b/', $clause)) {
             if (preg_match('/\b(forte|fortes|fortalec\w*|buff\w*|duro|duros|resistente\w*|hp|vida|poderos\w*|turbinad\w*|agressiv\w*|perigos\w*|armadur\w*|mais\s+rapido|mais\s+dificil)\b/', $clause)) {
                 $addEff('enemies_stronger');
             } elseif (preg_match('/\b(fraco|fracos|enfraquec\w*|nerf\w*|forca\s+normal|forca\s+padrao)\b/', $clause)) {
@@ -526,47 +707,18 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         } elseif (preg_match('/\b(dificil|hardcore)\b/', $clause)) {
             $addEff('enemies_stronger');
         }
-        // Boss Especial
-        if (preg_match('/\b(boss|chefe|chefao|miniboss|mega\s+sentinela|arquiteto)\b/', $clause)) {
-            $addEff($isRemove ? 'boss_off' : 'boss_on');
-        }
-        // Novos Poderes do Protagonista
-        if (preg_match('/\b(poder|poderes|superpoder|superpoderes|habilidade|habilidades|skill|skills)\b/', $clause) || preg_match('/\b(escudo|barreira\s+protetora|armadura\s+neon|onda\s+de\s+energia|rajada|laser|projetil|pulo\s+triplo|triplo\s+pulo|dash|ima|magnet\w*|atrair\s+loot)\b/', $clause)) {
-            if ($isRemove && !preg_match('/\b(escudo|onda|rajada|laser|dash|ima)\b/', $clause)) {
-                $addEff('power_clear');
-            } else {
-                $matchedSpecificPower = false;
-                if (preg_match('/\b(escudo|protecao|barreira\s+protetora|armadura|defesa|shield)\b/', $clause)) {
-                    $addEff('power_shield');
-                    $matchedSpecificPower = true;
-                }
-                if (preg_match('/\b(triplo|3\s+pulos|dash|teleporte|asas|voo)\b/', $clause)) {
-                    $addEff('power_dash');
-                    $matchedSpecificPower = true;
-                }
-                if (preg_match('/\b(ima|magnet\w*|atrair|puxar)\b/', $clause)) {
-                    $addEff('power_magnet');
-                    $matchedSpecificPower = true;
-                }
-                if (preg_match('/\b(onda|rajada|laser|tiro|projetil|energia|espada|ataque\s+especial|wave)\b/', $clause)) {
-                    $addEff('power_wave');
-                    $matchedSpecificPower = true;
-                }
-                if (!$matchedSpecificPower) {
-                    $addEff($isRemove ? 'power_clear' : 'power_wave');
-                }
-            }
-        }
-        // Remover pedaços / abrir fendas na estrada
+
+        // J. Remover pedaços / abrir fendas na estrada
         if (
             (preg_match('/\b(pedaco|pedacos|parte|partes|trecho|trechos|buraco|buracos|fenda|fendas|cratera|crateras|abismo|abismos|quebrad\w*|faltando)\b/', $clause) && preg_match('/\b(estrada|asfalto|pista|chao|rua)\b/', $clause))
-            || (preg_match('/\b(tira|tirar|remove|remover|apaga|apagar|quebra|quebrar|abre|abrir|corta|cortar)\b/', $clause) && preg_match('/\b(estrada|asfalto|pista|chao)\b/', $clause) && !preg_match('/\b(texto|frase|stencil|pichacao)\b/', $clause))
+            || (preg_match('/\b(tira|tirar|remove|remover|apaga|apagar|quebra|quebrar|abre|abrir|corta|cortar)\b/', $clause) && preg_match('/\b(estrada|asfalto|pista|chao)\b/', $clause) && !preg_match('/\b(texto|frase|stencil|pichacao|fogo|lava)\b/', $clause))
         ) {
             $isRepairRoad = (bool)preg_match('/\b(conserta|consertar|fecha|fechar|restaura|restaurar|arruma|arrumar|inteira|completa)\b/', $clause);
             $addEff($isRepairRoad ? 'road_gaps_off' : 'road_gaps_on');
         }
-        // Mais / menos prédios no fundo (quando não for pedido para escrever no prédio)
-        if ($cleanText === '' && preg_match('/\b(predio|predios|edificio|edificios|arranha|skyline|torre|torres)\b/', $clause) && !preg_match('/\b(escrev\w*|pint\w*|pich\w*|grafit\w*|texto|frase|letreiro|placa)\b/', $clause)) {
+
+        // K. Mais / menos prédios no fundo (ignora se já foi comando de fogo nos prédios!)
+        if (!$matchedBuildingFire && $cleanText === '' && preg_match('/\b(predio|predios|edificio|edificios|arranha|skyline|torre|torres)\b/', $clause) && !preg_match('/\b(escrev\w*|pint\w*|pich\w*|grafit\w*|texto|frase|letreiro|placa|fogo|chama|chamas|incend\w*|queim\w*)\b/', $clause)) {
             if ($isRemove) {
                 $addEff('buildings_less');
             } elseif (preg_match('/\b(normal|padrao|restaurar)\b/', $clause)) {
@@ -575,23 +727,16 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
                 $addEff('buildings_more');
             }
         }
+
         if (preg_match('/\b(spray|sprays|retalho|retalhos|loot|vinil|vinis|coletavel|coletaveis)\b/', $clause)) {
             $addEff('loot_more');
-        }
-        if (preg_match('/\b(corvo|passaro|ave|crow)\b/', $clause)) {
-            $addEff($isRemove ? 'companion_none' : 'companion_crow');
-        } elseif (preg_match('/\b(drone aliado|pet|robozinho|mini drone|drone companheiro)\b/', $clause)) {
-            $addEff($isRemove ? 'companion_none' : 'companion_drone');
-        } elseif (preg_match('/\bcompanheiro\b/', $clause) && $isRemove) {
-            $addEff('companion_none');
         }
     }
 
     // 3. Se veio por verbo de escrita SEM aspas e SEM ':' e o texto extraído contém palavras de efeito visual
-    // Ex: "escreva relampagos no ceu" -> ambíguo! Vai para revisão lógica antes de aplicar.
     if ($extractionMode === 'verb_write' && $cleanText !== '') {
         $normExtracted = og_normalize_text($cleanText);
-        if (preg_match('/\b(chuva|relampago|relampagos|raio|raios|neblina|corvo|drone|glitch|lua|paleta|roxo|roxa|vermelho|ciano|ambar|matrix|noir|sentinelas|inimigos|gravidade|turbo|chill)\b/', $normExtracted)) {
+        if (preg_match('/\b(chuva|relampago|relampagos|raio|raios|neblina|corvo|drone|lobo|glitch|lua|paleta|roxo|roxa|vermelho|ciano|ambar|matrix|noir|sentinelas|inimigos|gravidade|turbo|chill|fogo|chamas|meteoro|neve|boss)\b/', $normExtracted)) {
             $reviewReasons[] = 'Verbo de escrita combinado com efeito visual sem aspas ou ":" — aguardando confirmação lógica.';
         }
     }
@@ -604,14 +749,26 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         ['big_moon_on', 'big_moon_off', 'lua gigante'],
         ['stars_on', 'stars_off', 'estrelas'],
         ['glitch_on', 'glitch_off', 'glitch CRT'],
+        ['buildings_fire_on', 'buildings_fire_off', 'fogo nos prédios'],
+        ['road_fire_on', 'road_fire_off', 'fogo na estrada'],
+        ['meteors_on', 'meteors_off', 'chuva de meteoros'],
+        ['snow_on', 'snow_off', 'nevasca'],
+        ['helicopters_on', 'helicopters_off', 'helicópteros'],
+        ['aurora_on', 'aurora_off', 'aurora no céu'],
+        ['quake_on', 'quake_off', 'terremoto'],
         ['gravity_low', 'gravity_normal', 'gravidade'],
         ['speed_turbo', 'speed_chill', 'velocidade'],
         ['enemies_more', 'enemies_less', 'quantidade de inimigos'],
         ['enemies_stronger', 'enemies_normal', 'força dos inimigos'],
         ['boss_on', 'boss_off', 'boss especial'],
+        ['boss_inferno', 'boss_off', 'boss infernal'],
+        ['boss_glitch', 'boss_off', 'boss glitch'],
+        ['boss_titan', 'boss_off', 'boss titan'],
         ['road_gaps_on', 'road_gaps_off', 'fendas na estrada'],
         ['buildings_more', 'buildings_less', 'quantidade de prédios'],
         ['companion_crow', 'companion_drone', 'companheiro aliado'],
+        ['companion_crow', 'companion_hound', 'companheiro aliado'],
+        ['companion_drone', 'companion_hound', 'companheiro aliado'],
     ];
     foreach ($contradictions as [$a, $b, $desc]) {
         if (in_array($a, $effects, true) && in_array($b, $effects, true)) {
@@ -632,27 +789,33 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         'neblina|fumaca|nevoa|cerracao|smoke|fog|' .
         'estrela|estrelas|estrelado|constelacao|lua|grande|gigante|cheia|super|superlua|' .
         'glitch|crt|estatica|distorcao|psicodel\w*|' .
-        'roxo|roxa|magenta|punk|violeta|lilas|rosa|vermelho|vermelha|sangue|revolta|riot|fogo|chamas|ciano|azul|cyber|blue|ice|gelo|ambar|dourado|dourada|laranja|ouro|gold|preto|branco|noir|monocrom\w*|pb|verde|matrix|original|' .
+        'fogo|chama|chamas|incendio|incendi\w*|queimando|queimar|labareda\w*|brasa|brasas|pegando|lava|magma|' .
+        'meteoro|meteoros|cometa|cometas|asteroide|asteroides|bola|bolas|' .
+        'neve|nevar|nevando|nevasca|floco|flocos|snow|inverno|' .
+        'helicoptero|helicopteros|holofote|holofotes|patrulha|aerea|' .
+        'aurora|boreal|portal|nebulosa|galaxia|terremoto|terremotos|tremor|tremores|abalo|sismico|' .
+        'roxo|roxa|magenta|punk|violeta|lilas|rosa|vermelho|vermelha|sangue|revolta|riot|ciano|azul|cyber|blue|ice|gelo|ambar|dourado|dourada|laranja|ouro|gold|preto|branco|noir|monocrom\w*|pb|verde|matrix|original|' .
         'gravidade|lunar|voar|flutuar|pulo|triplo|alto|rapido|rapida|turbo|adrenalina|acelerar|frenetico|veloz|lento|lenta|calmo|calma|chill|devagar|suave|' .
         'inimigo|inimigos|sentinela|sentinelas|dificil|hardcore|policia|guarda|guardas|monstro|monstros|forte|fortes|fortalec\w*|fraco|fracos|buff\w*|nerf\w*|vida|hp|forca|poderos\w*|turbinad\w*|armadur\w*|agressiv\w*|' .
-        'boss|chefe|chefao|miniboss|especial|mega|arquiteto|' .
-        'poder|poderes|superpoder|superpoderes|habilidade|habilidades|skill|skills|novo|nova|escudo|protecao|barreira|defesa|onda|rajada|laser|tiro|projetil|energia|espada|dash|asas|voo|ima|magnet\w*|atrair|puxar|' .
+        'boss|chefe|chefao|miniboss|especial|mega|arquiteto|colosso|infernal|inferno|dragao|vulcao|virus|hacker|fantasma|sombra|espectro|clone|clones|holograma|robo|mecha|maquina|tanque|titan|tita|blindado|canhao|mecanica|unica|unico|' .
+        'poder|poderes|superpoder|superpoderes|habilidade|habilidades|skill|skills|novo|nova|escudo|protecao|barreira|defesa|onda|rajada|laser|tiro|projetil|energia|espada|ataque|dash|asas|voo|ima|magnet\w*|atrair|puxar|choque|eletric\w*|cadeia|tempo|camera|bullet|time|crono|slowmo|reflexo|flamejante|' .
         'spray|sprays|retalho|retalhos|loot|vinil|vinis|coletavel|coletaveis|' .
-        'corvo|passaro|ave|crow|drone|aliado|pet|robozinho|mini|companheiro|' .
-        'predio|predios|edificio|edificios|arranha|skyline|torre|torres|fundos|fundo|atras|tras|ceu|ceus|outdoor|outdoors|telao|teloes|letreiro|letreiros|placa|placas|horizonte|topo|nuvem|nuvens|chao|asfalto|pista|estrada|calcada|pedaco|pedacos|parte|partes|trecho|trechos|buraco|buracos|fenda|fendas|cratera|crateras|abismo|quebrad\w*|inteira|completa|conserta|consertar|muro|muros|parede|paredes|beco|graffiti|grafite|pichacao|rua|ruas|cidade|cenario|cena|mundo|jogo|fase|setor|' .
+        'corvo|passaro|ave|aguia|falcao|coruja|fenix|crow|drone|aliado|amigo|pet|robozinho|mini|companheiro|lobo|cachorro|cao|gato|pantera|tigre|fera|wolf|hound|' .
+        'ajudar|ajuda|ajude|destruir|destroi|destrua|matar|mata|atacar|ataca|derrotar|derrota|eliminar|elimina|combater|defender|proteger|lutar|junto|comigo|jogador|player|personagem|contra|divertido|epico|legal|insano|caotico|' .
+        'predio|predios|edificio|edificios|arranha|skyline|torre|torres|telhado|telhados|janela|janelas|fundos|fundo|atras|tras|ceu|ceus|outdoor|outdoors|telao|teloes|letreiro|letreiros|placa|placas|horizonte|topo|nuvem|nuvens|chao|asfalto|pista|estrada|calcada|pedaco|pedacos|parte|partes|trecho|trechos|buraco|buracos|fenda|fendas|cratera|crateras|abismo|quebrad\w*|inteira|completa|conserta|consertar|muro|muros|parede|paredes|beco|graffiti|grafite|pichacao|rua|ruas|cidade|cenario|cena|mundo|jogo|fase|setor|' .
         'escreva|escreve|escrever|escrevi|pinta|pinte|pintar|picha|piche|pichar|grafita|grafitar|escrito|dizendo|frase|texto|textos|frases|mensagem|stencil|acida|' .
-        'coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|tira|tire|tirar|tirando|remove|remover|apaga|apagar|limpa|limpar|deixa|deixe|deixar|muda|mude|mudar|troca|troque|trocar|faz|faca|fazer|cria|crie|criar|ativa|ativo|ativar|desativa|desativar|liga|ligar|desliga|desligar|para|parar|aumenta|aumentar|diminui|diminuir|mais|menos|sem|com|paleta|tema|cor|cores|ritmo|velocidade|efeito|modo|estilo|dobro|normal|padrao|' .
+        'coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|tira|tire|tirar|tirando|remove|remover|apaga|apagar|limpa|limpar|deixa|deixe|deixar|muda|mude|mudar|troca|troque|trocar|faz|faca|fazer|cria|crie|criar|invoca|invocar|ativa|ativo|ativar|desativa|desativar|liga|ligar|desliga|desligar|para|parar|aumenta|aumentar|diminui|diminuir|mais|menos|sem|com|paleta|tema|cor|cores|ritmo|velocidade|efeito|modo|estilo|dobro|normal|padrao|' .
         'quero|queria|pode|podia|poderia|gostaria|manda|mandar|fica|ficar|ter|tenha|agora|hoje|aqui|todo|toda|todos|todas|' .
-        'o|a|os|as|um|uma|uns|umas|no|na|nos|nas|do|da|dos|das|de|em|pra|pro|por|pelo|pela|ao|aos|e|ou|mas|que|se|tudo|bem|muito|pouco|favor|pfv|me|emorphosis' .
+        'o|a|os|as|um|uma|uns|umas|no|na|nos|nas|do|da|dos|das|de|em|pra|pro|por|pelo|pela|ao|aos|e|ou|mas|que|se|tudo|bem|muito|pouco|favor|pfv|me|ele|ela|eles|elas|emorphosis' .
     ')\b/u';
     $residual = trim(preg_replace('/\s+/', ' ', preg_replace($knownPattern, ' ', $scanRemainder) ?? '') ?? '');
     $residualWords = $residual !== '' ? array_values(array_filter(explode(' ', $residual), static fn(string $w): bool => mb_strlen($w, 'UTF-8') >= 2)) : [];
 
     $hasImperativeOrRequestVerb = (bool)preg_match(
-        '/\b(coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|tira|tire|tirar|remove|remover|muda|mude|troca|troque|deixa|deixe|faz|faca|fazer|cria|crie|criar|quero|queria|podia|pode|coloquei|adiciono|aumenta|diminui|ativa|desativa|transforma|quebra|quebrar|abre|abrir|restaura|restaurar|conserta|consertar|fortalece|fortalecer|buffa|buffar)\b/',
+        '/\b(coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|tira|tire|tirar|remove|remover|muda|mude|troca|troque|deixa|deixe|faz|faca|fazer|cria|crie|criar|invoca|invocar|quero|queria|podia|pode|coloquei|adiciono|aumenta|diminui|ativa|desativa|transforma|quebra|quebrar|abre|abrir|restaura|restaurar|conserta|consertar|fortalece|fortalecer|buffa|buffar|incendia|incendiar)\b/',
         $fullNorm
     );
-    $looksLikeQuestionOrFeedback = (strpos($rawText, '?') !== false) || (bool)preg_match('/\b(porque|por\s+que|pq|como\s+(?:tira|coloca|bota|muda|faz)|bug|lag|travando|lento|erro|conserta|ajeita|nao\s+funciona)\b/', $fullNorm);
+    $looksLikeQuestionOrFeedback = (strpos($rawText, '?') !== false) || (bool)preg_match('/\b(porque|por\s+que|pq|como\s+(?:tira|coloca|bota|muda|faz)|bug|lag|travando|erro|ajeita|nao\s+funciona)\b/', $fullNorm);
 
     if ($cleanText === '' && $looksLikeQuestionOrFeedback) {
         $reviewReasons[] = 'Comentário parece uma dúvida ou relato técnico — retido na 2ª Revisão antes de alterar o jogo.';
@@ -697,6 +860,7 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         'key'                  => $effects[0],
         'effects'              => $effects,
         'label'                => implode(' + ', array_slice($labels, 0, 5)),
+        'mechanics'            => array_values(array_unique($mechanics)),
         'clean_text'           => $cleanText,
         'text_zone'            => $cleanText !== '' ? ($textZone !== '' ? $textZone : 'street_wall') : '',
         'needs_logical_review' => $needsReview,
@@ -714,17 +878,25 @@ function og_compute_world_state(array $approvedMutations): array {
         'big_moon'          => false,
         'stars'             => true,
         'glitch'            => false,
+        'buildings_fire'    => false,
+        'road_fire'         => false,
+        'meteors'           => false,
+        'snow'              => false,
+        'helicopters'       => false,
+        'aurora'            => false,
+        'quake'             => false,
         'palette'           => 'matrix', // matrix | punk | blood | noir | cyan | amber
         'gravity'           => 'normal', // normal | low
         'speed'             => 'normal', // normal | turbo | chill
         'enemy_density'     => 'normal', // normal | high | low
         'enemy_strength'    => 'normal', // normal | strong
         'boss_enabled'      => false,
-        'powers'            => [],       // wave | shield | dash | magnet
+        'boss_type'         => 'architect', // architect | inferno | glitch | titan
+        'powers'            => [],       // wave | shield | dash | magnet | fire | lightning | slowmo
         'road_gaps'         => false,
         'buildings_density' => 'normal', // sparse | normal | dense
         'loot_boost'        => false,
-        'companion'         => 'none',   // none | crow | drone
+        'companion'         => 'none',   // none | crow | drone | hound
         'building_tags'     => [],
         'sky_tags'          => [],
         'road_tags'         => [],
@@ -742,12 +914,12 @@ function og_compute_world_state(array $approvedMutations): array {
         $authorKey  = strtolower(trim($authorName));
         $uniqueAuthors[$authorKey] = true;
 
-        // Reinterpreta automaticamente mutações antigas (v1/v2) com o Motor de Metamorfose V3!
+        // Reinterpreta automaticamente mutações antigas com o Motor de Metamorfose V5!
         if (($m['id'] ?? '') === 'mut_seed_01') {
             $effList   = ['theme_matrix'];
             $cleanText = 'IDENTIDADE NÃO SE COMPRA PRONTA';
             $textZone  = 'street_wall';
-        } elseif (empty($m['parsed_v4'])) {
+        } elseif (empty($m['parsed_v5'])) {
             $re = og_parse_metamorphosis((string)($m['text'] ?? ''), 'auto');
             $effList   = $re['effects'];
             $cleanText = $re['clean_text'];
@@ -760,39 +932,73 @@ function og_compute_world_state(array $approvedMutations): array {
 
         foreach ($effList as $eff) {
             switch ($eff) {
-                case 'rain_on':         $world['rain'] = true; break;
-                case 'rain_off':        $world['rain'] = false; break;
-                case 'fog_on':          $world['fog'] = true; break;
-                case 'fog_off':         $world['fog'] = false; break;
-                case 'lightning_on':    $world['lightning'] = true; break;
-                case 'lightning_off':   $world['lightning'] = false; break;
-                case 'big_moon_on':      $world['big_moon'] = true; break;
-                case 'big_moon_off':     $world['big_moon'] = false; break;
-                case 'stars_on':         $world['stars'] = true; break;
-                case 'stars_off':        $world['stars'] = false; break;
-                case 'glitch_on':        $world['glitch'] = true; break;
-                case 'glitch_off':       $world['glitch'] = false; break;
-                case 'theme_punk':       $world['palette'] = 'punk'; break;
-                case 'theme_blood':      $world['palette'] = 'blood'; break;
-                case 'theme_noir':       $world['palette'] = 'noir'; break;
-                case 'theme_cyan':       $world['palette'] = 'cyan'; break;
-                case 'theme_amber':      $world['palette'] = 'amber'; break;
-                case 'theme_matrix':     $world['palette'] = 'matrix'; break;
-                case 'gravity_low':      $world['gravity'] = 'low'; break;
-                case 'gravity_normal':   $world['gravity'] = 'normal'; break;
-                case 'speed_turbo':      $world['speed'] = 'turbo'; break;
-                case 'speed_chill':      $world['speed'] = 'chill'; break;
-                case 'speed_normal':     $world['speed'] = 'normal'; break;
-                case 'enemies_more':     $world['enemy_density'] = 'high'; break;
-                case 'enemies_less':     $world['enemy_density'] = 'low'; break;
-                case 'enemies_stronger': $world['enemy_strength'] = 'strong'; break;
-                case 'enemies_normal':   $world['enemy_strength'] = 'normal'; break;
-                case 'boss_on':          $world['boss_enabled'] = true; break;
-                case 'boss_off':         $world['boss_enabled'] = false; break;
+                case 'rain_on':            $world['rain'] = true; break;
+                case 'rain_off':           $world['rain'] = false; break;
+                case 'fog_on':             $world['fog'] = true; break;
+                case 'fog_off':            $world['fog'] = false; break;
+                case 'lightning_on':       $world['lightning'] = true; break;
+                case 'lightning_off':      $world['lightning'] = false; break;
+                case 'big_moon_on':        $world['big_moon'] = true; break;
+                case 'big_moon_off':       $world['big_moon'] = false; break;
+                case 'stars_on':           $world['stars'] = true; break;
+                case 'stars_off':          $world['stars'] = false; break;
+                case 'glitch_on':          $world['glitch'] = true; break;
+                case 'glitch_off':         $world['glitch'] = false; break;
+                case 'buildings_fire_on':  $world['buildings_fire'] = true; break;
+                case 'buildings_fire_off': $world['buildings_fire'] = false; break;
+                case 'road_fire_on':       $world['road_fire'] = true; break;
+                case 'road_fire_off':      $world['road_fire'] = false; break;
+                case 'meteors_on':         $world['meteors'] = true; break;
+                case 'meteors_off':        $world['meteors'] = false; break;
+                case 'snow_on':            $world['snow'] = true; break;
+                case 'snow_off':           $world['snow'] = false; break;
+                case 'helicopters_on':     $world['helicopters'] = true; break;
+                case 'helicopters_off':    $world['helicopters'] = false; break;
+                case 'aurora_on':          $world['aurora'] = true; break;
+                case 'aurora_off':         $world['aurora'] = false; break;
+                case 'quake_on':           $world['quake'] = true; break;
+                case 'quake_off':          $world['quake'] = false; break;
+                case 'theme_punk':         $world['palette'] = 'punk'; break;
+                case 'theme_blood':        $world['palette'] = 'blood'; break;
+                case 'theme_noir':         $world['palette'] = 'noir'; break;
+                case 'theme_cyan':         $world['palette'] = 'cyan'; break;
+                case 'theme_amber':        $world['palette'] = 'amber'; break;
+                case 'theme_matrix':       $world['palette'] = 'matrix'; break;
+                case 'gravity_low':        $world['gravity'] = 'low'; break;
+                case 'gravity_normal':     $world['gravity'] = 'normal'; break;
+                case 'speed_turbo':        $world['speed'] = 'turbo'; break;
+                case 'speed_chill':        $world['speed'] = 'chill'; break;
+                case 'speed_normal':       $world['speed'] = 'normal'; break;
+                case 'enemies_more':       $world['enemy_density'] = 'high'; break;
+                case 'enemies_less':       $world['enemy_density'] = 'low'; break;
+                case 'enemies_stronger':   $world['enemy_strength'] = 'strong'; break;
+                case 'enemies_normal':     $world['enemy_strength'] = 'normal'; break;
+                case 'boss_on':
+                    $world['boss_enabled'] = true;
+                    $world['boss_type'] = 'architect';
+                    break;
+                case 'boss_inferno':
+                    $world['boss_enabled'] = true;
+                    $world['boss_type'] = 'inferno';
+                    break;
+                case 'boss_glitch':
+                    $world['boss_enabled'] = true;
+                    $world['boss_type'] = 'glitch';
+                    break;
+                case 'boss_titan':
+                    $world['boss_enabled'] = true;
+                    $world['boss_type'] = 'titan';
+                    break;
+                case 'boss_off':
+                    $world['boss_enabled'] = false;
+                    break;
                 case 'power_wave':
                 case 'power_shield':
                 case 'power_dash':
                 case 'power_magnet':
+                case 'power_fire':
+                case 'power_lightning':
+                case 'power_slowmo':
                     $pName = substr($eff, 6);
                     if (!in_array($pName, $world['powers'], true)) {
                         $world['powers'][] = $pName;
@@ -801,15 +1007,16 @@ function og_compute_world_state(array $approvedMutations): array {
                 case 'power_clear':
                     $world['powers'] = [];
                     break;
-                case 'road_gaps_on':     $world['road_gaps'] = true; break;
-                case 'road_gaps_off':    $world['road_gaps'] = false; break;
-                case 'buildings_more':   $world['buildings_density'] = 'dense'; break;
-                case 'buildings_less':   $world['buildings_density'] = 'sparse'; break;
-                case 'buildings_normal': $world['buildings_density'] = 'normal'; break;
-                case 'loot_more':        $world['loot_boost'] = true; break;
-                case 'companion_crow':   $world['companion'] = 'crow'; break;
-                case 'companion_drone':  $world['companion'] = 'drone'; break;
-                case 'companion_none':   $world['companion'] = 'none'; break;
+                case 'road_gaps_on':       $world['road_gaps'] = true; break;
+                case 'road_gaps_off':      $world['road_gaps'] = false; break;
+                case 'buildings_more':     $world['buildings_density'] = 'dense'; break;
+                case 'buildings_less':     $world['buildings_density'] = 'sparse'; break;
+                case 'buildings_normal':   $world['buildings_density'] = 'normal'; break;
+                case 'loot_more':          $world['loot_boost'] = true; break;
+                case 'companion_crow':     $world['companion'] = 'crow'; break;
+                case 'companion_drone':    $world['companion'] = 'drone'; break;
+                case 'companion_hound':    $world['companion'] = 'hound'; break;
+                case 'companion_none':     $world['companion'] = 'none'; break;
                 case 'clear_texts':
                     $world['building_tags'] = [];
                     $world['sky_tags']      = [];
@@ -857,6 +1064,13 @@ function og_compute_world_state(array $approvedMutations): array {
     ];
     $badges[] = $palNames[$world['palette']] ?? '🟢 MATRIX EMORPHOSIS';
 
+    if ($world['buildings_fire']) $badges[] = '🔥 PRÉDIOS EM CHAMAS';
+    if ($world['road_fire']) $badges[] = '🌋 FOGO NO ASFALTO';
+    if ($world['meteors']) $badges[] = '☄️ CHUVA DE METEOROS';
+    if ($world['snow']) $badges[] = '❄️ NEVASCA NEON';
+    if ($world['helicopters']) $badges[] = '🚁 HELICÓPTEROS';
+    if ($world['aurora']) $badges[] = '🌌 AURORA CYBER';
+    if ($world['quake']) $badges[] = '🌍 TERREMOTO';
     if ($world['rain']) $badges[] = '🌧️ CHUVA NEON';
     if ($world['lightning']) $badges[] = '🌩️ RELÂMPAGOS';
     if ($world['fog']) $badges[] = '🌫️ NEBLINA';
@@ -868,8 +1082,24 @@ function og_compute_world_state(array $approvedMutations): array {
     if ($world['enemy_density'] === 'high') $badges[] = '🚨 ALTA VIGILÂNCIA';
     elseif ($world['enemy_density'] === 'low') $badges[] = '🕊️ RUA LIVRE';
     if ($world['enemy_strength'] === 'strong') $badges[] = '💀 INIMIGOS +FORTES';
-    if ($world['boss_enabled']) $badges[] = '👑 BOSS ESPECIAL';
-    $powerBadges = ['wave' => '⚡ PODER: ONDA NEON', 'shield' => '🛡️ PODER: ESCUDO', 'dash' => '🪽 PULO TRIPLO/DASH', 'magnet' => '🧲 ÍMÃ DE LOOT'];
+    if ($world['boss_enabled']) {
+        $bossBadges = [
+            'architect' => '👑 BOSS: ARQUITETO (ESCUDO)',
+            'inferno'   => '🔥👑 BOSS: COLOSSO INFERNAL',
+            'glitch'    => '👾👑 BOSS: VÍRUS GLITCH',
+            'titan'     => '🤖👑 BOSS: MECHA TITAN',
+        ];
+        $badges[] = $bossBadges[$world['boss_type']] ?? '👑 BOSS ESPECIAL';
+    }
+    $powerBadges = [
+        'wave'      => '⚡ PODER: ONDA NEON',
+        'shield'    => '🛡️ PODER: ESCUDO',
+        'dash'      => '🪽 PULO TRIPLO/DASH',
+        'magnet'    => '🧲 ÍMÃ DE LOOT',
+        'fire'      => '🔥 PODER: CHAMAS',
+        'lightning' => '⚡ RAIO EM CADEIA',
+        'slowmo'    => '⏱️ CRONO-REFLEXO',
+    ];
     foreach ($world['powers'] as $pw) {
         if (isset($powerBadges[$pw])) $badges[] = $powerBadges[$pw];
     }
@@ -877,8 +1107,9 @@ function og_compute_world_state(array $approvedMutations): array {
     if ($world['buildings_density'] === 'dense') $badges[] = '🏙️ SKYLINE DENSO';
     elseif ($world['buildings_density'] === 'sparse') $badges[] = '🏚️ MENOS PRÉDIOS';
     if ($world['loot_boost']) $badges[] = '🎨 +SPRAYS 1OF1';
-    if ($world['companion'] === 'crow') $badges[] = '🐦‍⬛ CORVO ALIADO';
-    elseif ($world['companion'] === 'drone') $badges[] = '🛸 DRONE ALIADO';
+    if ($world['companion'] === 'crow') $badges[] = '🐦‍⬛ CORVO ALIADO (COMBATE)';
+    elseif ($world['companion'] === 'drone') $badges[] = '🛸 DRONE ALIADO (LASER)';
+    elseif ($world['companion'] === 'hound') $badges[] = '🐺 LOBO ALIADO (ATAQUE)';
     if (count($world['building_tags']) > 0) $badges[] = '🏢 ' . count($world['building_tags']) . ' NO PRÉDIO';
     if (count($world['sky_tags']) > 0) $badges[] = '🌆 ' . count($world['sky_tags']) . ' NO CÉU';
     if (count($world['road_tags']) > 0) $badges[] = '🛣️ ' . count($world['road_tags']) . ' NO ASFALTO';
@@ -933,7 +1164,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         if ($st === 'approved') {
             $pub = $m;
             unset($pub['author_email'], $pub['ip_hash'], $pub['flag_reasons']);
-            if (($pub['id'] ?? '') !== 'mut_seed_01' && empty($pub['parsed_v4'])) {
+            if (($pub['id'] ?? '') !== 'mut_seed_01' && empty($pub['parsed_v5'])) {
                 $re = og_parse_metamorphosis((string)($pub['text'] ?? ''), 'auto');
                 $pub['effect_key']   = $re['key'];
                 $pub['effects']      = $re['effects'];
@@ -972,7 +1203,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
 
             $row = $h;
             unset($row['author_email'], $row['ip_hash']);
-            if (($row['id'] ?? '') !== 'mut_seed_01' && empty($row['parsed_v4'])) {
+            if (($row['id'] ?? '') !== 'mut_seed_01' && empty($row['parsed_v5'])) {
                 $re = og_parse_metamorphosis((string)($row['text'] ?? ''), 'auto');
                 $row['effect_key']   = $re['key'];
                 $row['effect_label'] = $re['label'];
@@ -1271,6 +1502,7 @@ if ($action === 'moderate') {
             if ($decision === 'approve' || $decision === 'stage1_ok') {
                 $state['mutations'][$idx]['status'] = $newStatus;
                 $state['mutations'][$idx]['parsed_v4'] = true;
+                $state['mutations'][$idx]['parsed_v5'] = true;
                 $dr = is_array($state['mutations'][$idx]['double_review'] ?? null) ? $state['mutations'][$idx]['double_review'] : [];
                 $dr['stage_1_ethics']['passed'] = true;
                 $dr['stage_2_logic']['passed'] = ($decision === 'approve');
@@ -1375,6 +1607,11 @@ if ($action === 'preview_parse') {
     $parsed = og_parse_metamorphosis($text, $preset);
     $logicalReview = !$safety['flagged'] && !empty($parsed['needs_logical_review']);
     $status = $safety['flagged'] ? 'pending_review' : ($logicalReview ? 'pending_logical_review' : 'approved');
+    $stage2Notes = $logicalReview
+        ? $parsed['review_reasons']
+        : (!empty($parsed['mechanics'])
+            ? $parsed['mechanics']
+            : ['Aprovado: comando mapeado sem conflitos e pronto para aplicar no mundo.']);
     $doubleReview = [
         'stage_1_ethics' => [
             'passed' => !$safety['flagged'],
@@ -1382,11 +1619,12 @@ if ($action === 'preview_parse') {
             'notes'  => $safety['flagged'] ? $safety['reasons'] : ['Aprovado: comando ético, sem ofensas, ameaças ou links maliciosos.'],
         ],
         'stage_2_logic' => [
-            'passed'  => !$logicalReview,
-            'label'   => '2ª Revisão — Checagem Técnica & Efeito no Jogo',
-            'summary' => $parsed['label'],
-            'effects' => $parsed['effects'],
-            'notes'   => $logicalReview ? $parsed['review_reasons'] : ['Aprovado: comando mapeado sem conflitos e pronto para aplicar no mundo.'],
+            'passed'    => !$logicalReview,
+            'label'     => '2ª Revisão — Checagem Técnica & Mecânica no Jogo',
+            'summary'   => $parsed['label'],
+            'effects'   => $parsed['effects'],
+            'mechanics' => $parsed['mechanics'] ?? [],
+            'notes'     => $stage2Notes,
         ],
         'final_status' => $status,
     ];
@@ -1469,6 +1707,11 @@ if ($action === 'mutate_chat') {
         $allReasons  = [];
     }
 
+    $stage2CommitNotes = $logicalReview
+        ? $mutation['review_reasons']
+        : (!empty($mutation['mechanics'])
+            ? $mutation['mechanics']
+            : ['Aprovado: checagem técnica concluída sem conflitos.']);
     $doubleReview = [
         'stage_1_ethics' => [
             'passed' => !$safety['flagged'],
@@ -1476,10 +1719,11 @@ if ($action === 'mutate_chat') {
             'notes'  => $safety['flagged'] ? $safety['reasons'] : ['Aprovado: comando ético, sem violações morais ou riscos.'],
         ],
         'stage_2_logic' => [
-            'passed'  => !$logicalReview,
-            'label'   => '2ª Revisão — Checagem Técnica & Coerência',
-            'summary' => $mutation['label'],
-            'notes'   => $logicalReview ? $mutation['review_reasons'] : ['Aprovado: checagem técnica concluída sem conflitos.'],
+            'passed'    => !$logicalReview,
+            'label'     => '2ª Revisão — Checagem Técnica & Mecânica no Jogo',
+            'summary'   => $mutation['label'],
+            'mechanics' => $mutation['mechanics'] ?? [],
+            'notes'     => $stage2CommitNotes,
         ],
         'user_confirmed' => $userConfirmed,
         'final_status'   => $status,
@@ -1507,6 +1751,7 @@ if ($action === 'mutate_chat') {
         'text_zone'       => $textZone,
         'parsed_v3'       => true,
         'parsed_v4'       => true,
+        'parsed_v5'       => true,
         'status'          => $status,
         'double_review'   => $doubleReview,
         'flag_reasons'    => $allReasons,

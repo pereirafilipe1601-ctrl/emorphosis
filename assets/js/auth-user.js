@@ -89,7 +89,7 @@
     if (!existing) {
       existing = document.createElement("script");
       const isSub = (window.location.pathname || "").includes("/sonhos/") || (window.location.pathname || "").includes("/usuarios/");
-      existing.src = (isSub ? "../" : "") + "assets/js/official-game.js?v=20261205b";
+      existing.src = (isSub ? "../" : "") + "assets/js/official-game.js?v=20261205e";
       existing.defer = true;
       document.head.appendChild(existing);
     }

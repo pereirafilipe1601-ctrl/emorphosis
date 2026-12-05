@@ -120,47 +120,63 @@
   ];
 
   const MUTATION_PRESETS = [
-    { value: "auto",            label: "✨ Detectar automaticamente pelo meu texto" },
-    { value: "building_text",   label: "🏢 Escrever no Prédio dos Fundos" },
-    { value: "sky_text",        label: "🌆 Colocar Letreiro Neon no Céu" },
-    { value: "wall_art",        label: "🧱 Pintar Pichação nos Muros da Rua" },
-    { value: "road_text",       label: "🛣️ Pintar Stencil no Asfalto" },
-    { value: "rain_on",         label: "🌧️ + Adicionar Chuva Ácida Neon" },
-    { value: "rain_off",        label: "🌙 - Tirar Chuva (Céu Limpo)" },
-    { value: "lightning_on",    label: "🌩️ + Adicionar Relâmpagos no Céu" },
-    { value: "fog_on",          label: "🌫️ + Adicionar Neblina de Beco" },
-    { value: "fog_off",         label: "✨ - Dissipar Neblina" },
-    { value: "big_moon_on",     label: "🌕 + Ativar Lua Gigante Neon" },
-    { value: "glitch_on",       label: "📺 + Ativar Pulso CRT / Glitch" },
-    { value: "glitch_off",      label: "🧼 - Desativar Glitch CRT" },
-    { value: "theme_punk",      label: "💜 Paleta Punk Magenta" },
-    { value: "theme_blood",     label: "❤️ Paleta Alerta Revolta" },
-    { value: "theme_cyan",      label: "🩵 Paleta Ciano Cyber" },
-    { value: "theme_amber",     label: "🧡 Paleta Âmbar Noturno" },
-    { value: "theme_noir",      label: "🤍 Paleta Noir Underground" },
-    { value: "theme_matrix",    label: "🟢 Paleta Emorphosis Matrix" },
-    { value: "gravity_low",     label: "🪐 Gravidade Lunar (Pulos Altos)" },
-    { value: "gravity_normal",  label: "⚓ Restaurar Gravidade Padrão" },
-    { value: "speed_turbo",     label: "⚡ Ritmo Turbo / Adrenalina" },
-    { value: "speed_chill",     label: "🎧 Ritmo Noturno / Chill" },
-    { value: "enemies_more",     label: "🚨 + Mais Sentinelas / Desafio" },
-    { value: "enemies_less",     label: "🕊️ - Menos Sentinelas / Rua Livre" },
-    { value: "enemies_stronger", label: "💀 + Deixar Inimigos Mais Fortes" },
-    { value: "enemies_normal",   label: "🔰 - Restaurar Força dos Inimigos" },
-    { value: "boss_on",          label: "👑 + Adicionar Boss Especial" },
-    { value: "boss_off",         label: "🏳️ - Remover Boss Especial" },
-    { value: "power_wave",       label: "⚡ + Novo Poder: Onda de Energia" },
-    { value: "power_shield",     label: "🛡️ + Novo Poder: Escudo Neon" },
-    { value: "power_dash",       label: "🪽 + Novo Poder: Pulo Triplo & Dash" },
-    { value: "power_magnet",     label: "🧲 + Novo Poder: Ímã de Loot" },
-    { value: "power_clear",      label: "🚫 - Remover Poderes Extras" },
-    { value: "road_gaps_on",     label: "🕳️ + Remover Pedaços da Estrada" },
-    { value: "road_gaps_off",    label: "🛣️ - Restaurar Estrada Completa" },
-    { value: "buildings_more",   label: "🏙️ + Mais Prédios no Fundo" },
-    { value: "buildings_normal", label: "🏘️ - Prédios Padrão no Fundo" },
-    { value: "loot_more",        label: "🎨 + Mais Sprays & Retalhos 1of1" },
-    { value: "companion_crow",   label: "🐦‍⬛ + Corvo Neon Aliado" },
-    { value: "companion_drone",  label: "🛸 + Mini Drone Aliado" }
+    { value: "auto",              label: "✨ Detectar automaticamente pelo meu texto" },
+    { value: "companion_crow",    label: "🐦‍⬛ + Corvo Aliado (Ataca Inimigos e Boss!)" },
+    { value: "companion_drone",   label: "🛸 + Drone Aliado (Laser + Intercepta Tiros)" },
+    { value: "companion_hound",   label: "🐺 + Lobo de Rua Aliado (Investida no Chão)" },
+    { value: "companion_none",    label: "🚫 - Remover Companheiro Aliado" },
+    { value: "boss_on",           label: "👑 + Boss: Arquiteto Cinza (Escudo + Parry)" },
+    { value: "boss_inferno",      label: "🔥👑 + Boss: Colosso Infernal (Meteoros + Lava)" },
+    { value: "boss_glitch",       label: "👾👑 + Boss: Vírus Glitch (Clones + Teleporte)" },
+    { value: "boss_titan",        label: "🤖👑 + Boss: Mecha Titan (Laser Alto/Baixo)" },
+    { value: "boss_off",          label: "🏳️ - Remover Boss Especial" },
+    { value: "buildings_fire_on", label: "🔥 + Colocar Fogo nos Prédios (Cenário Vivo)" },
+    { value: "buildings_fire_off",label: "🧯 - Apagar Fogo dos Prédios" },
+    { value: "road_fire_on",      label: "🌋 + Colocar Fogo / Lava no Asfalto" },
+    { value: "meteors_on",        label: "☄️ + Ativar Chuva de Meteoros" },
+    { value: "snow_on",           label: "❄️ + Ativar Nevasca Neon" },
+    { value: "helicopters_on",    label: "🚁 + Helicópteros com Holofotes no Céu" },
+    { value: "aurora_on",         label: "🌌 + Aurora Cyber no Céu" },
+    { value: "quake_on",          label: "🌍 + Ativar Terremotos na Cidade" },
+    { value: "power_fire",        label: "🔥 + Novo Poder: Chamas do Asfalto (Dano contínuo)" },
+    { value: "power_lightning",   label: "⚡ + Novo Poder: Raio em Cadeia" },
+    { value: "power_slowmo",      label: "⏱️ + Novo Poder: Crono-Reflexo (Bullet Time)" },
+    { value: "power_wave",        label: "⚡ + Novo Poder: Onda de Energia" },
+    { value: "power_shield",      label: "🛡️ + Novo Poder: Escudo Neon" },
+    { value: "power_dash",        label: "🪽 + Novo Poder: Pulo Triplo & Dash" },
+    { value: "power_magnet",      label: "🧲 + Novo Poder: Ímã de Loot" },
+    { value: "power_clear",       label: "🚫 - Remover Poderes Extras" },
+    { value: "building_text",     label: "🏢 Escrever no Prédio dos Fundos" },
+    { value: "sky_text",          label: "🌆 Colocar Letreiro Neon no Céu" },
+    { value: "wall_art",          label: "🧱 Pintar Pichação nos Muros da Rua" },
+    { value: "road_text",         label: "🛣️ Pintar Stencil no Asfalto" },
+    { value: "rain_on",           label: "🌧️ + Adicionar Chuva Ácida Neon" },
+    { value: "rain_off",          label: "🌙 - Tirar Chuva (Céu Limpo)" },
+    { value: "lightning_on",      label: "🌩️ + Adicionar Relâmpagos no Céu" },
+    { value: "fog_on",            label: "🌫️ + Adicionar Neblina de Beco" },
+    { value: "fog_off",           label: "✨ - Dissipar Neblina" },
+    { value: "big_moon_on",       label: "🌕 + Ativar Lua Gigante Neon" },
+    { value: "glitch_on",         label: "📺 + Ativar Pulso CRT / Glitch" },
+    { value: "glitch_off",        label: "🧼 - Desativar Glitch CRT" },
+    { value: "theme_punk",        label: "💜 Paleta Punk Magenta" },
+    { value: "theme_blood",       label: "❤️ Paleta Alerta Revolta" },
+    { value: "theme_cyan",        label: "🩵 Paleta Ciano Cyber" },
+    { value: "theme_amber",       label: "🧡 Paleta Âmbar Noturno" },
+    { value: "theme_noir",        label: "🤍 Paleta Noir Underground" },
+    { value: "theme_matrix",      label: "🟢 Paleta Emorphosis Matrix" },
+    { value: "gravity_low",       label: "🪐 Gravidade Lunar (Pulos Altos)" },
+    { value: "gravity_normal",    label: "⚓ Restaurar Gravidade Padrão" },
+    { value: "speed_turbo",       label: "⚡ Ritmo Turbo / Adrenalina" },
+    { value: "speed_chill",       label: "🎧 Ritmo Noturno / Chill" },
+    { value: "enemies_more",      label: "🚨 + Mais Sentinelas / Desafio" },
+    { value: "enemies_less",      label: "🕊️ - Menos Sentinelas / Rua Livre" },
+    { value: "enemies_stronger",  label: "💀 + Deixar Inimigos Mais Fortes" },
+    { value: "enemies_normal",    label: "🔰 - Restaurar Força dos Inimigos" },
+    { value: "road_gaps_on",      label: "🕳️ + Remover Pedaços da Estrada" },
+    { value: "road_gaps_off",     label: "🛣️ - Restaurar Estrada Completa" },
+    { value: "buildings_more",    label: "🏙️ + Mais Prédios no Fundo" },
+    { value: "buildings_normal",  label: "🏘️ - Prédios Padrão no Fundo" },
+    { value: "loot_more",         label: "🎨 + Mais Sprays & Retalhos 1of1" }
   ];
 
   function esc(str) {
@@ -375,12 +391,20 @@
         big_moon: false,
         stars: true,
         glitch: false,
+        buildings_fire: false,
+        road_fire: false,
+        meteors: false,
+        snow: false,
+        helicopters: false,
+        aurora: false,
+        quake: false,
         palette: "matrix",
         gravity: "normal",
         speed: "normal",
         enemy_density: "normal",
         enemy_strength: "normal",
         boss_enabled: false,
+        boss_type: "architect",
         powers: [],
         road_gaps: false,
         buildings_density: "normal",
@@ -546,9 +570,9 @@
                 <a href="${getApiUrl("jogo/")}" target="_blank" rel="noopener" class="emr-og-anticheat-pill" style="text-decoration:none;" title="Abrir histórico completo de adições (/jogo/)">📜 HISTÓRICO</a>
               </div>
               <p class="emr-og-mut-explain">
-                Escreva <strong>qualquer comando criativo</strong> (desde que ético e respeitoso)! Exemplos:
-                <em>"deixar inimigos mais fortes"</em>, <em>"adicionar boss especial"</em>, <em>"adicionar novo poder de escudo"</em>,
-                <em>"remover pedaços da estrada"</em>, <em>"adicionar mais prédios no fundo"</em> ou <em>"escrever no céu: A CENA VIVE"</em>.
+                Escreva <strong>qualquer comando criativo</strong> (desde que ético e respeitoso) — as adições ganham <strong>mecânicas reais</strong> no jogo! Exemplos:
+                <em>"adicionar um corvo aliado para destruir os inimigos"</em>, <em>"colocar fogo nos prédios"</em>,
+                <em>"adicionar boss de fogo / glitch / titan"</em>, <em>"chuva de meteoros e helicópteros"</em> ou <em>"poder de raio em cadeia"</em>.
                 Todo pedido passa por <strong>revisão dupla (1ª Ética + 2ª Checagem Técnica)</strong> antes de aplicar ao vivo!
               </p>
 
@@ -573,7 +597,7 @@
                   </div>
                 </div>
                 <input type="text" id="og-mut-guest" class="radar-input" maxlength="32" placeholder="Seu nome / @apelido" hidden />
-                <textarea id="og-mut-text" class="radar-input" rows="2" maxlength="260" required placeholder='Ex: adicionar boss especial e mais prédios no fundo'></textarea>
+                <textarea id="og-mut-text" class="radar-input" rows="2" maxlength="260" required placeholder='Ex: adicionar corvo aliado para destruir inimigos e colocar fogo nos prédios'></textarea>
                 <div id="og-double-review-box" class="pg-mod-queue-box" style="margin:6px 0;" hidden>
                   <div class="pg-mod-queue-head" style="margin-bottom:6px;">
                     <strong>🔎 REVISÃO DUPLA &amp; CHECAGEM PRÉ-APLICAÇÃO</strong>
@@ -721,6 +745,7 @@
     // Scanlines movidas para CSS (.emr-og-stage::after) em GPU — zero custo por frame no Canvas!
 
     let texCache = null;
+    let activeBuildings = [];
 
     function getPal() {
       const k = (serverState.world && serverState.world.palette) || "matrix";
@@ -815,6 +840,7 @@
         { x: 544, w: 138, h: 235, heroSign: true },
         { x: 686, w: 110, h: 185 }
       ];
+      activeBuildings = buildings;
       const bTags = Array.isArray(world.building_tags) ? world.building_tags : [];
       let bTagIdx = 0;
 
@@ -838,21 +864,31 @@
         }
         fctx.globalAlpha = 1;
 
-        // Janelas sutis (pré-baked!)
-        fctx.fillStyle = pal.accentSoft;
+        // Janelas sutis (pré-baked! Com brilho alaranjado se os prédios estiverem pegando fogo!)
         for (let wy = by + 16; wy < GROUND_Y - 75; wy += 20) {
           for (let wx = b.x + 10; wx < b.x + b.w - 16; wx += 18) {
             if ((idx * 11 + wy + wx) % 3 === 0) {
+              if (world.buildings_fire && (idx + wy + wx) % 2 === 0) {
+                fctx.fillStyle = "rgba(255, 118, 28, 0.85)";
+              } else {
+                fctx.fillStyle = pal.accentSoft;
+              }
               fctx.fillRect(wx, wy, 7, 9);
             }
           }
         }
         fctx.restore();
 
-        // Contorno neon sutil do topo do prédio
-        fctx.strokeStyle = pal.accentSoft;
+        // Contorno neon sutil do topo do prédio (ou laranja quente quando em chamas!)
+        fctx.strokeStyle = world.buildings_fire ? "rgba(255, 110, 30, 0.55)" : pal.accentSoft;
         fctx.lineWidth = 1.2;
         fctx.strokeRect(b.x + 0.5, by + 0.5, b.w - 1, b.h);
+
+        // Cobertura de neve gelada no telhado se Nevasca estiver ativa
+        if (world.snow) {
+          fctx.fillStyle = "rgba(220, 248, 255, 0.72)";
+          fctx.fillRect(b.x, by, b.w, 4);
+        }
 
         // Antena no telhado
         if (idx % 2 === 1) {
@@ -1527,13 +1563,46 @@
     let projectiles = [];
     let boss = null;
     let bossBolts = [];
+    let bossClones = [];
+    let bossLaser = null;
+    let firePools = [];
+    let skyMeteors = [];
+    let roadFirePatches = [];
+    let allyShots = [];
+    let chainArcs = [];
     let bossDefeatedInSector = false;
     let spawnGapTimer = 2.2;
+    let meteorSpawnTimer = 2.6;
+    let roadFireSpawnTimer = 3.0;
+    let quakeTimer = 5.5;
+    let slowmoTimer = 0;
+    let slowmoCd = 0;
+    let worldClock = 0;
     let shieldActive = false;
     let shieldRechargeTimer = 0;
     let particles = [];
     let popups = [];
     const rainDrops = [];
+    const fireEmbers = [];
+    const snowFlakes = [];
+    const choppers = [
+      { x: 180, y: 74, dir: 1, spd: 58, sweep: 0.4 },
+      { x: 640, y: 108, dir: -1, spd: 46, sweep: 2.3 }
+    ];
+    const ally = {
+      x: 92,
+      y: GROUND_Y - 72,
+      vx: 0,
+      vy: 0,
+      state: "orbit", // orbit | dive | return | lunge
+      timer: 0.85,
+      targetType: null,
+      targetRef: null,
+      aimX: 0,
+      aimY: 0,
+      laserFlash: 0,
+      jumping: false
+    };
     let spawnObsTimer = 1.1;
     let spawnItemTimer = 0.7;
     let spawnEnemyTimer = 0.7;
@@ -1552,6 +1621,25 @@
 
     for (let i = 0; i < 55; i++) {
       rainDrops.push({ x: Math.random() * W, y: Math.random() * H, len: 10 + Math.random() * 14, spd: 460 + Math.random() * 240 });
+    }
+    for (let i = 0; i < 36; i++) {
+      fireEmbers.push({
+        x: Math.random() * W,
+        y: GROUND_Y - Math.random() * 220,
+        vx: -22 - Math.random() * 38,
+        vy: -28 - Math.random() * 52,
+        size: 2 + Math.random() * 2.5,
+        phase: Math.random() * 6.28
+      });
+    }
+    for (let i = 0; i < 52; i++) {
+      snowFlakes.push({
+        x: Math.random() * W,
+        y: Math.random() * GROUND_Y,
+        spd: 34 + Math.random() * 44,
+        sway: Math.random() * 6.28,
+        size: 2 + (i % 3)
+      });
     }
 
     function getSpeedMult() {
@@ -1643,7 +1731,7 @@
       const pMap = {
         run: `🏃 SETOR 0${sector} · CORRIDA NA RUA${hasPower("shield") ? (shieldActive ? " · 🛡️ON" : " · 🛡️...") : ""}`,
         combat: boss
-          ? `👑 BOSS SETOR 0${sector} · HP ${Math.max(0, boss.hp)}/${boss.maxHp}`
+          ? `👑 ${boss.name} · HP ${Math.max(0, boss.hp)}/${boss.maxHp}${boss.shieldHp > 0 ? " · 🛡️" + boss.shieldHp : ""}`
           : `⚡ SETOR 0${sector} · CONFRONTO (${combatKillsDone}/${combatKillsNeeded})`,
         puzzle: `📡 SETOR 0${sector} · ANTENA PIRATA`,
         cutscene: `✨ METAMORFOSE · SETOR 0${sector}`
@@ -1751,8 +1839,30 @@
       projectiles = [];
       boss = null;
       bossBolts = [];
+      bossClones = [];
+      bossLaser = null;
+      firePools = [];
+      skyMeteors = [];
+      roadFirePatches = [];
+      allyShots = [];
+      chainArcs = [];
       bossDefeatedInSector = false;
       spawnGapTimer = 2.2;
+      meteorSpawnTimer = 2.6;
+      roadFireSpawnTimer = 3.0;
+      quakeTimer = 5.5;
+      slowmoTimer = 0;
+      slowmoCd = 0;
+      ally.x = player.x - 32;
+      ally.y = GROUND_Y - 72;
+      ally.vx = 0;
+      ally.vy = 0;
+      ally.state = "orbit";
+      ally.timer = 0.85;
+      ally.targetType = null;
+      ally.targetRef = null;
+      ally.laserFlash = 0;
+      ally.jumping = false;
       shieldActive = hasPower("shield");
       shieldRechargeTimer = 0;
       particles = [];
@@ -1795,7 +1905,9 @@
         drone: "💡 Aprendizado: Drones de vigilância voam na altura da cabeça — use ↓ SLIDE (S / Seta Baixo) para passar por baixo!",
         barrier: "💡 Aprendizado: Bloqueios amarelos podem ser pulados (Espaço 2x) ou quebrados na hora com ⚡ GOLPE (E / X)!",
         enemy: "💡 Aprendizado: Sentinelas piscam em AMARELO antes de avançar — contra-ataque com ⚡ GOLPE ou pule na cabeça delas!",
-        boss: "💡 Aprendizado: Contra o Boss Especial, pule os pulsos de energia e ataque com ⚡ GOLPE ou pisoteie na cabeça!",
+        boss: "💡 Aprendizado: Cada Boss tem uma mecânica única — dê PARRY nos orbes dourados com ⚡ GOLPE, use ↓ SLIDE no laser alto ou pule sobre lava e ondas sísmicas!",
+        fire: "💡 Aprendizado: Poças de lava e chamas no asfalto causam dano — pule antes de encostar no fogo!",
+        meteor: "💡 Aprendizado: Meteoros acendem um feixe vermelho no chão antes de cair — observe o aviso e saia da zona!",
         gap: "💡 Aprendizado: Fendas na estrada foram abertas pelo Chat Mutante — pule (Espaço / W / ↑) antes dos vãos!",
         puzzle: "💡 Aprendizado: Na Antena Pirata, toque nas setas luminosas na ordem mostrada para liberar o próximo setor!"
       };
@@ -1835,8 +1947,12 @@
       obstacles = [];
       enemies = [];
       roadGaps = [];
+      roadFirePatches = [];
       boss = null;
       bossBolts = [];
+      bossClones = [];
+      bossLaser = null;
+      firePools = [];
       bossDefeatedInSector = false;
       const density = (serverState.world && serverState.world.enemy_density) || "normal";
       const extra = density === "high" ? 1 : density === "low" ? -1 : 0;
@@ -1851,21 +1967,67 @@
     function spawnSpecialBoss() {
       const w = serverState.world || {};
       const strong = w.enemy_strength === "strong";
-      const bossMaxHp = (strong ? 10 : 7) + Math.min(sector, 4);
+      const bType = w.boss_type || "architect";
+      const bossMaxHp = (strong ? 12 : 9) + Math.min(sector, 4);
+      const meta = {
+        architect: {
+          name: "ARQUITETO CINZA",
+          bannerTitle: "👑 BOSS: ARQUITETO CINZA!",
+          bannerSub: "Mecânica única: quebre o 🛡️ ESCUDO pulando na cabeça ou refletindo o orbe dourado com ⚡ GOLPE!",
+          w: 66, h: 98, shieldHp: 2
+        },
+        inferno: {
+          name: "COLOSSO INFERNAL",
+          bannerTitle: "🔥👑 BOSS: COLOSSO INFERNAL!",
+          bannerSub: "Mecânica única: pule as poças de lava das bolas de fogo e desvie da chuva de meteoros!",
+          w: 70, h: 102, shieldHp: 0
+        },
+        glitch: {
+          name: "VÍRUS GLITCH",
+          bannerTitle: "👾👑 BOSS: VÍRUS GLITCH!",
+          bannerSub: "Mecânica única: ele se teleporta com clones holográficos — acerte o NÚCLEO REAL para atordoá-lo!",
+          w: 60, h: 90, shieldHp: 0
+        },
+        titan: {
+          name: "MECHA TITAN",
+          bannerTitle: "🤖👑 BOSS: MECHA TITAN!",
+          bannerSub: "Mecânica única: use ↓ SLIDE no laser ALTO, ↑ PULO no laser BAIXO e destrua os drones escolta!",
+          w: 76, h: 108, shieldHp: 0
+        }
+      }[bType] || {
+        name: "ARQUITETO CINZA",
+        bannerTitle: "👑 BOSS: ARQUITETO CINZA!",
+        bannerSub: "Mecânica única: quebre o escudo pulando na cabeça ou dando ⚡ PARRY no orbe dourado!",
+        w: 66, h: 98, shieldHp: 2
+      };
+
+      bossClones = [];
+      bossLaser = null;
+      firePools = [];
+      bossBolts = [];
       boss = {
+        type: bType,
+        name: meta.name,
         x: W + 64,
         y: GROUND_Y,
-        w: 64,
-        h: 96,
+        w: meta.w,
+        h: meta.h,
         hp: bossMaxHp,
         maxHp: bossMaxHp,
+        shieldHp: meta.shieldHp,
+        phase2Triggered: false,
         state: "approach",
         timer: 0,
-        boltTimer: 1.5,
-        vx: 110 * getSpeedMult()
+        boltTimer: 1.4,
+        specialTimer: 3.0,
+        stunTimer: 0,
+        burnTimer: 0,
+        burnTick: 0,
+        bob: 0,
+        vx: 118 * getSpeedMult()
       };
       audio.phaseShift();
-      triggerBannerToast("👑 BOSS ESPECIAL DETECTADO!", "ARQUITETO CINZA apareceu — use ⚡ GOLPE, Poderes ou pule sobre ele!");
+      triggerBannerToast(meta.bannerTitle, meta.bannerSub);
       updateHud();
     }
 
@@ -1878,29 +2040,113 @@
       }
     }
 
-    function damageBoss(dmg, sourceLabel) {
+    function damageBoss(dmg, sourceLabel, opts) {
       if (!boss) return;
-      boss.hp -= dmg;
-      hitstopTimer = 0.045;
-      shakeTimer = 0.14;
-      shakeMag = 7;
-      spawnBurst(boss.x + boss.w / 2, boss.y - boss.h / 2, getPal().secondary, 16);
+      const o = opts || {};
+      const pal = getPal();
+
+      // Mecânica única do Arquiteto Cinza: Escudo de Frequência!
+      if (boss.type === "architect" && boss.shieldHp > 0) {
+        if (o.pierceShield) {
+          boss.shieldHp = Math.max(0, boss.shieldHp - (o.shieldDmg || 1));
+          hitstopTimer = 0.05;
+          shakeTimer = 0.16;
+          shakeMag = 7;
+          spawnBurst(boss.x + boss.w / 2, boss.y - boss.h / 2, "#29f2ff", 18);
+          if (boss.shieldHp <= 0) {
+            boss.state = "stunned";
+            boss.stunTimer = 2.8;
+            addPopup(boss.x + boss.w / 2, boss.y - boss.h - 22, "💥 ESCUDO QUEBRADO! 2x DANO!", pal.warn);
+            audio.enemyDown();
+          } else {
+            addPopup(boss.x + boss.w / 2, boss.y - boss.h - 18, `🛡️ ESCUDO -1 (FALTA ${boss.shieldHp})`, "#29f2ff");
+            audio.telegraph();
+          }
+          updateHud();
+          return;
+        } else {
+          spawnBurst(boss.x + 6, boss.y - boss.h / 2, "#29f2ff", 10);
+          addPopup(boss.x + boss.w / 2, boss.y - boss.h - 16, "🛡️ ESCUDO! STOMP OU PARRY!", "#29f2ff");
+          audio.telegraph();
+          return;
+        }
+      }
+
+      // Se Vírus Glitch tiver clones ativos, acertar o boss REAL estilhaça todos os clones!
+      let finalDmg = dmg;
+      if (boss.type === "glitch" && bossClones.length > 0 && !o.fromBurn) {
+        bossClones.forEach((cl) => spawnBurst(cl.x + cl.w / 2, cl.y - cl.h / 2, "#e24bff", 14));
+        bossClones = [];
+        boss.state = "stunned";
+        boss.stunTimer = 2.2;
+        finalDmg += 1;
+        addScore(180, boss.x + boss.w / 2, boss.y - boss.h - 26, "👾 NÚCLEO REAL!");
+      }
+
+      if (boss.state === "stunned" && !o.fromBurn) {
+        finalDmg = Math.max(finalDmg, dmg * 2);
+      }
+
+      if (o.ignite) {
+        boss.burnTimer = 3.2;
+        boss.burnTick = 0.9;
+      }
+
+      boss.hp -= finalDmg;
+      hitstopTimer = o.fromBurn ? 0 : 0.045;
+      shakeTimer = o.fromBurn ? 0.06 : 0.14;
+      shakeMag = o.fromBurn ? 3 : 7;
+      spawnBurst(boss.x + boss.w / 2, boss.y - boss.h / 2, o.fromBurn ? "#ff7b24" : pal.secondary, o.fromBurn ? 8 : 16);
+
+      // Fase 2 aos 50% de HP!
+      if (boss.hp > 0 && !boss.phase2Triggered && boss.hp <= Math.ceil(boss.maxHp * 0.5)) {
+        boss.phase2Triggered = true;
+        if (boss.type === "architect") {
+          boss.shieldHp = 2;
+          addPopup(boss.x + boss.w / 2, boss.y - boss.h - 26, "⚡ FASE 2: ESCUDO REATIVADO!", "#29f2ff");
+        } else if (boss.type === "inferno") {
+          addPopup(boss.x + boss.w / 2, boss.y - boss.h - 26, "🔥 FASE 2: CHUVA DE METEOROS!", "#ff7b24");
+          for (let mi = 0; mi < 3; mi++) {
+            skyMeteors.push({
+              x: 110 + mi * 185 + Math.random() * 55,
+              y: -40 - mi * 50,
+              warnTimer: 0.9 + mi * 0.25,
+              falling: false,
+              vy: 560,
+              r: 14,
+              fromBoss: true
+            });
+          }
+        } else if (boss.type === "glitch") {
+          addPopup(boss.x + boss.w / 2, boss.y - boss.h - 26, "👾 FASE 2: SOBRECARGA DE CLONES!", "#e24bff");
+        } else if (boss.type === "titan") {
+          addPopup(boss.x + boss.w / 2, boss.y - boss.h - 26, "🤖 FASE 2: CANHÃO TURBO!", "#ff3b5c");
+        }
+        audio.phaseShift();
+      }
+
       if (boss.hp <= 0) {
         const bx = boss.x, by = boss.y;
+        const bName = boss.name;
         boss = null;
         bossBolts = [];
+        bossClones = [];
+        bossLaser = null;
+        firePools = [];
         bossDefeatedInSector = true;
         statHits++;
         bumpCombo();
         if (hearts < 3) hearts++;
-        addScore(500, bx, by - 60, sourceLabel || "👑 BOSS DERROTADO!");
+        addScore(650, bx, by - 60, sourceLabel || `👑 ${bName} DERROTADO!`);
         audio.victorySector();
         vibrate([30, 30, 50]);
         updateHud();
         enterPuzzlePhase();
       } else {
-        addPopup(boss.x + 12, boss.y - boss.h - 14, `👑 -${dmg} HP`, getPal().warn);
-        audio.telegraph();
+        const prefix = o.fromBurn ? "🔥" : boss.state === "stunned" ? "💥 CRIT" : "👑";
+        addPopup(boss.x + boss.w * 0.5, boss.y - boss.h - 14, `${prefix} -${finalDmg} HP`, o.fromBurn ? "#ff8c2b" : pal.warn);
+        if (!o.fromBurn) audio.telegraph();
+        updateHud();
       }
     }
 
@@ -2029,15 +2275,54 @@
 
       const atkLeft = player.x + 8;
       const atkRight = player.x + 118;
+      const fireOn = hasPower("fire");
+      const lightningOn = hasPower("lightning");
 
-      if (hasPower("wave") && projectiles.length < 4) {
+      if ((hasPower("wave") || fireOn) && projectiles.length < 5) {
         projectiles.push({
           x: player.x + 36,
           y: player.y - (player.sliding ? 18 : 34),
-          w: 28,
-          h: 16,
-          vx: 560
+          w: fireOn ? 32 : 28,
+          h: fireOn ? 18 : 16,
+          vx: fireOn ? 590 : 560,
+          fire: fireOn,
+          dmg: 1
         });
+      }
+
+      // ⚡ PARRY: rebater projéteis refletíveis do Boss de volta nele!
+      for (let bi = bossBolts.length - 1; bi >= 0; bi--) {
+        const bb = bossBolts[bi];
+        if (bb.reflectable && bb.x + bb.w >= atkLeft - 14 && bb.x <= atkRight + 18) {
+          bossBolts.splice(bi, 1);
+          projectiles.push({
+            x: bb.x,
+            y: bb.y - bb.h * 0.5,
+            w: 24,
+            h: 18,
+            vx: 640,
+            reflected: true,
+            dmg: 2
+          });
+          hitstopTimer = 0.05;
+          shakeTimer = 0.12;
+          shakeMag = 6;
+          bumpCombo();
+          audio.enemyDown();
+          spawnBurst(bb.x, bb.y - 8, "#ffd23f", 16);
+          addPopup(bb.x, bb.y - 30, "⚡ PARRY REFLETIDO!", "#ffd23f");
+        }
+      }
+
+      // Acertar Clones Holográficos do Boss Vírus Glitch
+      for (let ci = bossClones.length - 1; ci >= 0; ci--) {
+        const cl = bossClones[ci];
+        if (cl.x + cl.w >= atkLeft && cl.x <= atkRight + 12) {
+          bossClones.splice(ci, 1);
+          spawnBurst(cl.x + cl.w / 2, cl.y - cl.h / 2, "#e24bff", 14);
+          addPopup(cl.x + cl.w / 2, cl.y - cl.h - 10, "👾 HOLOGRAMA!", "#e24bff");
+          audio.telegraph();
+        }
       }
 
       for (let i = obstacles.length - 1; i >= 0; i--) {
@@ -2057,55 +2342,133 @@
 
       if (boss && boss.x + boss.w >= atkLeft && boss.x <= atkRight + 16) {
         boss.x = Math.min(W - boss.w - 18, boss.x + 18);
-        damageBoss(1, "👑 BOSS DERROTADO!");
+        damageBoss(1, undefined, { pierceShield: fireOn || lightningOn, ignite: fireOn });
       }
 
       for (let i = enemies.length - 1; i >= 0; i--) {
         const en = enemies[i];
         if (en.x + en.w >= atkLeft && en.x <= atkRight) {
           en.hp--;
+          if (fireOn) {
+            en.burnTimer = 3.0;
+            en.burnTick = 0.85;
+          }
           hitstopTimer = 0.04;
           shakeTimer = 0.13;
           shakeMag = 6;
           en.x += 28;
-          spawnBurst(en.x + en.w / 2, en.y - en.h / 2, getPal().secondary, 14);
+          spawnBurst(en.x + en.w / 2, en.y - en.h / 2, fireOn ? "#ff7b24" : getPal().secondary, 14);
           if (en.hp <= 0) {
             const strongBonus = en.strong ? 190 : 130;
             enemies.splice(i, 1);
-            combatKillsDone++;
+            if (!en.isMiniDrone) combatKillsDone++;
             statHits++;
             bumpCombo();
-            addScore(strongBonus, en.x, en.y - 45, en.strong ? "💀 SENTINELA FORTE!" : "⚡ PADRÃO QUEBRADO!");
+            addScore(strongBonus, en.x, en.y - 45, en.isMiniDrone ? "🤖 DRONE ABATIDO!" : (en.strong ? "💀 SENTINELA FORTE!" : "⚡ PADRÃO QUEBRADO!"));
             audio.enemyDown();
             vibrate(20);
             updateHud();
-            if (combatKillsDone >= combatKillsNeeded) {
+            if (!en.isMiniDrone && combatKillsDone >= combatKillsNeeded) {
               finishCombatOrBoss();
               break;
             }
           }
         }
       }
+
+      // ⚡ PODER: RAIO EM CADEIA — salta para inimigos/barreiras/boss próximos na tela!
+      if (lightningOn) {
+        let arcsLeft = 2;
+        let fromX = player.x + 36;
+        let fromY = player.y - 34;
+        for (let ei = enemies.length - 1; ei >= 0 && arcsLeft > 0; ei--) {
+          const en = enemies[ei];
+          if (en.x > player.x && en.x < W - 20) {
+            const tx = en.x + en.w / 2;
+            const ty = en.y - en.h / 2;
+            chainArcs.push({ x1: fromX, y1: fromY, x2: tx, y2: ty, life: 0.24 });
+            fromX = tx; fromY = ty;
+            arcsLeft--;
+            en.hp--;
+            spawnBurst(tx, ty, "#29f2ff", 10);
+            if (en.hp <= 0) {
+              enemies.splice(ei, 1);
+              if (!en.isMiniDrone) combatKillsDone++;
+              statHits++;
+              bumpCombo();
+              addScore(en.strong ? 190 : 140, tx, ty - 24, "⚡ RAIO EM CADEIA!");
+              audio.enemyDown();
+              if (!en.isMiniDrone && combatKillsDone >= combatKillsNeeded) {
+                finishCombatOrBoss();
+                break;
+              }
+            }
+          }
+        }
+        if (arcsLeft > 0 && boss && boss.x < W - 10) {
+          const tx = boss.x + boss.w / 2;
+          const ty = boss.y - boss.h / 2;
+          chainArcs.push({ x1: fromX, y1: fromY, x2: tx, y2: ty, life: 0.26 });
+          damageBoss(1, undefined, { pierceShield: true });
+        }
+      }
+    }
+
+    // Helper: dano por aliado (Corvo, Drone, Lobo)
+    function hitEnemyFromAlly(idx, dmg, tag) {
+      const en = enemies[idx];
+      if (!en) return;
+      const pal = getPal();
+      en.hp -= dmg;
+      spawnBurst(en.x + en.w / 2, en.y - en.h / 2, pal.accent, 12);
+      if (en.hp <= 0) {
+        enemies.splice(idx, 1);
+        if (!en.isMiniDrone) combatKillsDone++;
+        statHits++;
+        bumpCombo();
+        addScore(en.strong ? 185 : 135, en.x, en.y - 44, tag);
+        audio.enemyDown();
+        updateHud();
+        if (!en.isMiniDrone && combatKillsDone >= combatKillsNeeded) {
+          finishCombatOrBoss();
+        }
+      } else {
+        addPopup(en.x + en.w / 2, en.y - en.h - 10, `${tag} -${dmg}`, pal.secondary);
+        audio.telegraph();
+      }
     }
 
     // ========================================================================
     // UPDATE (FÍSICA FLUIDA)
     // ========================================================================
-    function update(dt) {
+    function update(rawDt) {
       const pal = getPal();
       const world = serverState.world || {};
+      worldClock += rawDt;
+
+      // Poder Crono-Reflexo: desacelera levemente o tempo quando perigo está próximo!
+      if (slowmoCd > 0) slowmoCd = Math.max(0, slowmoCd - rawDt);
+      if (slowmoTimer > 0) slowmoTimer = Math.max(0, slowmoTimer - rawDt);
+      const dt = (running && slowmoTimer > 0) ? rawDt * 0.48 : rawDt;
+
       const spdMult = getSpeedMult();
       const targetScroll = (phase === "combat" ? 115 : phase === "puzzle" ? 72 : 345) * spdMult;
       smoothScroll += (targetScroll - smoothScroll) * Math.min(1, dt * 6);
 
       compAnim += dt * 7;
-      if (bannerTimer > 0) bannerTimer = Math.max(0, bannerTimer - dt);
+      if (bannerTimer > 0) bannerTimer = Math.max(0, bannerTimer - rawDt);
       if (invulnTimer > 0) invulnTimer = Math.max(0, invulnTimer - dt);
-      if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - dt);
-      if (lightningFlash > 0) lightningFlash = Math.max(0, lightningFlash - dt * 3.5);
+      if (shakeTimer > 0) shakeTimer = Math.max(0, shakeTimer - rawDt);
+      if (lightningFlash > 0) lightningFlash = Math.max(0, lightningFlash - rawDt * 3.5);
+      if (ally.laserFlash > 0) ally.laserFlash = Math.max(0, ally.laserFlash - rawDt);
       if (comboTimer > 0) {
         comboTimer -= dt;
         if (comboTimer <= 0) combo = 1;
+      }
+
+      for (let ci = chainArcs.length - 1; ci >= 0; ci--) {
+        chainArcs[ci].life -= rawDt;
+        if (chainArcs[ci].life <= 0) chainArcs.splice(ci, 1);
       }
 
       if (world.lightning) {
@@ -2117,8 +2480,48 @@
         }
       }
 
+      // Efeitos ambientes do cenário (funcionam até na tela inicial para mostrar o mundo vivo!)
+      if (world.buildings_fire || world.road_fire) {
+        for (let i = 0; i < fireEmbers.length; i++) {
+          const e = fireEmbers[i];
+          e.x += (e.vx + Math.sin(worldClock * 3 + e.phase) * 16) * dt;
+          e.y += e.vy * dt;
+          if (e.y < -12 || e.x < -12) {
+            e.x = Math.random() * (W + 40);
+            e.y = GROUND_Y - (world.buildings_fire ? (40 + Math.random() * 180) : 6);
+          }
+        }
+      }
+      if (world.snow) {
+        for (let i = 0; i < snowFlakes.length; i++) {
+          const s = snowFlakes[i];
+          s.y += s.spd * dt;
+          s.x += (Math.sin(worldClock * 2.2 + s.sway) * 26 - 18) * dt;
+          if (s.y > GROUND_Y + 6) { s.y = -8; s.x = Math.random() * (W + 40); }
+          if (s.x < -10) s.x = W + 8;
+        }
+      }
+      if (world.helicopters) {
+        for (let i = 0; i < choppers.length; i++) {
+          const ch = choppers[i];
+          ch.x += ch.dir * ch.spd * dt;
+          ch.sweep += dt * 1.4;
+          if (ch.x > W + 70) ch.dir = -1;
+          else if (ch.x < -70) ch.dir = 1;
+        }
+      }
+      if (world.quake && running) {
+        quakeTimer -= dt;
+        if (quakeTimer <= 0) {
+          quakeTimer = 5.4 + Math.random() * 3.0;
+          shakeTimer = Math.max(shakeTimer, 0.36);
+          shakeMag = Math.max(shakeMag, 4.5);
+          spawnBurst(80 + Math.random() * (W - 160), GROUND_Y - 2, pal.accent, 6);
+        }
+      }
+
       if (hitstopTimer > 0) {
-        hitstopTimer -= dt;
+        hitstopTimer -= rawDt;
         return;
       }
 
@@ -2142,7 +2545,7 @@
       for (let i = popups.length - 1; i >= 0; i--) {
         const pp = popups[i];
         pp.y -= 42 * dt;
-        pp.life -= dt;
+        pp.life -= rawDt;
         if (pp.life <= 0) popups.splice(i, 1);
       }
 
@@ -2211,7 +2614,285 @@
         h: (player.sliding ? 26 : player.h) - 6
       };
 
-      // Projéteis de Energia (Poder: Onda de Energia)
+      // ======================================================================
+      // COMPANHEIRO ALIADO ATIVO (CORVO MERGULHADOR / DRONE LASER / LOBO!)
+      // ======================================================================
+      const compType = world.companion || "none";
+      if (compType === "crow" || compType === "drone" || compType === "hound") {
+        const homeX = compType === "hound" ? player.x - 36 : player.x - 30;
+        const homeY = compType === "hound" ? GROUND_Y : (player.y - 74 + Math.sin(compAnim) * 6);
+
+        if (compType === "crow") {
+          if (ally.state === "orbit") {
+            ally.x += (homeX - ally.x) * Math.min(1, dt * 8);
+            ally.y += (homeY - ally.y) * Math.min(1, dt * 8);
+            ally.timer -= dt;
+            if (ally.timer <= 0 && phase !== "puzzle" && phase !== "cutscene") {
+              // Prioridade: inimigo -> barreira quebrável -> boss -> loot aéreo!
+              let bestTarget = null;
+              let bestType = null;
+              let bestDist = 9999;
+              for (let i = 0; i < enemies.length; i++) {
+                const en = enemies[i];
+                if (en.x > player.x - 20 && en.x < W - 24) {
+                  const d = Math.abs(en.x - player.x);
+                  if (d < bestDist) { bestDist = d; bestTarget = en; bestType = "enemy"; }
+                }
+              }
+              if (!bestTarget && boss && boss.x < W - 20) {
+                bestTarget = boss; bestType = "boss";
+              }
+              if (!bestTarget) {
+                for (let i = 0; i < obstacles.length; i++) {
+                  const o = obstacles[i];
+                  if (o.breakable && o.x > player.x + 10 && o.x < W - 30) {
+                    bestTarget = o; bestType = "obstacle"; break;
+                  }
+                }
+              }
+              if (!bestTarget) {
+                for (let i = 0; i < items.length; i++) {
+                  const it = items[i];
+                  if (it.x > player.x - 10 && it.x < player.x + 360) {
+                    bestTarget = it; bestType = "item"; break;
+                  }
+                }
+              }
+              if (bestTarget) {
+                ally.state = "dive";
+                ally.targetType = bestType;
+                ally.targetRef = bestTarget;
+                spawnBurst(ally.x + 8, ally.y + 4, pal.accent, 5);
+              } else {
+                ally.timer = 0.35;
+              }
+            }
+          } else if (ally.state === "dive") {
+            const tr = ally.targetRef;
+            let valid = false;
+            let tx = 0, ty = 0;
+            if (ally.targetType === "enemy" && enemies.includes(tr)) {
+              valid = true; tx = tr.x + tr.w * 0.5; ty = tr.y - tr.h * 0.55;
+            } else if (ally.targetType === "boss" && boss && tr === boss) {
+              valid = true; tx = boss.x + boss.w * 0.5; ty = boss.y - boss.h * 0.65;
+            } else if (ally.targetType === "obstacle" && obstacles.includes(tr)) {
+              valid = true; tx = tr.x + tr.w * 0.5; ty = tr.y - tr.h * 0.5;
+            } else if (ally.targetType === "item" && items.includes(tr)) {
+              valid = true; tx = tr.x; ty = tr.y;
+            }
+            if (!valid) {
+              ally.state = "return";
+            } else {
+              const dx = tx - ally.x;
+              const dy = ty - ally.y;
+              const dist = Math.hypot(dx, dy) || 1;
+              const diveSpd = 660;
+              ally.x += (dx / dist) * diveSpd * dt;
+              ally.y += (dy / dist) * diveSpd * dt;
+              if (Math.random() < 0.38) {
+                particles.push({ x: ally.x, y: ally.y, vx: -40, vy: -10, life: 0.22, maxLife: 0.22, size: 3, color: pal.accent });
+              }
+              if (dist < 30) {
+                if (ally.targetType === "enemy") {
+                  const idx = enemies.indexOf(tr);
+                  if (idx >= 0) hitEnemyFromAlly(idx, 1, "🐦‍⬛ CORVO!");
+                } else if (ally.targetType === "boss" && boss) {
+                  damageBoss(1, undefined, { pierceShield: true });
+                  addPopup(tx, ty - 22, "🐦‍⬛ RASANTE!", pal.accent);
+                } else if (ally.targetType === "obstacle") {
+                  const idx = obstacles.indexOf(tr);
+                  if (idx >= 0) {
+                    obstacles.splice(idx, 1);
+                    statHits++;
+                    bumpCombo();
+                    addScore(70, tx, ty - 20, "🐦‍⬛ CORVO QUEBROU!");
+                    audio.enemyDown();
+                    spawnBurst(tx, ty, pal.accent, 14);
+                  }
+                } else if (ally.targetType === "item") {
+                  const idx = items.indexOf(tr);
+                  if (idx >= 0) {
+                    items.splice(idx, 1);
+                    statItems++;
+                    bumpCombo();
+                    addScore(45, tx, ty - 14, "🐦‍⬛ +LOOT!");
+                    audio.collect(combo);
+                    spawnBurst(tx, ty, pal.secondary, 9);
+                  }
+                }
+                ally.state = "return";
+                ally.targetRef = null;
+                ally.timer = (phase === "combat") ? 1.15 : 1.35;
+              }
+            }
+          } else {
+            const dx = homeX - ally.x;
+            const dy = homeY - ally.y;
+            const dist = Math.hypot(dx, dy) || 1;
+            ally.x += (dx / dist) * Math.min(dist, 520 * dt);
+            ally.y += (dy / dist) * Math.min(dist, 520 * dt);
+            if (dist < 18) ally.state = "orbit";
+          }
+        } else if (compType === "drone") {
+          ally.x += (homeX - ally.x) * Math.min(1, dt * 10);
+          ally.y += (homeY - ally.y) * Math.min(1, dt * 10);
+          ally.timer -= dt;
+          if (ally.timer <= 0 && phase !== "puzzle" && phase !== "cutscene") {
+            let aim = null;
+            let aimKind = null;
+            // 1. Intercepta projéteis do Boss!
+            for (let bi = bossBolts.length - 1; bi >= 0; bi--) {
+              const bb = bossBolts[bi];
+              if (bb.x > player.x && bb.x < W - 40) {
+                bossBolts.splice(bi, 1);
+                ally.aimX = bb.x; ally.aimY = bb.y - bb.h * 0.5;
+                ally.laserFlash = 0.22;
+                spawnBurst(bb.x, bb.y - 6, "#29f2ff", 10);
+                addPopup(bb.x, bb.y - 22, "🛸 INTERCEPTADO!", "#29f2ff");
+                audio.telegraph();
+                ally.timer = 0.9;
+                aimKind = "intercepted";
+                break;
+              }
+            }
+            if (!aimKind) {
+              for (let i = 0; i < enemies.length; i++) {
+                if (enemies[i].x > player.x && enemies[i].x < W - 20) {
+                  aim = { x: enemies[i].x + enemies[i].w * 0.5, y: enemies[i].y - enemies[i].h * 0.5 };
+                  aimKind = "shot";
+                  break;
+                }
+              }
+            }
+            if (!aimKind && boss && boss.x < W - 20) {
+              aim = { x: boss.x + boss.w * 0.5, y: boss.y - boss.h * 0.55 };
+              aimKind = "shot";
+            }
+            if (!aimKind) {
+              for (let i = 0; i < obstacles.length; i++) {
+                if (obstacles[i].breakable && obstacles[i].x > player.x + 15 && obstacles[i].x < W - 30) {
+                  aim = { x: obstacles[i].x + obstacles[i].w * 0.5, y: obstacles[i].y - obstacles[i].h * 0.5 };
+                  aimKind = "shot";
+                  break;
+                }
+              }
+            }
+            if (aimKind === "shot" && aim && allyShots.length < 4) {
+              const dx = aim.x - (ally.x + 16);
+              const dy = aim.y - (ally.y + 6);
+              const d = Math.hypot(dx, dy) || 1;
+              allyShots.push({ x: ally.x + 16, y: ally.y + 6, vx: (dx / d) * 690, vy: (dy / d) * 690, w: 14, h: 6 });
+              ally.aimX = aim.x; ally.aimY = aim.y;
+              ally.laserFlash = 0.16;
+              ally.timer = 0.95;
+            }
+          }
+        } else if (compType === "hound") {
+          // Lobo de rua aliado: corre no chão, pula fendas e dá investida em inimigos/barreiras!
+          const overAllyGap = phase === "run" && roadGaps.some((g) => ally.x + 16 > g.x - 16 && ally.x < g.x + g.w + 10);
+          if (ally.state === "orbit") {
+            ally.x += (homeX - ally.x) * Math.min(1, dt * 8);
+            const targetY = overAllyGap ? GROUND_Y - 58 : GROUND_Y;
+            ally.y += (targetY - ally.y) * Math.min(1, dt * 12);
+            ally.timer -= dt;
+            if (ally.timer <= 0 && phase !== "puzzle" && phase !== "cutscene") {
+              let t = null; let tt = null;
+              for (let i = 0; i < enemies.length; i++) {
+                if (enemies[i].x > player.x && enemies[i].x < player.x + 360) { t = enemies[i]; tt = "enemy"; break; }
+              }
+              if (!t && boss && boss.x < player.x + 420) { t = boss; tt = "boss"; }
+              if (!t) {
+                for (let i = 0; i < obstacles.length; i++) {
+                  if (obstacles[i].breakable && obstacles[i].x > player.x + 10 && obstacles[i].x < player.x + 340) {
+                    t = obstacles[i]; tt = "obstacle"; break;
+                  }
+                }
+              }
+              if (t) {
+                ally.state = "lunge";
+                ally.targetRef = t;
+                ally.targetType = tt;
+              } else {
+                ally.timer = 0.35;
+              }
+            }
+          } else if (ally.state === "lunge") {
+            const tr = ally.targetRef;
+            let tx = 0; let valid = false;
+            if (ally.targetType === "enemy" && enemies.includes(tr)) { tx = tr.x; valid = true; }
+            else if (ally.targetType === "boss" && boss && tr === boss) { tx = boss.x; valid = true; }
+            else if (ally.targetType === "obstacle" && obstacles.includes(tr)) { tx = tr.x; valid = true; }
+            if (!valid) {
+              ally.state = "return";
+            } else {
+              ally.x += 580 * dt;
+              ally.y = GROUND_Y - Math.sin(compAnim * 2) * 5;
+              if (Math.abs(ally.x - tx) < 34) {
+                if (ally.targetType === "enemy") {
+                  const idx = enemies.indexOf(tr);
+                  if (idx >= 0) hitEnemyFromAlly(idx, 2, "🐺 INVESTIDA!");
+                } else if (ally.targetType === "boss" && boss) {
+                  damageBoss(1, undefined, { pierceShield: false });
+                  addPopup(tx, GROUND_Y - 52, "🐺 MORDIDA!", pal.accent);
+                } else if (ally.targetType === "obstacle") {
+                  const idx = obstacles.indexOf(tr);
+                  if (idx >= 0) {
+                    obstacles.splice(idx, 1);
+                    statHits++; bumpCombo();
+                    addScore(75, tx, GROUND_Y - 30, "🐺 RASGOU!");
+                    audio.enemyDown();
+                    spawnBurst(tx + 12, GROUND_Y - 20, pal.accent, 14);
+                  }
+                }
+                ally.state = "return";
+                ally.targetRef = null;
+                ally.timer = 1.45;
+              }
+            }
+          } else {
+            ally.x += (homeX - ally.x) * Math.min(1, dt * 7);
+            ally.y += (GROUND_Y - ally.y) * Math.min(1, dt * 10);
+            if (Math.abs(ally.x - homeX) < 16) ally.state = "orbit";
+          }
+        }
+      }
+
+      // Disparos do Drone Aliado
+      for (let si = allyShots.length - 1; si >= 0; si--) {
+        const sh = allyShots[si];
+        sh.x += sh.vx * dt;
+        sh.y += sh.vy * dt;
+        let hit = false;
+        for (let oi = obstacles.length - 1; oi >= 0; oi--) {
+          const o = obstacles[oi];
+          if (o.breakable && sh.x + sh.w >= o.x && sh.x <= o.x + o.w && sh.y >= o.y - o.h && sh.y <= o.y) {
+            obstacles.splice(oi, 1);
+            statHits++; bumpCombo();
+            addScore(65, o.x, o.y - 24, "🛸 DRONE!");
+            audio.enemyDown();
+            spawnBurst(o.x + o.w / 2, o.y - o.h / 2, "#29f2ff", 12);
+            hit = true; break;
+          }
+        }
+        if (!hit) {
+          for (let ei = enemies.length - 1; ei >= 0; ei--) {
+            const en = enemies[ei];
+            if (sh.x + sh.w >= en.x && sh.x <= en.x + en.w && sh.y >= en.y - en.h && sh.y <= en.y) {
+              hitEnemyFromAlly(ei, 1, "🛸 DRONE LASER!");
+              hit = true; break;
+            }
+          }
+        }
+        if (!hit && boss && sh.x + sh.w >= boss.x && sh.x <= boss.x + boss.w && sh.y >= boss.y - boss.h && sh.y <= boss.y) {
+          damageBoss(1, undefined, { pierceShield: false });
+          hit = true;
+        }
+        if (hit || sh.x > W + 30 || sh.x < -30 || sh.y > H + 30 || sh.y < -30) {
+          allyShots.splice(si, 1);
+        }
+      }
+
+      // Projéteis de Energia / Fogo / Parry Refletido do Jogador
       for (let pi = projectiles.length - 1; pi >= 0; pi--) {
         const pr = projectiles[pi];
         pr.x += pr.vx * dt;
@@ -2222,28 +2903,40 @@
             obstacles.splice(oi, 1);
             statHits++;
             bumpCombo();
-            addScore(65, o.x, o.y - 24, "💥 ONDA!");
-            spawnBurst(o.x + o.w / 2, o.y - o.h / 2, pal.accent, 12);
+            addScore(65, o.x, o.y - 24, pr.fire ? "🔥 CHAMA!" : "💥 ONDA!");
+            spawnBurst(o.x + o.w / 2, o.y - o.h / 2, pr.fire ? "#ff7b24" : pal.accent, 12);
             hitProj = true;
             break;
+          }
+        }
+        if (!hitProj) {
+          for (let ci = bossClones.length - 1; ci >= 0; ci--) {
+            const cl = bossClones[ci];
+            if (pr.x + pr.w >= cl.x && pr.x <= cl.x + cl.w) {
+              bossClones.splice(ci, 1);
+              spawnBurst(cl.x + cl.w / 2, cl.y - cl.h / 2, "#e24bff", 12);
+              addPopup(cl.x + cl.w / 2, cl.y - cl.h - 10, "👾 HOLOGRAMA!", "#e24bff");
+              hitProj = true; break;
+            }
           }
         }
         if (!hitProj) {
           for (let ei = enemies.length - 1; ei >= 0; ei--) {
             const en = enemies[ei];
             if (pr.x + pr.w >= en.x && pr.x <= en.x + en.w) {
-              en.hp--;
-              spawnBurst(en.x + en.w / 2, en.y - en.h / 2, pal.secondary, 12);
+              en.hp -= (pr.dmg || 1);
+              if (pr.fire) { en.burnTimer = 3.0; en.burnTick = 0.85; }
+              spawnBurst(en.x + en.w / 2, en.y - en.h / 2, pr.fire ? "#ff7b24" : pal.secondary, 12);
               hitProj = true;
               if (en.hp <= 0) {
                 const strongBonus = en.strong ? 190 : 130;
                 enemies.splice(ei, 1);
-                combatKillsDone++;
+                if (!en.isMiniDrone) combatKillsDone++;
                 statHits++;
                 bumpCombo();
-                addScore(strongBonus, en.x, en.y - 45, "⚡ ONDA NEON!");
+                addScore(strongBonus, en.x, en.y - 45, pr.fire ? "🔥 CHAMA!" : "⚡ ONDA NEON!");
                 audio.enemyDown();
-                if (combatKillsDone >= combatKillsNeeded) finishCombatOrSpawnBoss();
+                if (!en.isMiniDrone && combatKillsDone >= combatKillsNeeded) finishCombatOrBoss();
               }
               break;
             }
@@ -2251,9 +2944,67 @@
         }
         if (!hitProj && boss && pr.x + pr.w >= boss.x && pr.x <= boss.x + boss.w) {
           hitProj = true;
-          damageBoss(1, "👑 BOSS DERROTADO!");
+          damageBoss(pr.dmg || 1, pr.reflected ? "⚡ PARRY LETAL!" : undefined, {
+            pierceShield: Boolean(pr.reflected || pr.fire),
+            shieldDmg: pr.reflected ? 2 : 1,
+            ignite: Boolean(pr.fire)
+          });
         }
         if (hitProj || pr.x > W + 40) projectiles.splice(pi, 1);
+      }
+
+      // Meteoros no céu (quando world.meteors ativo ou invocados pelo Boss Infernal!)
+      if (world.meteors && phase === "run") {
+        meteorSpawnTimer -= dt;
+        if (meteorSpawnTimer <= 0 && skyMeteors.length < 3) {
+          skyMeteors.push({
+            x: Math.max(90, Math.min(W - 80, player.x + 120 + Math.random() * 420)),
+            y: -40,
+            warnTimer: 0.9,
+            falling: false,
+            vy: 540,
+            r: 13,
+            fromBoss: false
+          });
+          meteorSpawnTimer = 2.4 + Math.random() * 1.8;
+        }
+      }
+      for (let mi = skyMeteors.length - 1; mi >= 0; mi--) {
+        const m = skyMeteors[mi];
+        if (!m.falling) {
+          m.warnTimer -= dt;
+          if (m.warnTimer <= 0) { m.falling = true; m.y = -24; }
+        } else {
+          m.y += m.vy * dt;
+          m.x -= 65 * dt;
+          if (Math.random() < 0.5) {
+            particles.push({ x: m.x, y: m.y, vx: 30, vy: -40, life: 0.25, maxLife: 0.25, size: 3.5, color: "#ff8c2b" });
+          }
+          if (Math.abs((pBox.x + pBox.w / 2) - m.x) < m.r + 14 && Math.abs((pBox.y + pBox.h / 2) - m.y) < m.r + 22) {
+            skyMeteors.splice(mi, 1);
+            hurtPlayer("meteor");
+            continue;
+          }
+          if (m.y >= GROUND_Y - 6) {
+            spawnBurst(m.x, GROUND_Y - 6, "#ff6a1a", 16);
+            shakeTimer = Math.max(shakeTimer, 0.14);
+            shakeMag = Math.max(shakeMag, 5);
+            if (m.fromBoss) {
+              firePools.push({ x: m.x - 30, w: 60, life: 3.8 });
+            }
+            skyMeteors.splice(mi, 1);
+          }
+        }
+      }
+
+      // Poças de lava/fogo no chão (Boss Infernal)
+      for (let fi = firePools.length - 1; fi >= 0; fi--) {
+        const fp = firePools[fi];
+        fp.life -= dt;
+        if (pBox.x + pBox.w > fp.x + 6 && pBox.x < fp.x + fp.w - 6 && pBox.y + pBox.h >= GROUND_Y - 12) {
+          hurtPlayer("fire");
+        }
+        if (fp.life <= 0) firePools.splice(fi, 1);
       }
 
       if (phase === "run") {
@@ -2270,6 +3021,24 @@
         for (let gi = roadGaps.length - 1; gi >= 0; gi--) {
           roadGaps[gi].x -= smoothScroll * dt;
           if (roadGaps[gi].x + roadGaps[gi].w < -40) roadGaps.splice(gi, 1);
+        }
+
+        // Fogo interativo no asfalto (quando world.road_fire ativo)
+        if (world.road_fire) {
+          roadFireSpawnTimer -= dt;
+          if (roadFireSpawnTimer <= 0 && spawnObsTimer > 0.35 && phaseTimer < 16.0) {
+            roadFirePatches.push({ x: W + 30, w: 54 + Math.random() * 22 });
+            roadFireSpawnTimer = 2.6 + Math.random() * 1.6;
+            spawnObsTimer = Math.max(spawnObsTimer, 0.6);
+          }
+        }
+        for (let rfi = roadFirePatches.length - 1; rfi >= 0; rfi--) {
+          const rf = roadFirePatches[rfi];
+          rf.x -= smoothScroll * dt;
+          if (pBox.x + pBox.w > rf.x + 6 && pBox.x < rf.x + rf.w - 6 && pBox.y + pBox.h >= GROUND_Y - 14) {
+            hurtPlayer("fire");
+          }
+          if (rf.x + rf.w < -40) roadFirePatches.splice(rfi, 1);
         }
 
         if (spawnObsTimer <= 0 && phaseTimer < 16.5) {
@@ -2347,16 +3116,46 @@
           enemies.push({
             x: W + 24, y: GROUND_Y, w: strongEn ? 40 : 36, h: strongEn ? 64 : 58,
             hp: eHp, maxHp: eHp, strong: strongEn,
-            state: "approach", timer: 0, vx: (strongEn ? 195 : 155) * spdMult
+            state: "approach", timer: 0, vx: (strongEn ? 195 : 155) * spdMult,
+            burnTimer: 0, burnTick: 0
           });
           spawnEnemyTimer = 1.45;
         }
 
         for (let i = enemies.length - 1; i >= 0; i--) {
           const en = enemies[i];
+          if (en.burnTimer > 0) {
+            en.burnTimer -= dt;
+            en.burnTick -= dt;
+            if (en.burnTick <= 0) {
+              en.burnTick = 0.9;
+              en.hp--;
+              spawnBurst(en.x + en.w / 2, en.y - en.h / 2, "#ff7b24", 8);
+              addPopup(en.x + en.w / 2, en.y - en.h - 10, "🔥 -1", "#ff8c2b");
+              if (en.hp <= 0) {
+                enemies.splice(i, 1);
+                if (!en.isMiniDrone) combatKillsDone++;
+                statHits++; bumpCombo();
+                addScore(en.strong ? 190 : 130, en.x, en.y - 44, "🔥 INCINERADO!");
+                audio.enemyDown();
+                updateHud();
+                if (!en.isMiniDrone && combatKillsDone >= combatKillsNeeded) { finishCombatOrBoss(); break; }
+                continue;
+              }
+            }
+          }
           if (en.state === "approach") {
             en.x -= en.vx * dt;
-            if (en.x < player.x + 220) { en.state = "telegraph"; en.timer = en.strong ? 0.46 : 0.58; audio.telegraph(); }
+            if (en.x < player.x + 220) {
+              en.state = "telegraph";
+              en.timer = en.strong ? 0.46 : 0.58;
+              audio.telegraph();
+              if (hasPower("slowmo") && slowmoCd <= 0) {
+                slowmoTimer = 0.65;
+                slowmoCd = 4.8;
+                addPopup(player.x + 16, player.y - 74, "⏱️ CRONO-REFLEXO!", "#29f2ff");
+              }
+            }
           } else if (en.state === "telegraph") {
             en.timer -= dt;
             if (en.timer <= 0) { en.state = "lunge"; en.timer = 0.7; }
@@ -2377,7 +3176,7 @@
                 audio.telegraph();
               } else {
                 enemies.splice(i, 1);
-                combatKillsDone++;
+                if (!en.isMiniDrone) combatKillsDone++;
                 statHits++;
                 bumpCombo();
                 hitstopTimer = 0.04;
@@ -2388,7 +3187,7 @@
                 vibrate(18);
                 spawnBurst(ex + en.w / 2, ey + 15, pal.accent, 15);
                 updateHud();
-                if (combatKillsDone >= combatKillsNeeded) { finishCombatOrBoss(); break; }
+                if (!en.isMiniDrone && combatKillsDone >= combatKillsNeeded) { finishCombatOrBoss(); break; }
               }
             } else {
               en.x += 90;
@@ -2398,39 +3197,192 @@
           }
         }
 
-        // Boss Especial AI
+        // ====================================================================
+        // BOSS ESPECIAL AI — 4 ARQUÉTIPOS COM MECÂNICAS ÚNICAS!
+        // ====================================================================
         if (boss) {
+          boss.bob += dt * 4;
+          if (boss.burnTimer > 0) {
+            boss.burnTimer -= dt;
+            boss.burnTick -= dt;
+            if (boss.burnTick <= 0) {
+              boss.burnTick = 1.0;
+              damageBoss(1, undefined, { fromBurn: true, pierceShield: true });
+            }
+          }
+        }
+        if (boss) {
+          const p2 = boss.phase2Triggered ? 1.2 : 1.0;
           if (boss.state === "approach") {
             boss.x -= boss.vx * dt;
-            if (boss.x <= W - 180) { boss.x = W - 180; boss.state = "patrol"; boss.timer = 2.1; }
-          } else if (boss.state === "patrol") {
-            boss.boltTimer -= dt;
+            if (boss.x <= W - 184) {
+              boss.x = W - 184;
+              boss.state = "patrol";
+              boss.timer = 2.0;
+              boss.specialTimer = 2.6;
+            }
+          } else if (boss.state === "stunned") {
+            boss.stunTimer -= dt;
+            if (boss.stunTimer <= 0) {
+              boss.state = "patrol";
+              boss.timer = 1.8;
+              boss.specialTimer = 2.2;
+            }
+          } else if (boss.type === "architect") {
+            // 👑 ARQUITETO CINZA: Orbe Dourado Refletível (PARRY) + Onda Sísmica + Investida!
+            if (boss.state === "patrol") {
+              boss.boltTimer -= dt * p2;
+              if (boss.boltTimer <= 0) {
+                boss.boltTimer = 1.65;
+                const isGoldOrb = Math.random() < 0.65 || boss.shieldHp > 0;
+                if (isGoldOrb) {
+                  bossBolts.push({ x: boss.x - 12, y: GROUND_Y - 30, w: 20, h: 20, vx: 300 * spdMult, vy: 0, kind: "orb", reflectable: true });
+                } else {
+                  bossBolts.push({ x: boss.x - 16, y: GROUND_Y, w: 34, h: 16, vx: 375 * spdMult, vy: 0, kind: "shockwave", reflectable: false });
+                }
+                audio.telegraph();
+              }
+              boss.timer -= dt;
+              if (boss.timer <= 0) { boss.state = "telegraph"; boss.timer = 0.68; audio.telegraph(); }
+            } else if (boss.state === "telegraph") {
+              boss.timer -= dt;
+              if (boss.timer <= 0) { boss.state = "charge"; boss.timer = 0.95; }
+            } else if (boss.state === "charge") {
+              boss.x -= 400 * spdMult * dt;
+              boss.timer -= dt;
+              if (boss.x < 85 || boss.timer <= 0) boss.state = "retreat";
+            } else if (boss.state === "retreat") {
+              boss.x += 280 * spdMult * dt;
+              if (boss.x >= W - 184) { boss.x = W - 184; boss.state = "patrol"; boss.timer = 2.0; }
+            }
+          } else if (boss.type === "inferno") {
+            // 🔥 COLOSSO INFERNAL: Bolas de fogo parabólicas -> Poças de lava + Meteoros!
+            boss.y = GROUND_Y - 10 + Math.sin(boss.bob) * 8;
+            boss.boltTimer -= dt * p2;
+            boss.specialTimer -= dt * p2;
             if (boss.boltTimer <= 0) {
               boss.boltTimer = 1.65;
-              bossBolts.push({ x: boss.x - 10, y: GROUND_Y - 26, w: 18, h: 14, vx: 340 * spdMult });
+              const isParryOrb = Math.random() < 0.35;
+              if (isParryOrb) {
+                bossBolts.push({ x: boss.x - 10, y: GROUND_Y - 32, w: 20, h: 20, vx: 295 * spdMult, vy: 0, kind: "orb", reflectable: true });
+              } else {
+                bossBolts.push({ x: boss.x - 8, y: boss.y - boss.h * 0.65, w: 18, h: 18, vx: 240 + Math.random() * 140, vy: -320, gravity: 780, kind: "fireball", reflectable: false });
+              }
               audio.telegraph();
             }
-            boss.timer -= dt;
-            if (boss.timer <= 0) { boss.state = "telegraph"; boss.timer = 0.72; audio.telegraph(); }
-          } else if (boss.state === "telegraph") {
-            boss.timer -= dt;
-            if (boss.timer <= 0) { boss.state = "charge"; boss.timer = 1.05; }
-          } else if (boss.state === "charge") {
-            boss.x -= 410 * spdMult * dt;
-            boss.timer -= dt;
-            if (boss.x < 70 || boss.timer <= 0) { boss.state = "retreat"; }
-          } else if (boss.state === "retreat") {
-            boss.x += 280 * spdMult * dt;
-            if (boss.x >= W - 180) { boss.x = W - 180; boss.state = "patrol"; boss.timer = 2.0; }
+            if (boss.specialTimer <= 0) {
+              boss.specialTimer = boss.phase2Triggered ? 3.4 : 4.6;
+              const count = boss.phase2Triggered ? 3 : 2;
+              for (let mi = 0; mi < count; mi++) {
+                skyMeteors.push({
+                  x: 100 + mi * 200 + Math.random() * 80,
+                  y: -36 - mi * 35,
+                  warnTimer: 0.92 + mi * 0.22,
+                  falling: false,
+                  vy: 560,
+                  r: 14,
+                  fromBoss: true
+                });
+              }
+              addPopup(boss.x + 20, boss.y - boss.h - 18, "☄️ METEOROS!", "#ff7b24");
+              audio.phaseShift();
+            }
+          } else if (boss.type === "glitch") {
+            // 👾 VÍRUS GLITCH: Teleporte + Clones Holográficos + Rajada Diagonal!
+            boss.specialTimer -= dt * p2;
+            boss.boltTimer -= dt * p2;
+            if (boss.specialTimer <= 0) {
+              boss.specialTimer = 4.2;
+              const lanes = [W - 165, W - 310, W - 455];
+              const realSlot = Math.floor(Math.random() * lanes.length);
+              spawnBurst(boss.x + boss.w / 2, boss.y - boss.h / 2, "#e24bff", 14);
+              boss.x = lanes[realSlot];
+              bossClones = [];
+              lanes.forEach((lx, idx) => {
+                if (idx !== realSlot) {
+                  bossClones.push({ x: lx, y: GROUND_Y, w: boss.w, h: boss.h, flicker: Math.random() * 6 });
+                }
+              });
+              addPopup(boss.x + 12, boss.y - boss.h - 20, "👾 TELEPORTE & CLONES!", "#e24bff");
+              audio.phaseShift();
+            }
+            if (boss.boltTimer <= 0) {
+              boss.boltTimer = 1.55;
+              const reflectable = Math.random() < 0.45;
+              bossBolts.push({
+                x: boss.x - 10,
+                y: GROUND_Y - 28 - Math.random() * 34,
+                w: 18, h: 16,
+                vx: 330 * spdMult,
+                vy: (Math.random() - 0.5) * 60,
+                kind: reflectable ? "orb" : "glitch",
+                reflectable
+              });
+              audio.telegraph();
+            }
+          } else if (boss.type === "titan") {
+            // 🤖 MECHA TITAN: Canhão Laser Alto/Baixo (SLIDE ou PULE!) + Drones de Escolta!
+            boss.specialTimer -= dt * p2;
+            boss.boltTimer -= dt * p2;
+            if (!bossLaser && boss.specialTimer <= 0) {
+              const lane = Math.random() < 0.5 ? "high" : "low";
+              bossLaser = {
+                lane,
+                y: lane === "high" ? GROUND_Y - 46 : GROUND_Y - 14,
+                phase: "warn",
+                timer: 0.95
+              };
+              boss.specialTimer = boss.phase2Triggered ? 3.2 : 4.2;
+              addPopup(W * 0.5, 110, lane === "high" ? "⬇ SLIDE! LASER ALTO!" : "⬆ PULE! LASER BAIXO!", "#ff3b5c");
+              audio.telegraph();
+              if (hasPower("slowmo") && slowmoCd <= 0) {
+                slowmoTimer = 0.7;
+                slowmoCd = 4.8;
+                addPopup(player.x + 16, player.y - 74, "⏱️ CRONO-REFLEXO!", "#29f2ff");
+              }
+            }
+            if (boss.boltTimer <= 0) {
+              boss.boltTimer = 2.0;
+              if (enemies.length < 1 && Math.random() < 0.55) {
+                enemies.push({
+                  x: boss.x - 24, y: GROUND_Y, w: 30, h: 36,
+                  hp: 1, maxHp: 1, strong: false, isMiniDrone: true,
+                  state: "approach", timer: 0, vx: 185 * spdMult, burnTimer: 0, burnTick: 0
+                });
+                addPopup(boss.x, boss.y - boss.h - 14, "🤖 DRONE ESCOLTA!", pal.warn);
+              } else {
+                bossBolts.push({ x: boss.x - 10, y: GROUND_Y - 28, w: 20, h: 18, vx: 315 * spdMult, vy: 0, kind: "orb", reflectable: true });
+              }
+              audio.telegraph();
+            }
+          }
+
+          // Laser ativo do Mecha Titan
+          if (bossLaser) {
+            bossLaser.timer -= dt;
+            if (bossLaser.phase === "warn" && bossLaser.timer <= 0) {
+              bossLaser.phase = "fire";
+              bossLaser.timer = 0.72;
+              shakeTimer = Math.max(shakeTimer, 0.25);
+              shakeMag = Math.max(shakeMag, 5);
+              audio.attack();
+            } else if (bossLaser.phase === "fire") {
+              const lyTop = bossLaser.y - 10;
+              const lyBot = bossLaser.y + 10;
+              if (pBox.y < lyBot && pBox.y + pBox.h > lyTop) {
+                hurtPlayer("boss");
+              }
+              if (bossLaser.timer <= 0) bossLaser = null;
+            }
           }
 
           if (boss) {
             const bx = boss.x, by = boss.y - boss.h;
             if (pBox.x < bx + boss.w - 6 && pBox.x + pBox.w > bx + 6 && pBox.y < by + boss.h - 6 && pBox.y + pBox.h > by + 6) {
-              if (player.vy > 80 && pBox.y + pBox.h < by + 32) {
+              if (player.vy > 80 && pBox.y + pBox.h < by + 36) {
                 player.vy = -530;
                 player.jumpsLeft = hasPower("dash") ? 2 : 1;
-                damageBoss(2, "👑 BOSS DERROTADO!");
+                damageBoss(2, undefined, { pierceShield: true, shieldDmg: 1 });
               } else {
                 boss.x = Math.min(W - 120, boss.x + 80);
                 hurtPlayer("boss");
@@ -2441,12 +3393,29 @@
           for (let bi = bossBolts.length - 1; bi >= 0; bi--) {
             const bb = bossBolts[bi];
             bb.x -= bb.vx * dt;
+            if (bb.gravity) bb.vy = (bb.vy || 0) + bb.gravity * dt;
+            if (bb.vy) bb.y += bb.vy * dt;
+
+            // Bola de fogo do Boss Infernal explode no asfalto e cria poça de lava!
+            if (bb.kind === "fireball" && bb.y >= GROUND_Y - 4) {
+              firePools.push({ x: bb.x - 32, w: 66, life: 4.4 });
+              spawnBurst(bb.x, GROUND_Y - 6, "#ff6a1a", 14);
+              bossBolts.splice(bi, 1);
+              continue;
+            }
+
+            if (hasPower("slowmo") && slowmoCd <= 0 && bb.x < player.x + 145 && bb.x > player.x + 40) {
+              slowmoTimer = 0.62;
+              slowmoCd = 4.8;
+              addPopup(player.x + 16, player.y - 74, "⏱️ CRONO-REFLEXO!", "#29f2ff");
+            }
+
             if (pBox.x < bb.x + bb.w && pBox.x + pBox.w > bb.x && pBox.y < bb.y && pBox.y + pBox.h > bb.y - bb.h) {
               bossBolts.splice(bi, 1);
               hurtPlayer("boss");
               continue;
             }
-            if (bb.x < -30) bossBolts.splice(bi, 1);
+            if (bb.x < -40 || bb.y > H + 30) bossBolts.splice(bi, 1);
           }
         }
       } else if (phase === "puzzle") {
@@ -2522,6 +3491,33 @@
       // 1. Céu + Textura Topográfica + Estrelas + Lua (1 drawImage!)
       ctx.drawImage(skyLayer, 0, 0);
 
+      // 1B. Aurora Cyber no Céu (`world.aurora`)
+      if (world.aurora) {
+        for (let band = 0; band < 3; band++) {
+          ctx.beginPath();
+          const baseY = 42 + band * 26;
+          ctx.moveTo(0, baseY);
+          for (let ax = 0; ax <= W; ax += 40) {
+            const ay = baseY + Math.sin(ax * 0.012 + worldClock * (1.1 + band * 0.35) + band) * 16;
+            ctx.lineTo(ax, ay);
+          }
+          ctx.lineTo(W, baseY + 34);
+          ctx.lineTo(0, baseY + 34);
+          ctx.closePath();
+          ctx.fillStyle = band === 0 ? "rgba(57, 255, 143, 0.12)" : band === 1 ? "rgba(41, 242, 255, 0.11)" : "rgba(226, 75, 255, 0.10)";
+          ctx.fill();
+        }
+      }
+
+      // 1C. Clarão quente no horizonte se Prédios estiverem em Chamas (`world.buildings_fire`)
+      if (world.buildings_fire) {
+        const flicker = 0.16 + Math.sin(worldClock * 11) * 0.04;
+        ctx.fillStyle = `rgba(255, 72, 12, ${flicker})`;
+        ctx.fillRect(0, GROUND_Y - 220, W, 220);
+        ctx.fillStyle = `rgba(255, 165, 28, ${flicker * 0.55})`;
+        ctx.fillRect(0, GROUND_Y - 120, W, 120);
+      }
+
       // Relâmpago (se ativo via Chat Mutante)
       if (lightningFlash > 0.05) {
         ctx.fillStyle = `rgba(255, 255, 255, ${lightningFlash * 0.22})`;
@@ -2534,6 +3530,33 @@
         ctx.lineTo(lightningBoltX + 14, 128);
         ctx.lineTo(lightningBoltX - 12, 210);
         ctx.stroke();
+      }
+
+      // 1D. Helicópteros de Patrulha com Holofotes (`world.helicopters`)
+      if (world.helicopters) {
+        for (let hi = 0; hi < choppers.length; hi++) {
+          const ch = choppers[hi];
+          const hx = ch.x, hy = ch.y;
+          // Holofote volumétrico varrendo a cidade
+          const beamX = hx + Math.sin(ch.sweep) * 110;
+          ctx.fillStyle = "rgba(215, 255, 230, 0.09)";
+          ctx.beginPath();
+          ctx.moveTo(hx, hy + 8);
+          ctx.lineTo(beamX - 38, GROUND_Y);
+          ctx.lineTo(beamX + 38, GROUND_Y);
+          ctx.closePath();
+          ctx.fill();
+          // Corpo pixel-art do helicóptero
+          ctx.fillStyle = "#12181c";
+          ctx.fillRect(hx - 14, hy, 28, 10);
+          ctx.fillRect(ch.dir > 0 ? hx - 26 : hx + 14, hy + 3, 12, 3);
+          ctx.fillStyle = pal.accent;
+          ctx.fillRect(ch.dir > 0 ? hx + 6 : hx - 12, hy + 2, 6, 4);
+          // Hélice girando
+          const rotW = 14 + Math.abs(Math.sin(worldClock * 38 + hi)) * 18;
+          ctx.fillStyle = pal.secondary;
+          ctx.fillRect(hx - rotW, hy - 4, rotW * 2, 2);
+        }
       }
 
       // Letreiro Holográfico Flutuante no Céu (`sky_tags`!)
@@ -2562,6 +3585,70 @@
       ctx.drawImage(farLayer, fx, 0);
       ctx.drawImage(farLayer, fx + W, 0);
 
+      // 2B. FOGO ANIMADO NOS PRÉDIOS (`world.buildings_fire`) — labaredas, janelas em chamas & fumaça!
+      if (world.buildings_fire && activeBuildings.length > 0) {
+        for (let rep = 0; rep < 2; rep++) {
+          const offsetX = fx + rep * W;
+          for (let bi = 0; bi < activeBuildings.length; bi++) {
+            const b = activeBuildings[bi];
+            const bx = b.x + offsetX;
+            if (bx + b.w < -20 || bx > W + 20) continue;
+            const by = GROUND_Y - b.h;
+
+            // Fumaça subindo do telhado
+            ctx.fillStyle = "rgba(24, 14, 10, 0.36)";
+            for (let si = 0; si < 3; si++) {
+              const sPhase = (worldClock * 0.9 + bi * 0.7 + si * 0.35) % 1;
+              const sx = bx + (b.w * (0.22 + si * 0.28)) - sPhase * 22;
+              const sy = by - 14 - sPhase * 52;
+              const sr = 8 + sPhase * 12;
+              ctx.fillRect((sx - sr * 0.5) | 0, (sy - sr * 0.5) | 0, sr | 0, sr | 0);
+            }
+
+            // Labaredas pixel-art em 3 camadas ao longo de todo o telhado!
+            const step = 14;
+            for (let lx = bx + 4; lx < bx + b.w - 8; lx += step) {
+              const wave = Math.sin(worldClock * 13 + lx * 0.18 + bi * 2.1);
+              const fh = 18 + ((lx * 7 + bi * 13) % 16) + wave * 7;
+              // Camada externa vermelha
+              ctx.fillStyle = "#ff2e00";
+              ctx.fillRect(lx | 0, (by - fh) | 0, 12, (fh + 4) | 0);
+              // Camada média laranja
+              ctx.fillStyle = "#ff8200";
+              ctx.fillRect((lx + 2) | 0, (by - fh * 0.72) | 0, 8, (fh * 0.72 + 2) | 0);
+              // Núcleo amarelo vivo
+              ctx.fillStyle = "#ffe54d";
+              ctx.fillRect((lx + 4) | 0, (by - fh * 0.4) | 0, 4, (fh * 0.4 + 1) | 0);
+            }
+
+            // Chamas saindo das janelas superiores!
+            const winFlameY = by + 42 + (bi % 3) * 22;
+            if (winFlameY < GROUND_Y - 88) {
+              const wf = 8 + Math.abs(Math.sin(worldClock * 15 + bi)) * 8;
+              ctx.fillStyle = "#ff6200";
+              ctx.fillRect((bx + 12) | 0, (winFlameY - wf * 0.5) | 0, 10, wf | 0);
+              ctx.fillStyle = "#ffea61";
+              ctx.fillRect((bx + 14) | 0, (winFlameY - wf * 0.25) | 0, 6, (wf * 0.55) | 0);
+              if (b.w > 78) {
+                ctx.fillStyle = "#ff6200";
+                ctx.fillRect((bx + b.w - 24) | 0, (winFlameY + 14 - wf * 0.4) | 0, 10, wf | 0);
+                ctx.fillStyle = "#ffea61";
+                ctx.fillRect((bx + b.w - 22) | 0, (winFlameY + 14 - wf * 0.2) | 0, 6, (wf * 0.5) | 0);
+              }
+            }
+          }
+        }
+      }
+
+      // Brasas subindo pelo cenário quando há fogo nos prédios ou na rua
+      if (world.buildings_fire || world.road_fire) {
+        for (let i = 0; i < fireEmbers.length; i++) {
+          const e = fireEmbers[i];
+          ctx.fillStyle = i % 3 === 0 ? "#ffe54d" : i % 2 === 0 ? "#ff7b00" : "#ff3300";
+          ctx.fillRect(e.x | 0, e.y | 0, e.size, e.size);
+        }
+      }
+
       // 3. Muros da Rua + Textura Bold Topographic + `wall_tags` (2 drawImages!)
       const nx = -scrollNear;
       ctx.drawImage(nearLayer, nx, GROUND_Y - 130);
@@ -2573,11 +3660,15 @@
         ctx.fillRect(0, GROUND_Y - 42, W, 42);
       }
 
-      // 4. Asfalto com Grade Oficial (1 drawImage + faixas + `road_tags` + Fendas!)
+      // 4. Asfalto com Grade Oficial (1 drawImage + faixas + `road_tags` + Fendas + Fogo!)
       ctx.drawImage(roadLayer, 0, GROUND_Y);
       ctx.fillStyle = pal.accentSoft;
       for (let x = -roadOffset; x < W + 64; x += 64) {
         ctx.fillRect(x, GROUND_Y + 26, 32, 4);
+      }
+      if (world.road_fire) {
+        ctx.fillStyle = "rgba(255, 82, 16, 0.35)";
+        ctx.fillRect(0, GROUND_Y, W, 4);
       }
       if (roadGaps.length > 0) {
         for (let gi = 0; gi < roadGaps.length; gi++) {
@@ -2591,6 +3682,21 @@
           ctx.fillRect(gap.x + 2, GROUND_Y + 2, gap.w - 4, 6);
         }
       }
+      // Poças de lava do Boss Infernal & Fogo no Asfalto
+      const drawGroundFlames = (x0, w0) => {
+        ctx.fillStyle = "rgba(255, 62, 0, 0.65)";
+        ctx.fillRect(x0, GROUND_Y - 3, w0, 8);
+        for (let fx2 = x0 + 2; fx2 < x0 + w0 - 6; fx2 += 10) {
+          const fh = 10 + Math.abs(Math.sin(worldClock * 16 + fx2 * 0.25)) * 12;
+          ctx.fillStyle = "#ff2e00";
+          ctx.fillRect(fx2 | 0, (GROUND_Y - fh) | 0, 8, fh | 0);
+          ctx.fillStyle = "#ffae19";
+          ctx.fillRect((fx2 + 2) | 0, (GROUND_Y - fh * 0.6) | 0, 4, (fh * 0.6) | 0);
+        }
+      };
+      for (let fi = 0; fi < firePools.length; fi++) drawGroundFlames(firePools[fi].x, firePools[fi].w);
+      for (let rfi = 0; rfi < roadFirePatches.length; rfi++) drawGroundFlames(roadFirePatches[rfi].x, roadFirePatches[rfi].w);
+
       const rTags = Array.isArray(world.road_tags) ? world.road_tags : [];
       if (rTags.length > 0) {
         const rt = rTags[rTags.length - 1];
@@ -2600,6 +3706,30 @@
         ctx.font = "bold 14px 'Share Tech Mono', monospace";
         ctx.fillText(rt.text.slice(0, 38), rx, GROUND_Y + 58);
         ctx.globalAlpha = 1;
+      }
+
+      // 4B. Meteoros no Céu (`skyMeteors`) com aviso vermelho vertical!
+      for (let mi = 0; mi < skyMeteors.length; mi++) {
+        const m = skyMeteors[mi];
+        if (!m.falling) {
+          const pulse = 0.22 + Math.abs(Math.sin(worldClock * 18)) * 0.35;
+          ctx.fillStyle = `rgba(255, 60, 40, ${pulse})`;
+          ctx.fillRect(m.x - 14, 0, 28, GROUND_Y);
+          ctx.fillStyle = "#ffe54d";
+          ctx.font = "bold 11px 'Share Tech Mono', monospace";
+          ctx.textAlign = "center";
+          ctx.fillText("☄️!", m.x, GROUND_Y - 12);
+          ctx.textAlign = "left";
+        } else {
+          ctx.fillStyle = "#ff3300";
+          ctx.beginPath();
+          ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = "#ffe54d";
+          ctx.beginPath();
+          ctx.arc(m.x, m.y, m.r * 0.55, 0, Math.PI * 2);
+          ctx.fill();
+        }
       }
 
       // 5. Coletáveis Pixel Art
@@ -2645,9 +3775,9 @@
       for (let i = 0; i < enemies.length; i++) {
         const en = enemies[i];
         const ex = en.x, ey = en.y - en.h;
-        ctx.fillStyle = en.state === "telegraph" ? "#5a4b14" : (en.strong ? "#2a1420" : "#2e3238");
+        ctx.fillStyle = en.state === "telegraph" ? "#5a4b14" : (en.isMiniDrone ? "#1b2832" : en.strong ? "#2a1420" : "#2e3238");
         ctx.fillRect(ex, ey, en.w, en.h);
-        ctx.strokeStyle = en.state === "telegraph" ? pal.warn : (en.strong ? pal.secondary : pal.hazard);
+        ctx.strokeStyle = en.burnTimer > 0 ? "#ff7b24" : (en.state === "telegraph" ? pal.warn : (en.strong ? pal.secondary : pal.hazard));
         ctx.lineWidth = en.strong ? 3 : 2.5;
         ctx.strokeRect(ex, ey, en.w, en.h);
         if (en.strong) {
@@ -2657,6 +3787,10 @@
         }
         ctx.fillStyle = en.state === "telegraph" ? pal.warn : pal.hazard;
         ctx.fillRect(ex + 5, ey + 11, 16, 7);
+        if (en.burnTimer > 0) {
+          ctx.fillStyle = "#ff7b24";
+          ctx.fillRect(ex + 4, ey - 6, en.w - 8, 5);
+        }
         if (en.state === "telegraph") {
           ctx.fillStyle = pal.warn;
           ctx.font = "bold 16px 'Share Tech Mono', monospace";
@@ -2670,80 +3804,249 @@
         }
       }
 
-      // 7B. Boss Especial & Pulsos do Boss
+      // 7B. Clones Holográficos (Boss Vírus Glitch)
+      for (let ci = 0; ci < bossClones.length; ci++) {
+        const cl = bossClones[ci];
+        const cx = cl.x, cy = cl.y - cl.h;
+        ctx.save();
+        ctx.globalAlpha = 0.42 + Math.sin(worldClock * 18 + cl.flicker) * 0.14;
+        ctx.fillStyle = "rgba(42, 8, 66, 0.7)";
+        ctx.fillRect(cx, cy, cl.w, cl.h);
+        ctx.setLineDash([5, 4]);
+        ctx.strokeStyle = "#29f2ff";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(cx, cy, cl.w, cl.h);
+        ctx.fillStyle = "#29f2ff";
+        ctx.font = "bold 10px 'Share Tech Mono', monospace";
+        ctx.fillText("???", cx + 18, cy + 28);
+        ctx.restore();
+      }
+
+      // 7C. Boss Especial (4 Arquétipos Visuais + Escudo + Laser!)
       if (boss) {
         const bx = boss.x, by = boss.y - boss.h;
-        ctx.fillStyle = boss.state === "telegraph" ? "#5a3210" : "#1f0c18";
+        const isStunned = boss.state === "stunned";
+        const bodyColor = isStunned ? "#382c10"
+          : boss.type === "inferno" ? "#2d0b04"
+          : boss.type === "glitch" ? "#1d062e"
+          : boss.type === "titan" ? "#182028"
+          : (boss.state === "telegraph" ? "#5a3210" : "#1f0c18");
+        const strokeColor = isStunned ? "#ffe54d"
+          : boss.type === "inferno" ? "#ff6a1a"
+          : boss.type === "glitch" ? "#e24bff"
+          : boss.type === "titan" ? "#29f2ff"
+          : (boss.state === "telegraph" ? pal.warn : pal.hazard);
+
+        ctx.fillStyle = bodyColor;
         ctx.fillRect(bx, by, boss.w, boss.h);
-        ctx.strokeStyle = boss.state === "telegraph" ? pal.warn : pal.hazard;
+        ctx.strokeStyle = strokeColor;
         ctx.lineWidth = 3.5;
         ctx.strokeRect(bx, by, boss.w, boss.h);
-        ctx.fillStyle = pal.warn;
-        ctx.fillRect(bx + 8, by + 16, 20, 10);
-        ctx.fillRect(bx + 36, by + 16, 20, 10);
-        ctx.fillStyle = pal.hazard;
-        ctx.fillRect(bx + 10, by - 9, 10, 9);
-        ctx.fillRect(bx + boss.w - 20, by - 9, 10, 9);
+
+        // Detalhes únicos por arquétipo!
+        if (boss.type === "inferno") {
+          // Chamas nos ombros do Colosso Infernal
+          for (let fx3 = bx + 4; fx3 < bx + boss.w - 8; fx3 += 12) {
+            const fh = 12 + Math.abs(Math.sin(worldClock * 16 + fx3)) * 12;
+            ctx.fillStyle = "#ff4500";
+            ctx.fillRect(fx3, by - fh, 9, fh);
+            ctx.fillStyle = "#ffe54d";
+            ctx.fillRect(fx3 + 2, by - fh * 0.55, 5, fh * 0.55);
+          }
+          ctx.fillStyle = "#ffe54d";
+          ctx.fillRect(bx + 10, by + 20, 20, 9);
+          ctx.fillRect(bx + boss.w - 30, by + 20, 20, 9);
+        } else if (boss.type === "glitch") {
+          ctx.fillStyle = "#e24bff";
+          ctx.fillRect(bx + 10, by + 16, boss.w - 20, 12);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(bx + boss.w * 0.5 - 6, by + boss.h * 0.5 - 6, 12, 12);
+        } else if (boss.type === "titan") {
+          // Canhão frontal do Mecha Titan
+          ctx.fillStyle = "#29f2ff";
+          ctx.fillRect(bx - 16, by + boss.h * 0.48, 18, 14);
+          ctx.fillStyle = "#ff3b5c";
+          ctx.fillRect(bx + 10, by + 18, boss.w - 20, 10);
+        } else {
+          // Arquiteto Cinza
+          ctx.fillStyle = pal.warn;
+          ctx.fillRect(bx + 8, by + 16, 20, 10);
+          ctx.fillRect(bx + boss.w - 28, by + 16, 20, 10);
+          ctx.fillStyle = pal.hazard;
+          ctx.fillRect(bx + 10, by - 9, 10, 9);
+          ctx.fillRect(bx + boss.w - 20, by - 9, 10, 9);
+        }
+
+        // Escudo de Frequência do Arquiteto Cinza
+        if (boss.shieldHp > 0) {
+          ctx.strokeStyle = "#29f2ff";
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.arc(bx + boss.w * 0.5, by + boss.h * 0.5, boss.h * 0.62, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+
         ctx.font = "bold 11px 'Share Tech Mono', monospace";
-        ctx.fillStyle = pal.warn;
-        ctx.fillText("👑 BOSS", bx + 6, by - 14);
+        ctx.fillStyle = isStunned ? "#ffe54d" : strokeColor;
+        const tagTop = isStunned ? "⚡ ATORDOADO 2x!" : (boss.shieldHp > 0 ? `🛡️ ESCUDO (${boss.shieldHp})` : `👑 ${boss.name}`);
+        ctx.fillText(tagTop, bx - 6, by - 14);
+
         // Barra de vida do Boss no topo do canvas
-        ctx.fillStyle = "rgba(0,0,0,0.78)";
-        ctx.fillRect(W * 0.5 - 150, 14, 300, 18);
-        ctx.fillStyle = pal.hazard;
-        ctx.fillRect(W * 0.5 - 148, 16, 296 * Math.max(0, boss.hp / boss.maxHp), 14);
+        ctx.fillStyle = "rgba(0,0,0,0.8)";
+        ctx.fillRect(W * 0.5 - 165, 14, 330, 18);
+        ctx.fillStyle = strokeColor;
+        ctx.fillRect(W * 0.5 - 163, 16, 326 * Math.max(0, boss.hp / boss.maxHp), 14);
         ctx.strokeStyle = pal.warn;
         ctx.lineWidth = 1.5;
-        ctx.strokeRect(W * 0.5 - 150, 14, 300, 18);
+        ctx.strokeRect(W * 0.5 - 165, 14, 330, 18);
         ctx.fillStyle = "#ffffff";
         ctx.font = "bold 10px 'Share Tech Mono', monospace";
         ctx.textAlign = "center";
-        ctx.fillText(`ARQUITETO CINZA · HP ${boss.hp}/${boss.maxHp}`, W * 0.5, 27);
+        ctx.fillText(`${boss.name} · HP ${boss.hp}/${boss.maxHp}${boss.shieldHp > 0 ? " · 🛡️ ESCUDO" : ""}`, W * 0.5, 27);
         ctx.textAlign = "left";
       }
+
+      // Laser de Tela Inteira do Boss Mecha Titan
+      if (bossLaser && boss) {
+        if (bossLaser.phase === "warn") {
+          const pulse = 0.25 + Math.abs(Math.sin(worldClock * 24)) * 0.45;
+          ctx.fillStyle = `rgba(255, 59, 92, ${pulse})`;
+          ctx.fillRect(0, bossLaser.y - 4, boss.x, 8);
+          ctx.fillStyle = "#ffe54d";
+          ctx.font = "bold 12px 'Share Tech Mono', monospace";
+          ctx.fillText(bossLaser.lane === "high" ? "⬇ SLIDE! LASER ALTO!" : "⬆ PULE! LASER BAIXO!", 180, bossLaser.y - 10);
+        } else {
+          ctx.fillStyle = "rgba(255, 59, 92, 0.35)";
+          ctx.fillRect(0, bossLaser.y - 14, boss.x, 28);
+          ctx.fillStyle = "#ff3b5c";
+          ctx.fillRect(0, bossLaser.y - 8, boss.x, 16);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, bossLaser.y - 3, boss.x, 6);
+        }
+      }
+
+      // Projéteis do Boss (Orbe Dourado Refletível / Onda Sísmica / Bola de Fogo / Glitch)
       for (let bi = 0; bi < bossBolts.length; bi++) {
         const bb = bossBolts[bi];
-        ctx.fillStyle = pal.hazard;
-        ctx.fillRect(bb.x, bb.y - bb.h, bb.w, bb.h);
-        ctx.fillStyle = pal.warn;
-        ctx.fillRect(bb.x + 3, bb.y - bb.h + 3, bb.w - 6, bb.h - 6);
+        if (bb.kind === "orb" || bb.reflectable) {
+          ctx.fillStyle = "rgba(255, 210, 63, 0.35)";
+          ctx.beginPath();
+          ctx.arc(bb.x + bb.w / 2, bb.y - bb.h / 2, bb.w * 0.72, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = "#ffd23f";
+          ctx.beginPath();
+          ctx.arc(bb.x + bb.w / 2, bb.y - bb.h / 2, bb.w * 0.46, 0, Math.PI * 2);
+          ctx.fill();
+        } else if (bb.kind === "fireball") {
+          ctx.fillStyle = "#ff3300";
+          ctx.beginPath();
+          ctx.arc(bb.x + bb.w / 2, bb.y - bb.h / 2, bb.w * 0.58, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = "#ffe54d";
+          ctx.beginPath();
+          ctx.arc(bb.x + bb.w / 2, bb.y - bb.h / 2, bb.w * 0.3, 0, Math.PI * 2);
+          ctx.fill();
+        } else if (bb.kind === "shockwave") {
+          ctx.fillStyle = "#29f2ff";
+          ctx.fillRect(bb.x, bb.y - bb.h, bb.w, bb.h);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(bb.x + 4, bb.y - bb.h + 2, bb.w - 8, 5);
+        } else {
+          ctx.fillStyle = bb.kind === "glitch" ? "#e24bff" : pal.hazard;
+          ctx.fillRect(bb.x, bb.y - bb.h, bb.w, bb.h);
+          ctx.fillStyle = pal.warn;
+          ctx.fillRect(bb.x + 3, bb.y - bb.h + 3, bb.w - 6, bb.h - 6);
+        }
       }
 
-      // 7C. Projéteis de Onda de Energia (Poder)
+      // 7D. Projéteis do Jogador (Onda / Chama / Parry Refletido) & Disparos do Drone Aliado
       for (let pi = 0; pi < projectiles.length; pi++) {
         const pr = projectiles[pi];
-        ctx.fillStyle = pal.accentSoft;
+        const pCol = pr.reflected ? "#ffd23f" : pr.fire ? "#ff7b24" : pal.accent;
+        const pGlow = pr.reflected ? "rgba(255,210,63,0.32)" : pr.fire ? "rgba(255,100,20,0.32)" : pal.accentSoft;
+        ctx.fillStyle = pGlow;
         ctx.fillRect(pr.x - 4, pr.y - pr.h / 2 - 3, pr.w + 8, pr.h + 6);
-        ctx.fillStyle = pal.accent;
+        ctx.fillStyle = pCol;
         ctx.fillRect(pr.x, pr.y - pr.h / 2, pr.w, pr.h);
       }
+      for (let si = 0; si < allyShots.length; si++) {
+        const sh = allyShots[si];
+        ctx.fillStyle = "rgba(41, 242, 255, 0.35)";
+        ctx.fillRect(sh.x - 2, sh.y - 4, sh.w + 4, sh.h + 2);
+        ctx.fillStyle = "#29f2ff";
+        ctx.fillRect(sh.x, sh.y - 2, sh.w, sh.h - 2);
+      }
 
-      // 8. Companheiro Aliado (Corvo Neon ou Mini Drone via Chat Mutante!)
-      if (world.companion === "crow" || world.companion === "drone") {
-        const cx = player.x - 36;
-        const cy = player.y - 68 + Math.sin(compAnim) * 6;
+      // 7E. Raios em Cadeia (`chainArcs`)
+      for (let ci = 0; ci < chainArcs.length; ci++) {
+        const arc = chainArcs[ci];
+        ctx.strokeStyle = "#29f2ff";
+        ctx.lineWidth = 2.6;
+        ctx.beginPath();
+        ctx.moveTo(arc.x1, arc.y1);
+        ctx.lineTo((arc.x1 + arc.x2) * 0.5, (arc.y1 + arc.y2) * 0.5 - 16);
+        ctx.lineTo(arc.x2, arc.y2);
+        ctx.stroke();
+      }
+
+      // 8. Companheiro Aliado ATIVO (Corvo Mergulhador / Drone Laser / Lobo de Rua!)
+      if (world.companion === "crow" || world.companion === "drone" || world.companion === "hound") {
+        const cx = running ? ally.x : (player.x - 36);
+        const cy = running
+          ? ally.y
+          : (world.companion === "hound" ? GROUND_Y : (player.y - 68 + Math.sin(compAnim) * 6));
         if (world.companion === "crow") {
-          const wing = Math.sin(compAnim * 2.2) * 7;
+          const diving = ally.state === "dive";
+          const wing = Math.sin(compAnim * (diving ? 4.2 : 2.2)) * 8;
           ctx.fillStyle = "#0e1114";
-          ctx.fillRect(cx, cy, 16, 9);
-          ctx.strokeStyle = pal.accent;
-          ctx.lineWidth = 1.6;
+          ctx.fillRect(cx, cy, 18, 10);
+          ctx.strokeStyle = diving ? pal.warn : pal.accent;
+          ctx.lineWidth = diving ? 2.2 : 1.7;
           ctx.beginPath();
           ctx.moveTo(cx + 2, cy + 4);
-          ctx.lineTo(cx - 8, cy - 3 + wing);
-          ctx.moveTo(cx + 12, cy + 4);
-          ctx.lineTo(cx + 22, cy - 3 - wing);
+          ctx.lineTo(cx - 10, cy - 4 + wing);
+          ctx.moveTo(cx + 14, cy + 4);
+          ctx.lineTo(cx + 26, cy - 4 - wing);
           ctx.stroke();
-          ctx.fillStyle = pal.accent;
-          ctx.fillRect(cx + 12, cy + 2, 3, 3);
-        } else {
+          // Bico e olho neon
+          ctx.fillStyle = diving ? "#ffe54d" : pal.accent;
+          ctx.fillRect(cx + 14, cy + 2, 4, 3);
+          ctx.fillRect(cx + 18, cy + 4, 4, 2);
+        } else if (world.companion === "drone") {
+          if (ally.laserFlash > 0) {
+            ctx.strokeStyle = "rgba(41, 242, 255, 0.72)";
+            ctx.lineWidth = 1.6;
+            ctx.beginPath();
+            ctx.moveTo(cx + 16, cy + 6);
+            ctx.lineTo(ally.aimX, ally.aimY);
+            ctx.stroke();
+          }
           ctx.fillStyle = "#16241a";
-          ctx.fillRect(cx, cy, 18, 12);
-          ctx.strokeStyle = pal.secondary;
-          ctx.lineWidth = 1.5;
-          ctx.strokeRect(cx, cy, 18, 12);
+          ctx.fillRect(cx, cy, 20, 12);
+          ctx.strokeStyle = "#29f2ff";
+          ctx.lineWidth = 1.6;
+          ctx.strokeRect(cx, cy, 20, 12);
           ctx.fillStyle = pal.accent;
-          ctx.fillRect(cx + 10, cy + 4, 6, 4);
+          ctx.fillRect(cx + 12, cy + 4, 6, 4);
+        } else {
+          // Lobo de Rua Cyber
+          const hy = cy - 22;
+          const lunging = ally.state === "lunge";
+          ctx.fillStyle = "#121814";
+          ctx.fillRect(cx, hy + 4, 26, 12);
+          ctx.strokeStyle = lunging ? pal.warn : pal.accent;
+          ctx.lineWidth = 1.8;
+          ctx.strokeRect(cx, hy + 4, 26, 12);
+          // Cabeça + orelhas pontudas + olho neon
+          ctx.fillStyle = "#121814";
+          ctx.fillRect(cx + 22, hy, 10, 10);
+          ctx.fillStyle = pal.accent;
+          ctx.fillRect(cx + 23, hy - 4, 3, 4);
+          ctx.fillRect(cx + 28, hy + 2, 3, 3);
+          const paw = Math.sin(compAnim * 3) * 3;
+          ctx.fillStyle = pal.secondary;
+          ctx.fillRect(cx + 3 + paw, cy - 6, 4, 6);
+          ctx.fillRect(cx + 18 - paw, cy - 6, 4, 6);
         }
       }
 
@@ -2813,7 +4116,7 @@
         }
       }
 
-      // 10. Chuva Neon (1 path batch!)
+      // 10. Chuva Neon (1 path batch!) & Nevasca Neon (`world.snow`)
       if (world.rain) {
         ctx.strokeStyle = pal.accent;
         ctx.globalAlpha = 0.35;
@@ -2826,6 +4129,18 @@
         }
         ctx.stroke();
         ctx.globalAlpha = 1;
+      }
+      if (world.snow) {
+        ctx.fillStyle = "rgba(225, 248, 255, 0.78)";
+        for (let i = 0; i < snowFlakes.length; i++) {
+          const s = snowFlakes[i];
+          ctx.fillRect(s.x | 0, s.y | 0, s.size, s.size);
+        }
+      }
+      if (slowmoTimer > 0) {
+        ctx.strokeStyle = "rgba(41, 242, 255, 0.45)";
+        ctx.lineWidth = 8;
+        ctx.strokeRect(4, 4, W - 8, H - 8);
       }
 
       // 11. Partículas & Popups
