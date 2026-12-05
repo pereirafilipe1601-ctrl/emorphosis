@@ -82,6 +82,7 @@ if (is_file($deletedFile)) {
 }
 
 $now = time();
+$includePast = isset($_GET['include_past']) && (string)$_GET['include_past'] === '1';
 $events = [];
 $dedupMap = [];
 
@@ -92,8 +93,7 @@ if (is_file($customDropsFile)) {
     if (is_array($customDrops)) {
         foreach ($customDrops as $cd) {
             $ts = isset($cd['timestamp']) ? (int)$cd['timestamp'] : strtotime((string)($cd['drop_iso'] ?? ''));
-            // Filtra apenas drops futuros
-            if ($ts <= 0 || $ts < $now) {
+            if ($ts <= 0 || (!$includePast && $ts < $now)) {
                 continue;
             }
 
@@ -135,8 +135,9 @@ if (is_file($customDropsFile)) {
                 'ig_url' => $brandObj ? $brandObj['url'] : '',
                 'timestamp' => $ts,
                 'date_br' => date('d/m/Y', $ts),
-                'time_br' => !empty($cd['has_time']) ? date('H:i', $ts) : '19:00',
+                'time_br' => !empty($cd['has_time']) ? date('H:i', $ts) : 'Dia todo',
                 'iso_date' => date('Y-m-d', $ts),
+                'is_past' => ($ts < $now),
                 'source' => 'radar',
             ];
         }
@@ -196,8 +197,8 @@ if ($icalRaw !== '') {
                 }
             }
 
-            // Filtra exclusivamente drops futuros ($dtStartTs >= $now) e que não foram deletados pelo admin
-            if ($uid !== '' && $summary !== '' && is_int($dtStartTs) && $dtStartTs >= $now) {
+            // Filtra drops futuros (ou inclui passados se include_past=1) e que não foram deletados pelo admin
+            if ($uid !== '' && $summary !== '' && is_int($dtStartTs) && ($includePast || $dtStartTs >= $now)) {
                 if (isset($deletedUids[$uid])) {
                     continue;
                 }
@@ -225,6 +226,7 @@ if ($icalRaw !== '') {
                     'date_br' => date('d/m/Y', $dtStartTs),
                     'time_br' => $hasTime ? date('H:i', $dtStartTs) : 'Dia todo',
                     'iso_date' => date('Y-m-d', $dtStartTs),
+                    'is_past' => ($dtStartTs < $now),
                     'source' => 'gcal',
                 ];
             }

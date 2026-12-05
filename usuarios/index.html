@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C:\EMORPHOSIS\USUARIOS\ — DIRETÓRIO DE USUÁRIOS INSCRITOS</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #19f028;
+      --green-dim: rgba(25, 240, 40, 0.28);
+      --bg: #020502;
+      --card: rgba(4, 14, 5, 0.92);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--green);
+      font-family: "Share Tech Mono", Consolas, monospace;
+      min-height: 100vh;
+      padding: 28px 18px 60px;
+      background-image:
+        radial-gradient(rgba(25, 240, 40, 0.08) 1px, transparent 1px),
+        linear-gradient(180deg, rgba(0, 18, 2, 0.6) 0%, rgba(1, 4, 1, 0.95) 100%);
+      background-size: 20px 20px, 100% 100%;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .term-header {
+      border: 1px solid var(--green);
+      background: var(--card);
+      padding: 18px 20px;
+      box-shadow: 0 0 24px rgba(25, 240, 40, 0.14);
+      margin-bottom: 20px;
+    }
+    .term-title {
+      font-family: "Silkscreen", monospace;
+      font-size: clamp(0.95rem, 2.2vw, 1.25rem);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+      text-shadow: 0 0 10px rgba(25, 240, 40, 0.45);
+    }
+    .term-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: rgba(190, 255, 195, 0.85);
+    }
+    .term-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .term-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border: 1px solid var(--green);
+      background: rgba(8, 28, 10, 0.85);
+      color: var(--green);
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.8rem;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .term-btn:hover {
+      background: var(--green);
+      color: #010501;
+      box-shadow: 0 0 14px rgba(25, 240, 40, 0.55);
+    }
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border: 1px solid var(--green-dim);
+      background: rgba(3, 11, 4, 0.88);
+    }
+    .search-input {
+      flex: 1 1 280px;
+      background: #010602;
+      border: 1px solid var(--green);
+      color: #eaffec;
+      font-family: inherit;
+      font-size: 0.88rem;
+      padding: 8px 12px;
+      outline: none;
+    }
+    .search-input::placeholder {
+      color: rgba(25, 240, 40, 0.5);
+    }
+    .stats-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.78rem;
+    }
+    .stat-pill {
+      padding: 5px 10px;
+      border: 1px solid var(--green-dim);
+      background: rgba(25, 240, 40, 0.08);
+      color: #d6ffd9;
+    }
+    .users-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .user-card {
+      border: 1px solid var(--green-dim);
+      border-left: 3px solid var(--green);
+      background: var(--card);
+      padding: 16px 18px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .user-card:hover {
+      border-color: var(--green);
+      box-shadow: 0 0 16px rgba(25, 240, 40, 0.14);
+    }
+    .user-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed rgba(25, 240, 40, 0.24);
+    }
+    .user-identity {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .user-avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--green);
+      object-fit: cover;
+      background: #061508;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--green);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .user-name-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .user-name-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .user-id {
+      font-weight: 700;
+      color: #010501;
+      background: var(--green);
+      padding: 1px 7px;
+      font-size: 0.76rem;
+    }
+    .user-name {
+      font-size: 1.02rem;
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .user-email {
+      font-size: 0.84rem;
+      color: #98f5a0;
+    }
+    .user-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .badge-tag {
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border: 1px solid rgba(25, 240, 40, 0.45);
+      background: rgba(25, 240, 40, 0.1);
+      color: #d7ffda;
+    }
+    .badge-tag.google {
+      border-color: #38ff48;
+      background: rgba(25, 240, 40, 0.18);
+      color: #ffffff;
+    }
+    .user-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .meta-box {
+      border: 1px solid rgba(25, 240, 40, 0.22);
+      background: rgba(2, 8, 3, 0.72);
+      padding: 10px 12px;
+    }
+    .meta-box-title {
+      font-size: 0.75rem;
+      color: rgba(160, 245, 168, 0.8);
+      margin-bottom: 6px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .mini-chip {
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border: 1px solid rgba(25, 240, 40, 0.35);
+      background: rgba(10, 32, 12, 0.8);
+      color: #e6ffe8;
+      text-decoration: none;
+    }
+    .mini-chip:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+    .empty-msg {
+      border: 1px dashed var(--green-dim);
+      padding: 32px;
+      text-align: center;
+      color: rgba(190, 255, 195, 0.75);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="term-header">
+      <h1 class="term-title">C:\EMORPHOSIS\USUARIOS\ — DIRETÓRIO DE USUÁRIOS INSCRITOS</h1>
+      <div class="term-meta">
+        <span id="users-count">Carregando usuários inscritos...</span>
+        <div class="term-actions">
+          <button type="button" class="term-btn" id="btn-refresh">↻ ATUALIZAR</button>
+          <a href="../api/users.php?format=txt" target="_blank" class="term-btn">📄 ABRIR .TXT</a>
+          <a href="../api/users.php?format=json" target="_blank" class="term-btn">{ } ABRIR .JSON</a>
+          <a href="../p3rf1l.html" class="term-btn">👤 PÁGINA DE PERFIL</a>
+          <a href="../index.html" class="term-btn">◂ VOLTAR AO SITE</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="toolbar-row">
+      <input
+        type="search"
+        id="user-search-input"
+        class="search-input"
+        placeholder="Filtrar usuário por nome, e-mail, marca inscrita ou peça do vestiário..."
+        autocomplete="off"
+      />
+      <div class="stats-badges" id="users-summary-badges"></div>
+    </div>
+
+    <main id="users-list" class="users-list">
+      <div class="empty-msg">Consultando diretório de usuários inscritos...</div>
+    </main>
+  </div>
+
+  <script>
+    let allUsersCache = [];
+    let totalCatalogBrands = 145;
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatBrDate(iso) {
+      if (!iso) return "—";
+      const d = new Date(iso);
+      if (isNaN(d.getTime())) return iso;
+      return d.toLocaleString("pt-BR", {
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    }
+
+    function renderUsersList(filterText = "") {
+      const listEl = document.getElementById("users-list");
+      const q = (filterText || "").trim().toLowerCase();
+
+      const filtered = allUsersCache.filter((u) => {
+        if (!q) return true;
+        const hay = [
+          u.name || "",
+          u.email || "",
+          ...(u.brands || []),
+          ...((u.brands_details || []).map((b) => `${b.name} ${b.handle}`)),
+          ...((u.wardrobe || []).map((w) => `${w.name} ${w.brand} ${w.slot}`))
+        ].join(" ").toLowerCase();
+        return hay.includes(q);
+      });
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '<div class="empty-msg">Nenhum usuário encontrado para este filtro.</div>';
+        return;
+      }
+
+      listEl.innerHTML = filtered.map((u, idx) => {
+        const num = String(idx + 1).padStart(3, "0");
+        const initial = String(u.name || u.email || "U").trim().charAt(0).toUpperCase();
+        const avatarHtml = u.picture
+          ? `<img src="${escapeHtml(u.picture)}" alt="" class="user-avatar" referrerpolicy="no-referrer" />`
+          : `<span class="user-avatar">${escapeHtml(initial)}</span>`;
+
+        const isGoogle = (u.auth_provider || "google") === "google";
+        const providerBadge = isGoogle
+          ? `<span class="badge-tag google">✓ CONTA GOOGLE</span>`
+          : `<span class="badge-tag">📡 RADAR DE DROPS</span>`;
+
+        const notifBadge = u.notify_new_brands
+          ? `<span class="badge-tag">🔔 AVISO DE NOVAS MARCAS: ATIVO</span>`
+          : `<span class="badge-tag" style="opacity:0.65">🔕 AVISO DE NOVAS MARCAS: OFF</span>`;
+
+        const brandsDetails = Array.isArray(u.brands_details) ? u.brands_details : [];
+        const brandsHtml = brandsDetails.length > 0
+          ? brandsDetails.map((b) => {
+              const label = b.slug === "__all__"
+                ? escapeHtml(b.name)
+                : `${escapeHtml(b.name)} (@${escapeHtml(b.handle || b.slug)})`;
+              const href = b.instagram || "../m4rcas.html";
+              return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener" class="mini-chip">${label}</a>`;
+            }).join("")
+          : `<span style="color:rgba(190,255,195,0.55);font-size:0.8rem;">Nenhuma marca selecionada</span>`;
+
+        const wardrobe = Array.isArray(u.wardrobe) ? u.wardrobe : [];
+        const slotMap = { top: "TOP", bottom: "CALÇA", acc: "ACESSÓRIO", shoes: "CALÇADO" };
+        const wardrobeHtml = wardrobe.length > 0
+          ? wardrobe.map((w) => {
+              const sLabel = slotMap[w.slot] || "PEÇA";
+              const bLabel = w.brand ? ` · ${escapeHtml(w.brand)}` : "";
+              return `<span class="mini-chip">[${sLabel}] ${escapeHtml(w.name || "Peça")}${bLabel}</span>`;
+            }).join("")
+          : `<span style="color:rgba(190,255,195,0.55);font-size:0.8rem;">Nenhuma peça salva no vestiário pessoal</span>`;
+
+        return `
+          <article class="user-card">
+            <div class="user-top">
+              <div class="user-identity">
+                ${avatarHtml}
+                <div class="user-name-wrap">
+                  <div class="user-name-line">
+                    <span class="user-id">#${num}</span>
+                    <span class="user-name">${escapeHtml(u.name || "Usuário")}</span>
+                    ${u.username ? `<span class="badge-tag">@${escapeHtml(u.username)}</span>` : ""}
+                    ${u.city ? `<span class="badge-tag">📍 ${escapeHtml(u.city)}</span>` : ""}
+                  </div>
+                  <span class="user-email">${escapeHtml(u.email)}</span>
+                  ${u.bio ? `<span style="color:#d8ffdc;font-size:0.8rem;margin-top:4px;">"${escapeHtml(u.bio)}"</span>` : ""}
+                </div>
+              </div>
+              <div class="user-badges">
+                ${providerBadge}
+                ${notifBadge}
+                <span class="badge-tag">CADASTRO: ${escapeHtml(formatBrDate(u.created_at))}</span>
+              </div>
+            </div>
+
+            <div class="user-meta-grid">
+              <div class="meta-box">
+                <div class="meta-box-title">📡 MARCAS INSCRITAS (${u.brands_count || 0})</div>
+                <div class="chip-list">${brandsHtml}</div>
+              </div>
+              <div class="meta-box">
+                <div class="meta-box-title">🧥 VESTIÁRIO PESSOAL (${wardrobe.length} PEÇA${wardrobe.length === 1 ? "" : "S"})</div>
+                <div class="chip-list">${wardrobeHtml}</div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function loadUsers() {
+      const countEl = document.getElementById("users-count");
+      const badgesEl = document.getElementById("users-summary-badges");
+      const listEl = document.getElementById("users-list");
+      try {
+        const res = await fetch("../api/users.php?t=" + Date.now(), { cache: "no-store" });
+        const data = await res.json();
+        allUsersCache = Array.isArray(data.users) ? data.users : [];
+        totalCatalogBrands = data.total_brands_catalog || 145;
+
+        const googleCount = allUsersCache.filter((u) => (u.auth_provider || "google") === "google").length;
+        const notifActiveCount = allUsersCache.filter((u) => u.notify_new_brands).length;
+        const totalWardrobePieces = allUsersCache.reduce((acc, u) => acc + (Array.isArray(u.wardrobe) ? u.wardrobe.length : 0), 0);
+
+        countEl.textContent = `${allUsersCache.length} usuário(s) inscrito(s) no banco da Emorphosis`;
+        badgesEl.innerHTML = `
+          <span class="stat-pill">CONTAS GOOGLE: <strong>${googleCount}</strong></span>
+          <span class="stat-pill">ALERTA NOVAS MARCAS: <strong>${notifActiveCount}</strong></span>
+          <span class="stat-pill">PEÇAS NOS VESTIÁRIOS: <strong>${totalWardrobePieces}</strong></span>
+        `;
+
+        const q = document.getElementById("user-search-input").value;
+        renderUsersList(q);
+      } catch (err) {
+        countEl.textContent = "Erro ao consultar ../api/users.php";
+        listEl.innerHTML = '<div class="empty-msg">Não foi possível carregar a lista de usuários inscritos.</div>';
+      }
+    }
+
+    document.getElementById("btn-refresh").addEventListener("click", loadUsers);
+    document.getElementById("user-search-input").addEventListener("input", (e) => {
+      renderUsersList(e.target.value);
+    });
+    loadUsers();
+  </script>
+</body>
+</html>

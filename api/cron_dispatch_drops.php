@@ -279,7 +279,11 @@ if (is_file($customDropsFile)) {
     $customDrops = json_decode((string)file_get_contents($customDropsFile), true);
     if (is_array($customDrops)) {
         foreach ($customDrops as $cd) {
-            $ts = isset($cd['timestamp']) ? (int)$cd['timestamp'] : strtotime((string)($cd['drop_iso'] ?? ''));
+            if (array_key_exists('has_time', $cd) && $cd['has_time'] === false && !empty($cd['drop_date'])) {
+                $ts = strtotime((string)$cd['drop_date'] . ' 12:00:00');
+            } else {
+                $ts = isset($cd['timestamp']) ? (int)$cd['timestamp'] : strtotime((string)($cd['drop_iso'] ?? ''));
+            }
             if ($ts > 0) {
                 $events[] = [
                     'uid' => (string)($cd['id'] ?? md5(($cd['slug'] ?? '') . $ts)),

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <title>OFFLINE — EMORPHOSIS</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #000000;
+      color: #39ff48;
+      font-family: "Share Tech Mono", Consolas, monospace;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .offline-card {
+      max-width: 440px;
+      width: 100%;
+      background: rgba(2, 10, 4, 0.96);
+      border: 1.5px solid #39ff48;
+      border-radius: 12px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 0 28px rgba(57, 255, 72, 0.25);
+    }
+    .offline-logo {
+      max-width: 210px;
+      height: auto;
+      margin-bottom: 18px;
+      filter: invert(1);
+    }
+    .kicker {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: #88ff92;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      color: #ffffff;
+      letter-spacing: 0.08em;
+    }
+    p {
+      margin: 0 0 22px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: #c8ffce;
+    }
+    .btn {
+      display: inline-block;
+      background: #39ff48;
+      color: #000000;
+      border: 1px solid #39ff48;
+      border-radius: 7px;
+      padding: 11px 22px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="offline-card">
+    <img src="assets/img/logo.png" alt="EMORPHOSIS" class="offline-logo" />
+    <div class="kicker">SAT_LINK // SEM CONEXÃO</div>
+    <h1>MODO OFFLINE</h1>
+    <p>Não foi possível conectar ao servidor da Emorphosis agora. Verifique sua internet e tente reconectar.</p>
+    <button type="button" class="btn" onclick="location.reload()">TENTAR RECONECTAR ↻</button>
+  </main>
+</body>
+</html>

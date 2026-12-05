@@ -11,7 +11,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Rubik+Glitch&family=Share+Tech+Mono&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261126g" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261203t" />
+  <link rel="manifest" href="manifest.webmanifest?v=20261203i" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="EMORPHOSIS" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/pwa/apple-touch-icon.png?v=20261203i" />
 </head>
 <body class="page-comunidade">
   <!-- Cabeçalho Padrão Emorphosis -->
@@ -23,7 +30,7 @@
     </div>
 
     <div class="brand-wrap">
-      <a href="/?v=20261126g" class="brand-link" aria-label="EMORPHOSIS - Página Inicial">
+      <a href="/?v=20261126a" class="brand-link" aria-label="EMORPHOSIS - Página Inicial">
         <img src="assets/img/logo.png" alt="EMORPHOSIS" class="brand-logo" />
       </a>
       <div class="brand-divider" role="presentation"></div>
@@ -38,10 +45,11 @@
         aria-controls="community-nav-list"
       >[ − MINIMIZAR ]</button>
       <ul class="nav-list" id="community-nav-list">
-        <li><a href="/?v=20261126g" class="nav-link">H0M3</a></li>
+        <li><a href="/?v=20261126a" class="nav-link">H0M3</a></li>
         <li><a href="m4rcas.html" class="nav-link">M4RCAS</a></li>
         <li><a href="c4l3ndar10.html" class="nav-link">C4L3NDAR10</a></li>
         <li><a href="c0mun1dad3.html" class="nav-link active" aria-current="page">C0MUN1DAD3</a></li>
+        <li><a href="newcultdestroy.html" class="nav-link nav-link-wtf">&quot;WTF 1S&quot;</a></li>
         <li><a href="s0br3.html" class="nav-link">S0BR3</a></li>
       </ul>
     </nav>
@@ -50,9 +58,11 @@
   <!-- Grade Principal da Comunidade (Fundo 2560x1440 com molduras retangulares + Membros sincronizados) -->
   <main class="community-viewport-board" aria-label="Mural da Comunidade Emorphosis">
     <img
-      src="assets/img/comunidade/comunidade-bg.jpg?v=20261126g"
+      src="assets/img/comunidade/comunidade-bg.jpg?v=20261203e"
       alt="Grade de molduras da comunidade Emorphosis"
       class="community-bg-img"
+      decoding="async"
+      fetchpriority="high"
       draggable="false"
     />
 
@@ -71,11 +81,11 @@
       >
         <div class="community-member-frame">
           <img
-            src="assets/img/comunidade/system-studios-member.png?v=20261126g"
+            src="assets/img/comunidade/thumbs/system-studios-member.webp?v=20261203e"
             alt="System Studios (@systemstudios._)"
             class="community-member-img"
             loading="eager"
-            decoding="sync"
+            decoding="async"
           />
           <span class="community-member-tag">#001 // SYSTEM STUDIOS</span>
         </div>
@@ -95,11 +105,11 @@
       >
         <div class="community-member-frame">
           <img
-            src="assets/img/comunidade/bxddyart_member.jpg?v=20261126g"
+            src="assets/img/comunidade/thumbs/bxddyart_member.webp?v=20261203e"
             alt="BXDDYART (@bxddyart)"
             class="community-member-img"
             loading="eager"
-            decoding="sync"
+            decoding="async"
           />
           <span class="community-member-tag">#002 // BXDDYART</span>
         </div>
@@ -119,11 +129,11 @@
       >
         <div class="community-member-frame">
           <img
-            src="assets/img/comunidade/mikkerj_member.jpg?v=20261126g"
+            src="assets/img/comunidade/thumbs/mikkerj_member.webp?v=20261203e"
             alt="Mikkerj (@mikkerj.music)"
             class="community-member-img"
             loading="eager"
-            decoding="sync"
+            decoding="async"
           />
           <span class="community-member-tag">#003 // MIKKERJ</span>
         </div>
@@ -143,11 +153,11 @@
       >
         <div class="community-member-frame">
           <img
-            src="assets/img/comunidade/kimura_member.webp?v=20261126g"
+            src="assets/img/comunidade/thumbs/kimura_member.webp?v=20261203e"
             alt="Kimura Uptown (@kimurauptown)"
             class="community-member-img"
             loading="eager"
-            decoding="sync"
+            decoding="async"
           />
           <span class="community-member-tag">#004 // KIMURA UPTOWN</span>
         </div>
@@ -167,13 +177,277 @@
       >
         <div class="community-member-frame">
           <img
-            src="assets/img/comunidade/pedro_post1_s1.jpg?v=20261126g"
+            src="assets/img/comunidade/thumbs/pedro_member.webp?v=20261203e"
             alt="Pedro Souza (@pedroispunk)"
             class="community-member-img"
             loading="eager"
-            decoding="sync"
+            decoding="async"
           />
           <span class="community-member-tag">#005 // PEDROISPUNK</span>
+        </div>
+      </div>
+
+      <!-- Moldura #06 (Retângulo X: 1596..1914 / 2560, Y: 85..297 / 1440) — MC MENOR RZ -->
+      <div
+        class="community-member-slot community-slot-6"
+        id="community-slot-mcmenorrz"
+        data-member="mcmenorrz"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #006 da Comunidade: MC Menor RZ (@mcmenor_rz)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/menorz_outro_1.webp?v=20261203e"
+            alt="MC Menor RZ (@mcmenor_rz)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#006 // MC MENOR RZ</span>
+        </div>
+      </div>
+
+      <!-- Moldura #07 (Retângulo X: 1914..2231 / 2560, Y: 85..297 / 1440) — FAEL DO GUETO -->
+      <div
+        class="community-member-slot community-slot-7"
+        id="community-slot-faeldogueto"
+        data-member="faeldogueto"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #007 da Comunidade: Fael do Gueto (@faeldogueto)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/fael_ootd_nov.webp?v=20261203e"
+            alt="Fael do Gueto (@faeldogueto)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#007 // FAEL DO GUETO</span>
+        </div>
+      </div>
+
+      <!-- Moldura #08 (Retângulo X: 2231..2540 / 2560, Y: 85..297 / 1440) — IKILLEDGENJI -->
+      <div
+        class="community-member-slot community-slot-8"
+        id="community-slot-ikilledgenji"
+        data-member="ikilledgenji"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #008 da Comunidade: ikilledgenji (@ikilledgenji)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/ikilledgenji_member.webp?v=20261203e"
+            alt="ikilledgenji (@ikilledgenji)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#008 // IKILLEDGENJI</span>
+        </div>
+      </div>
+
+      <!-- Moldura #09 (Linha 2, Col 1: X: 20..328 / 2560, Y: 297..510 / 1440) — LÓBULO -->
+      <div
+        class="community-member-slot community-slot-9"
+        id="community-slot-lobulo"
+        data-member="lobulo"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #009 da Comunidade: Maria Ester | Lóbulo (@lobulo.art.br)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/lobulo_member.webp?v=20261203e"
+            alt="Maria Ester | Lóbulo (@lobulo.art.br)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#009 // LÓBULO</span>
+        </div>
+      </div>
+
+      <!-- Moldura #10 (Linha 2, Col 2: X: 328..645 / 2560, Y: 297..510 / 1440) — RAFAVOLD -->
+      <div
+        class="community-member-slot community-slot-10"
+        id="community-slot-rafavold"
+        data-member="rafavold"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #010 da Comunidade: Rafavold (@rafavold)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/rafavold_member.webp?v=20261203e"
+            alt="Rafavold (@rafavold)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#010 // RAFAVOLD</span>
+        </div>
+      </div>
+
+      <!-- Moldura #11 (Linha 2, Col 3: X: 645..963 / 2560, Y: 297..510 / 1440) — THOYHUGO -->
+      <div
+        class="community-member-slot community-slot-11"
+        id="community-slot-thoyhugo"
+        data-member="thoyhugo"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #011 da Comunidade: Hugo Thoy (@thoyhugo)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/thoyhugo_member.webp?v=20261203e"
+            alt="Hugo Thoy (@thoyhugo)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#011 // THOYHUGO</span>
+        </div>
+      </div>
+
+      <!-- Moldura #12 (Linha 2, Col 4: X: 963..1280 / 2560, Y: 297..510 / 1440) — HANIFAH -->
+      <div
+        class="community-member-slot community-slot-12"
+        id="community-slot-hanifah"
+        data-member="hanifah"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #012 da Comunidade: Hanifah (@hanifahadowa)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/hanifah_member.webp?v=20261203e"
+            alt="Hanifah (@hanifahadowa)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#012 // HANIFAH</span>
+        </div>
+      </div>
+
+      <!-- Moldura #13 (Linha 2, Col 5: X: 1280..1596 / 2560, Y: 297..510 / 1440) — BIANCA PZ -->
+      <div
+        class="community-member-slot community-slot-13"
+        id="community-slot-biancapz"
+        data-member="biancapz"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #013 da Comunidade: Bianca PZ (@bibipzbibipz)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/biancapz_member.webp?v=20261203e"
+            alt="Bianca PZ (@bibipzbibipz)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#013 // BIANCA PZ</span>
+        </div>
+      </div>
+
+      <!-- Moldura #14 (Linha 2, Col 6: X: 1596..1914 / 2560, Y: 297..510 / 1440) — MARCIO GREICK -->
+      <div
+        class="community-member-slot community-slot-14"
+        id="community-slot-marciogreickk"
+        data-member="marciogreickk"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #014 da Comunidade: Marcio Greick (@marciogreickk)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/marciogreickk_member.webp?v=20261203e"
+            alt="Marcio Greick (@marciogreickk)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#014 // MARCIO GREICK</span>
+        </div>
+      </div>
+
+      <!-- Moldura #15 (Linha 2, Col 7: X: 1914..2231 / 2560, Y: 297..510 / 1440) — BORGES -->
+      <div
+        class="community-member-slot community-slot-15"
+        id="community-slot-bxrgesavage"
+        data-member="bxrgesavage"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #015 da Comunidade: Borges (@bxrgesavage)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/bxrgesavage_member.webp?v=20261203t"
+            alt="Borges (@bxrgesavage)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#015 // BORGES</span>
+        </div>
+      </div>
+
+      <!-- Moldura #16 (Linha 2, Col 8: X: 2231..2540 / 2560, Y: 297..510 / 1440) — MILE BOTTEGA -->
+      <div
+        class="community-member-slot community-slot-16"
+        id="community-slot-milebot"
+        data-member="milebot"
+        tabindex="0"
+        role="button"
+        aria-haspopup="dialog"
+        aria-expanded="false"
+        aria-controls="community-cmd-systemstudios"
+        aria-label="Membro #016 da Comunidade: Mile Bottega (@mile.bot_)"
+      >
+        <div class="community-member-frame">
+          <img
+            src="assets/img/comunidade/thumbs/milebot_member.webp?v=20261205a"
+            alt="Mile Bottega (@mile.bot_)"
+            class="community-member-img"
+            loading="eager"
+            decoding="async"
+          />
+          <span class="community-member-tag">#016 // MILE BOTTEGA</span>
         </div>
       </div>
 
@@ -206,9 +480,11 @@
           <div class="cmd-brand-header community-cmd-header">
             <img
               id="community-cmd-avatar"
-              src="assets/img/comunidade/system-studios-member.png?v=20261126g"
+              src="assets/img/comunidade/thumbs/system-studios-member.webp?v=20261203e"
               alt="System Studios"
               class="community-cmd-avatar"
+              loading="lazy"
+              decoding="async"
             />
             <div class="cmd-brand-meta">
               <div class="cmd-brand-name">
@@ -310,7 +586,7 @@
     </div>
   </div>
 
-  <script src="assets/js/main.js?v=20261126g"></script>
+  <script src="assets/js/main.js?v=20261203t"></script>
   <script>
     (function () {
       const slots = Array.from(document.querySelectorAll(".community-member-slot[data-member]"));
@@ -346,7 +622,7 @@
         systemstudios: {
           slotIndex: 1,
           exeTitle: "C:\\EMORPHOSIS\\C0MUN1DAD3\\SYSTEM_STUDIOS.EXE",
-          avatar: "assets/img/comunidade/system-studios-member.png?v=20261126g",
+          avatar: "assets/img/comunidade/system-studios-member.png?v=20261126a",
           name: "SYSTEM STUDIOS",
           handle: "@systemstudios._",
           city: "📍 CAMPO GRANDE - MS",
@@ -355,7 +631,7 @@
           portfolioUrl: "https://www.behance.net/gallery/245570101/PORTIFOLIO-SYSTEM-STUDIOS",
           works: [
             {
-              src: "assets/img/comunidade/work_backrooms_3.jpg?v=20261126g",
+              src: "assets/img/comunidade/work_backrooms_3.jpg?v=20261126a",
               title: "BACKROOMS VOL. 3 // MANIPULAÇÃO & ATMOSFERA LIMINAR",
               res: "2495 × 1695 PX",
               resShort: "2495×1695",
@@ -364,7 +640,7 @@
               postUrl: "https://www.instagram.com/p/DfXxnAJINot/"
             },
             {
-              src: "assets/img/comunidade/work_prints_a3.jpg?v=20261126g",
+              src: "assets/img/comunidade/work_prints_a3.jpg?v=20261126a",
               title: "PRINTS A3 // COLEÇÃO DE PÔSTERES AUTORAIS",
               res: "1844 × 2305 PX",
               resShort: "1844×2305",
@@ -373,7 +649,7 @@
               postUrl: "https://www.instagram.com/p/DfaXcrfoPpw/"
             },
             {
-              src: "assets/img/comunidade/work_backrooms_4.jpg?v=20261126g",
+              src: "assets/img/comunidade/work_backrooms_4.jpg?v=20261126a",
               title: "BACKROOMS VOL. 4 // TEXTURA & AIRBRUSH STUDY",
               res: "1792 × 2388 PX",
               resShort: "1792×2388",
@@ -382,7 +658,7 @@
               postUrl: "https://www.instagram.com/p/Df-ZsOLIFa8/"
             },
             {
-              src: "assets/img/comunidade/work_viking.webp?v=20261126g",
+              src: "assets/img/comunidade/work_viking.webp?v=20261126a",
               title: "VIKING // DIGITAL AIRBRUSH 100% HANDMADE",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -391,7 +667,7 @@
               postUrl: "https://www.instagram.com/p/DZDSn9UkapN/"
             },
             {
-              src: "assets/img/comunidade/work_la_haine.webp?v=20261126g",
+              src: "assets/img/comunidade/work_la_haine.webp?v=20261126a",
               title: "LA HAINE // DIGITAL AIRBRUSH 100% HANDMADE",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -400,7 +676,7 @@
               postUrl: "https://www.instagram.com/p/DYPvaDNkfdA/"
             },
             {
-              src: "assets/img/comunidade/work_jesus.jpg?v=20261126g",
+              src: "assets/img/comunidade/work_jesus.jpg?v=20261126a",
               title: "JESUS // MANIPULAÇÃO DE COR E TEXTURA",
               res: "1080 × 1440 PX",
               resShort: "1080×1440",
@@ -409,7 +685,7 @@
               postUrl: "https://www.instagram.com/p/DefE7iDiSE0/"
             },
             {
-              src: "assets/img/comunidade/work_ny_reaper.jpg?v=20261126g",
+              src: "assets/img/comunidade/work_ny_reaper.jpg?v=20261126a",
               title: "NY REAPER // ILUSTRAÇÃO & DIGITAL PEN",
               res: "1080 × 1350 PX",
               resShort: "1080×1350",
@@ -418,7 +694,7 @@
               postUrl: "https://www.instagram.com/p/DfsIgbgAA3x/"
             },
             {
-              src: "assets/img/comunidade/work_calm.jpg?v=20261126g",
+              src: "assets/img/comunidade/work_calm.jpg?v=20261126a",
               title: "CALM // COMPOSIÇÃO & DIREÇÃO DE ARTE",
               res: "1504 × 912 PX",
               resShort: "1504×912",
@@ -459,7 +735,7 @@
         bxddyart: {
           slotIndex: 2,
           exeTitle: "C:\\EMORPHOSIS\\C0MUN1DAD3\\BXDDYART.EXE",
-          avatar: "assets/img/comunidade/bxddyart_member.jpg?v=20261126g",
+          avatar: "assets/img/comunidade/bxddyart_member.jpg?v=20261126a",
           name: "BXDDYART",
           handle: "@bxddyart",
           city: "📍 BRASIL 🇧🇷",
@@ -468,7 +744,7 @@
           portfolioUrl: "https://www.instagram.com/bxddyart/",
           works: [
             {
-              src: "assets/img/comunidade/bxddy_recent_1.jpg?v=20261126g",
+              src: "assets/img/comunidade/bxddy_recent_1.jpg?v=20261126a",
               title: "SPACE AGE PIMPIN 4 // PEN & PIXEL + DIGITAL AIRBRUSH",
               res: "3000 × 3000 PX",
               resShort: "3000×3000",
@@ -477,7 +753,7 @@
               postUrl: "https://www.instagram.com/bxddyart/p/DeAmHQcFKr2/"
             },
             {
-              src: "assets/img/comunidade/bxddy_recent_2.jpg?v=20261126g",
+              src: "assets/img/comunidade/bxddy_recent_2.jpg?v=20261126a",
               title: "RECENT WORKS // MIXTAPE & ALBUM COVER ART",
               res: "3000 × 3000 PX",
               resShort: "3000×3000",
@@ -486,7 +762,7 @@
               postUrl: "https://www.instagram.com/bxddyart/p/DeAmHQcFKr2/"
             },
             {
-              src: "assets/img/comunidade/bxddy_north95.jpg?v=20261126g",
+              src: "assets/img/comunidade/bxddy_north95.jpg?v=20261126a",
               title: "NORTH 95' (@b.rad777) // PEN & PIXEL + AIRBRUSH",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -495,7 +771,7 @@
               postUrl: "https://www.instagram.com/bxddyart/p/DUgCKabkbd4/"
             },
             {
-              src: "assets/img/comunidade/bxddy_cristo.webp?v=20261126g",
+              src: "assets/img/comunidade/bxddy_cristo.webp?v=20261126a",
               title: "CRISTO ~ 𝓒𝓡𝓘𝓢𝓣𝓞 // TEXTURAS & COMPOSIÇÃO GÓTICA",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -504,7 +780,7 @@
               postUrl: "https://www.instagram.com/bxddyart/p/DGRMpbuRvNm/"
             },
             {
-              src: "assets/img/comunidade/bxddy_demon_hunter.webp?v=20261126g",
+              src: "assets/img/comunidade/bxddy_demon_hunter.webp?v=20261126a",
               title: "DEMON HUNTER // CONCEPT COVER ART & TYPE DESIGN",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -513,7 +789,7 @@
               postUrl: "https://www.instagram.com/bxddyart/p/DLtKgc8Mw9C/"
             },
             {
-              src: "assets/img/comunidade/bxddy_land_dead_2.webp?v=20261126g",
+              src: "assets/img/comunidade/bxddy_land_dead_2.webp?v=20261126a",
               title: "LAND OF THE DEAD 2 (@damnthatsrotten) // PHONK COVER",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -522,7 +798,7 @@
               postUrl: "https://www.instagram.com/bxddyart/p/DCUwcJwRSVy/"
             },
             {
-              src: "assets/img/comunidade/bxddy_lethal_love.webp?v=20261126g",
+              src: "assets/img/comunidade/bxddy_lethal_love.webp?v=20261126a",
               title: "LETHAL LOVE // COVER ART & TIPOGRAFIA",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -531,7 +807,7 @@
               postUrl: "https://www.instagram.com/bxddyart/p/DMd0CN6xB9K/"
             },
             {
-              src: "assets/img/comunidade/bxddy_rua_cobra.webp?v=20261126g",
+              src: "assets/img/comunidade/bxddy_rua_cobra.webp?v=20261126a",
               title: "A RUA COBRA (@mage__dantas) // UNDERGROUND COVER ART",
               res: "1440 × 1440 PX",
               resShort: "1440×1440",
@@ -572,7 +848,7 @@
         mikkerj: {
           slotIndex: 3,
           exeTitle: "C:\\EMORPHOSIS\\C0MUN1DAD3\\MIKKERJ_MUSIC.EXE",
-          avatar: "assets/img/comunidade/mikkerj_member.jpg?v=20261126g",
+          avatar: "assets/img/comunidade/mikkerj_member.jpg?v=20261126b",
           name: "MIKKERJ",
           handle: "@mikkerj.music",
           city: "📍 PORTO ALEGRE - RS 🇧🇷 // PHILADELPHIA 🇺🇸",
@@ -581,7 +857,7 @@
           portfolioUrl: "https://on.soundcloud.com/m9jawCLUwuOj32R9k3",
           works: [
             {
-              src: "assets/img/comunidade/mikkerj_cratedigging.jpg?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_cratedigging.jpg?v=20261126b",
               title: "DIGITAL CRATEDIGGING EP. 2 // @HKCRONLINE RADIO MIX",
               res: "2400 × 2400 PX",
               resShort: "2400×2400",
@@ -590,7 +866,7 @@
               postUrl: "https://www.instagram.com/mikkerj.music/p/DffWdecsIJm/"
             },
             {
-              src: "assets/img/comunidade/mikkerj_member.jpg?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_member.jpg?v=20261126b",
               title: "FILES IV // MIKKERJ ARTIST PROFILE (@D3THMUTE)",
               res: "1350 × 1688 PX",
               resShort: "1350×1688",
@@ -599,7 +875,7 @@
               postUrl: "https://www.instagram.com/d3thmute/p/DdR0QbBqTIX/"
             },
             {
-              src: "assets/img/comunidade/mikkerj_panic_night.webp?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_panic_night.webp?v=20261126b",
               title: "PANIC NIGHT // KERNEL PANIC SHOWCASE",
               res: "1440 × 1819 PX",
               resShort: "1440×1819",
@@ -608,7 +884,7 @@
               postUrl: "https://www.instagram.com/kernelpanic.rec/p/DdesjhKx0Tw/"
             },
             {
-              src: "assets/img/comunidade/mikkerj_mrs_america.jpg?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_mrs_america.jpg?v=20261126b",
               title: "MRS. AMERICA 2008 // ÁLBUM @SLEEPER_119",
               res: "1400 × 1400 PX",
               resShort: "1400×1400",
@@ -617,7 +893,7 @@
               postUrl: "https://www.instagram.com/mikkerj.music/p/Da5dzOlRzCN/"
             },
             {
-              src: "assets/img/comunidade/mikkerj_uzumaki.jpg?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_uzumaki.jpg?v=20261126b",
               title: "UZUMAKI (THE DOWNWARD SPIRAL) // SINGLE & VISUAL",
               res: "1200 × 1200 PX",
               resShort: "1200×1200",
@@ -626,7 +902,7 @@
               postUrl: "https://www.instagram.com/mikkerj.music/p/DfHokmmM-Kb/"
             },
             {
-              src: "assets/img/comunidade/mikkerj_zest_fest.jpg?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_zest_fest.jpg?v=20261126b",
               title: "ZEST FEST // LIVE PERFORMANCE AS @SLEEPER_119",
               res: "1170 × 1431 PX",
               resShort: "1170×1431",
@@ -635,7 +911,7 @@
               postUrl: "https://www.instagram.com/mikkerj.music/p/Dc9DzZulKEU/"
             },
             {
-              src: "assets/img/comunidade/mikkerj_lullabies.jpg?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_lullabies.jpg?v=20261126b",
               title: "LULLABIES // ÁLBUM COMPLETO (@SLEEPER_119)",
               res: "1104 × 1104 PX",
               resShort: "1104×1104",
@@ -644,7 +920,7 @@
               postUrl: "https://www.instagram.com/sleeper_119/p/Dc_dN8dxWe7/"
             },
             {
-              src: "assets/img/comunidade/mikkerj_rave_remixes.jpg?v=20261126g",
+              src: "assets/img/comunidade/mikkerj_rave_remixes.jpg?v=20261126b",
               title: "RAVE (TIL YOU DIE REMIXES) // CLUB RELEASE",
               res: "1032 × 1032 PX",
               resShort: "1032×1032",
@@ -685,7 +961,7 @@
         kimurauptown: {
           slotIndex: 4,
           exeTitle: "C:\\EMORPHOSIS\\C0MUN1DAD3\\KIMURA_UPTOWN.EXE",
-          avatar: "assets/img/comunidade/kimura_member.webp?v=20261126g",
+          avatar: "assets/img/comunidade/kimura_member.webp?v=20261126f",
           name: "KIMURA UPTOWN",
           handle: "@kimurauptown",
           city: "📍 MANAUS - AM 🇧🇷",
@@ -694,7 +970,7 @@
           portfolioUrl: "https://www.threads.com/@kimurauptown",
           works: [
             {
-              src: "assets/img/comunidade/kimura_member.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_member.webp?v=20261126f",
               title: "SALVAGED PRAY VER.0.11 // RECENT WORKS 2.0",
               res: "1440 × 1800 PX",
               resShort: "1440×1800",
@@ -703,7 +979,7 @@
               postUrl: "https://www.instagram.com/kimurauptown/p/DXxj-arjTdV/"
             },
             {
-              src: "assets/img/comunidade/kimura_huernika.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_huernika.webp?v=20261126f",
               title: "[HUERNIKA] DROP 002/2025 // @HUMANITEISM",
               res: "1440 × 1800 PX",
               resShort: "1440×1800",
@@ -712,7 +988,7 @@
               postUrl: "https://www.instagram.com/kimurauptown/p/DM7_vhRg94x/"
             },
             {
-              src: "assets/img/comunidade/kimura_cacus_messa.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_cacus_messa.webp?v=20261126f",
               title: "CACUS // CAMPANHA @MESSA.OG",
               res: "1440 × 1920 PX",
               resShort: "1440×1920",
@@ -721,7 +997,7 @@
               postUrl: "https://www.instagram.com/kimurauptown/p/DOt4p4FDzO7/"
             },
             {
-              src: "assets/img/comunidade/kimura_antrum_aevus.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_antrum_aevus.webp?v=20261126f",
               title: "[ANTRUM DELUX] // COLEÇÃO @ATELIERAEVUS",
               res: "1440 × 1919 PX",
               resShort: "1440×1919",
@@ -730,7 +1006,7 @@
               postUrl: "https://www.instagram.com/kimurauptown/p/DKrb3JFAkIQ/"
             },
             {
-              src: "assets/img/comunidade/kimura_autodestruicao_aevus.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_autodestruicao_aevus.webp?v=20261126f",
               title: "[AUTODESTRUIÇÃO+] // CAMPANHA AD @ATELIERAEVUS",
               res: "1440 × 1920 PX",
               resShort: "1440×1920",
@@ -739,7 +1015,7 @@
               postUrl: "https://www.instagram.com/kimurauptown/p/DWPoMH-jUjN/"
             },
             {
-              src: "assets/img/comunidade/kimura_martyrs.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_martyrs.webp?v=20261126f",
               title: "[MARTYRS] : AU-DELÀ DE LA SOUFFRANCE",
               res: "1440 × 1920 PX",
               resShort: "1440×1920",
@@ -748,7 +1024,7 @@
               postUrl: "https://www.instagram.com/kimurauptown/p/DWUJx_BDdr3/"
             },
             {
-              src: "assets/img/comunidade/kimura_junkie_gringo.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_junkie_gringo.webp?v=20261126f",
               title: "STORY OF A JUNKIE // GRINGO (LECH KOWALSKI)",
               res: "1440 × 1920 PX",
               resShort: "1440×1920",
@@ -757,7 +1033,7 @@
               postUrl: "https://www.instagram.com/kimurauptown/p/DYXLk_UDQeR/"
             },
             {
-              src: "assets/img/comunidade/kimura_dance_radio.webp?v=20261126g",
+              src: "assets/img/comunidade/kimura_dance_radio.webp?v=20261126f",
               title: "DANCE TO THE RADIO [18.05.80]",
               res: "1440 × 1919 PX",
               resShort: "1440×1919",
@@ -798,7 +1074,7 @@
         pedroispunk: {
           slotIndex: 5,
           exeTitle: "C:\\EMORPHOSIS\\C0MUN1DAD3\\PEDROISPUNK.EXE",
-          avatar: "assets/img/comunidade/pedro_post1_s1.jpg?v=20261126g",
+          avatar: "assets/img/comunidade/pedro_member.jpg?v=20261126i",
           name: "PEDROISPUNK",
           handle: "@pedroispunk",
           city: "📍 SÃO PAULO - SP 🇧🇷",
@@ -807,7 +1083,7 @@
           portfolioUrl: "https://www.behance.net/pedroispunk",
           works: [
             {
-              src: "assets/img/comunidade/pedro_work_victor_hidra.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_victor_hidra.webp?v=20261126f",
               title: "VICTOR HIDRA — COISAS QUE EU NÃO DISSE // DIREÇÃO CRIATIVA",
               res: "3000 × 3000 PX",
               resShort: "3000×3000",
@@ -816,7 +1092,7 @@
               postUrl: "https://www.behance.net/gallery/254863333/Victor-Hidra-Coisas-Que-Eu-Nao-Disse"
             },
             {
-              src: "assets/img/comunidade/pedro_work_zero035.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_zero035.webp?v=20261126f",
               title: "ZERO035 — CÓDIGO MORSE // DIREÇÃO CRIATIVA & IDENTIDADE",
               res: "3000 × 3000 PX",
               resShort: "3000×3000",
@@ -825,7 +1101,7 @@
               postUrl: "https://www.behance.net/gallery/254863649/ZERO035-Codigo-Morse"
             },
             {
-              src: "assets/img/comunidade/pedro_work_yunk_conexao.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_yunk_conexao.webp?v=20261126f",
               title: "YUNK VINO — CONEXÃO PT. 2 // DIREÇÃO DE ARTE & ILUSTRAÇÃO",
               res: "2976 × 2976 PX",
               resShort: "2976×2976",
@@ -834,7 +1110,7 @@
               postUrl: "https://www.behance.net/gallery/254862953/Yunk-Vino-Conexao-Pt-2"
             },
             {
-              src: "assets/img/comunidade/pedro_work_audigier_bootleg.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_audigier_bootleg.webp?v=20261126f",
               title: "FLYER BOOTLEG LINE-UP // AUDIGIER PARTY & BABY AUDIGIER",
               res: "2100 × 2700 PX",
               resShort: "2100×2700",
@@ -843,7 +1119,7 @@
               postUrl: "https://www.behance.net/gallery/257949257/FLYER-BOOTLEG-LINE-UP-AUDIGIER-PARTY"
             },
             {
-              src: "assets/img/comunidade/pedro_work_audigier_baby.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_audigier_baby.webp?v=20261126f",
               title: "AUDIGIER PARTY // VISUAL PARA BABY AUDIGIER EM SÃO PAULO",
               res: "1080 × 1440 PX",
               resShort: "1080×1440",
@@ -852,7 +1128,7 @@
               postUrl: "https://www.behance.net/gallery/257950681/AUDIGIER-PARTY-VISUAL-PARA-BABY-AUDIGIER"
             },
             {
-              src: "assets/img/comunidade/pedro_work_estado_manifesto.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_estado_manifesto.webp?v=20261126f",
               title: "ESTADO ARTÍSTICO — MANIFESTO // SÉRIE DE PÔSTERES",
               res: "1080 × 1440 PX",
               resShort: "1080×1440",
@@ -861,7 +1137,7 @@
               postUrl: "https://www.behance.net/gallery/257952135/ESTADO-ARTISTICO-MANIFESTO"
             },
             {
-              src: "assets/img/comunidade/pedro_work_visual_treatment.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_visual_treatment.webp?v=20261126f",
               title: "COISAS QUE EU NÃO DISSE — VISUAL TREATMENT",
               res: "1400 × 933 PX",
               resShort: "1400×933",
@@ -870,7 +1146,7 @@
               postUrl: "https://www.behance.net/gallery/255182665/COISAS-QUE-EU-NAO-DISSE-VISUAL-TREATMENT"
             },
             {
-              src: "assets/img/comunidade/pedro_work_yunk_vida.webp?v=20261126g",
+              src: "assets/img/comunidade/pedro_work_yunk_vida.webp?v=20261126f",
               title: "YUNK VINO — VIDA (IN)DESEJADA // DIREÇÃO DE ARTE & CAPA",
               res: "1200 × 1026 PX",
               resShort: "1200×1026",
@@ -907,6 +1183,1032 @@
               ].join("\n")
             }
           }
+        },
+        mcmenorrz: {
+          slotIndex: 6,
+          exeTitle: "C:\\EMORPHOSIS\\C0MUN1DAD3\\MC_MENOR_RZ.EXE",
+          avatar: "assets/img/comunidade/menorz_outro_1.jpg?v=20261126g",
+          name: "MC MENOR RZ",
+          handle: "@mcmenor_rz",
+          city: "📍 JANDIRA / ITAPEVI - SP 🇧🇷",
+          author: "ÁLBUM: OUTRO PENSAMENTO 📀",
+          igUrl: "https://www.instagram.com/mcmenor_rz/",
+          portfolioUrl: "https://open.spotify.com/album/0B3NWFEDtEpwn47vFlazsh",
+          works: [
+            {
+              src: "assets/img/comunidade/menorz_outro_1.jpg?v=20261126g",
+              title: "OUTRO PENSAMENTO // CAPA & ENSAIO DO ÁLBUM (@4REALSRECORDS)",
+              res: "3000 × 3000 PX",
+              resShort: "3000×3000",
+              name: "ÁLBUM OUTRO PENSAMENTO",
+              tech: "Lançamento · @4realsrecords",
+              postUrl: "https://www.instagram.com/mcmenor_rz/p/Df22JPule-k/"
+            },
+            {
+              src: "assets/img/comunidade/menorz_outro_2.jpg?v=20261126g",
+              title: "OUTRO PENSAMENTO (SLIDE II) // DIREÇÃO VISUAL 3000PX",
+              res: "3000 × 3000 PX",
+              resShort: "3000×3000",
+              name: "OUTRO PENSAMENTO II",
+              tech: "Editorial · 3000×3000px",
+              postUrl: "https://www.instagram.com/mcmenor_rz/p/Df22JPule-k/"
+            },
+            {
+              src: "assets/img/comunidade/menorz_fl_reel.jpg?v=20261126g",
+              title: "FL — OUTRO PENSAMENTO // STUDIO SESSION (@PROD.LIMM)",
+              res: "640 × 1136 PX",
+              resShort: "640×1136",
+              name: "FL — OUTRO PENSAMENTO",
+              tech: "Prévia Oficial · @prod.limm",
+              postUrl: "https://www.instagram.com/mcmenor_rz/reel/DfF7JkFtQ9k/"
+            },
+            {
+              src: "assets/img/comunidade/menorz_vitrine_1.jpg?v=20261126g",
+              title: "VITRINE ! 📲 // SINGLE & VISUAL (JANDIRA/ITAPEVI)",
+              res: "1440 × 1920 PX",
+              resShort: "1440×1920",
+              name: "VITRINE ! 📲",
+              tech: "Single & Visual · 1440×1920",
+              postUrl: "https://www.instagram.com/mcmenor_rz/p/DO1VvxZD1JS/"
+            },
+            {
+              src: "assets/img/comunidade/menorz_vitrine_2.jpg?v=20261126g",
+              title: "VITRINE (BASTIDORES & LIFESTYLE) // JANDIRA - SP",
+              res: "1440 × 1920 PX",
+              resShort: "1440×1920",
+              name: "VITRINE // SESSÃO II",
+              tech: "Estética Urbana · SP",
+              postUrl: "https://www.instagram.com/mcmenor_rz/p/DO1VvxZD1JS/"
+            },
+            {
+              src: "assets/img/comunidade/menorz_supernova_1.jpg?v=20261126g",
+              title: "SUPERNOVA SESSION I // MC MENOR RZ",
+              res: "1440 × 1920 PX",
+              resShort: "1440×1920",
+              name: "SUPERNOVA I",
+              tech: "Editorial & Lifestyle · SP",
+              postUrl: "https://www.instagram.com/mcmenor_rz/p/DWCzAVQDx2V/"
+            },
+            {
+              src: "assets/img/comunidade/menorz_supernova_2.jpg?v=20261126g",
+              title: "SUPERNOVA SESSION II // MC MENOR RZ",
+              res: "1170 × 1560 PX",
+              resShort: "1170×1560",
+              name: "SUPERNOVA II",
+              tech: "Streetwear & Música",
+              postUrl: "https://www.instagram.com/mcmenor_rz/p/DWCzAVQDx2V/"
+            },
+            {
+              src: "assets/img/comunidade/menorz_session_1.jpg?v=20261126g",
+              title: "VISUAL ARCHIVE // MC MENOR RZ",
+              res: "1440 × 1920 PX",
+              resShort: "1440×1920",
+              name: "RZ // VISUAL ARCHIVE",
+              tech: "Fotografia & Estética",
+              postUrl: "https://www.instagram.com/mcmenor_rz/p/DVSQSwdkQZ5/"
+            }
+          ],
+          copy: {
+            pt: {
+              role: "ARTISTA & MC · FUNK / TRAP / MÚSICA URBANA (@4REALSRECORDS · ZONA OESTE SP)",
+              igLabel: "[ ↗ INSTAGRAM @MCMENOR_RZ ]",
+              portfolioLabel: "[ ↗ OUVIR NO SPOTIFY ]",
+              terminal: [
+                "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"mcmenor_rz\"",
+                "[+] MEMBRO #006: MC MENOR RZ (RZ — @mcmenor_rz // Jandira & Itapevi - SP 🇧🇷)",
+                "[+] O QUE FAZ: Artista, MC e compositor da cena de música urbana, funk e trap de São Paulo (Zona Oeste), integrando música autoral, estética visual de rua e direção criativa em seus lançamentos.",
+                "[+] DISCOGRAFIA & PROJETOS: Álbum \"OUTRO PENSAMENTO\" 📀 (em colaboração com @4realsrecords e produção de @prod.limm), além de faixas e projetos visuais como \"Vitrine\", \"Sem Aviso\" e \"Preto Caro\".",
+                "[+] CONEXÕES: @4realsrecords · @prod.limm · Supernova · Zona Ouro.",
+                "[+] STATUS: ÁLBUM \"OUTRO PENSAMENTO\" & LANÇAMENTOS DISPONÍVEIS NO SPOTIFY."
+              ].join("\n")
+            },
+            en: {
+              role: "RECORDING ARTIST & MC · BRAZILIAN FUNK / TRAP / URBAN MUSIC (SÃO PAULO)",
+              igLabel: "[ ↗ INSTAGRAM @MCMENOR_RZ ]",
+              portfolioLabel: "[ ↗ LISTEN ON SPOTIFY ]",
+              terminal: [
+                "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"mcmenor_rz\"",
+                "[+] MEMBER #006: MC MENOR RZ (RZ — @mcmenor_rz // Jandira & Itapevi, São Paulo - Brazil 🇧🇷)",
+                "[+] WHAT HE DOES: Recording artist, MC, and songwriter in São Paulo's urban music, funk, and trap scene, blending raw street storytelling with contemporary visual aesthetics.",
+                "[+] RELEASES & PROJECTS: Album \"OUTRO PENSAMENTO\" 📀 (with @4realsrecords and production by @prod.limm), alongside singles and visual releases such as \"Vitrine\", \"Sem Aviso\", and \"Preto Caro\".",
+                "[+] AFFILIATIONS: @4realsrecords · @prod.limm · Supernova · Zona Ouro.",
+                "[+] STATUS: ALBUM \"OUTRO PENSAMENTO\" & SINGLES STREAMING ON SPOTIFY."
+              ].join("\n")
+            }
+          }
+        },
+        faeldogueto: {
+          slotIndex: 7,
+          exeTitle: "C:\\EMORPHOSIS\\C0MUN1DAD3\\FAEL_DO_GUETO.EXE",
+          avatar: "assets/img/comunidade/fael_ootd_nov.jpg?v=20261126g",
+          name: "FAEL DO GUETO",
+          handle: "@faeldogueto",
+          city: "📍 SÃO PAULO - SP / SUL DE MINAS (035) 🇧🇷",
+          author: "MUSIC · FASHION · @ZER035OFICIAL",
+          igUrl: "https://www.instagram.com/faeldogueto/",
+          portfolioUrl: "https://linktr.ee/Faeldogueto",
+          works: [
+            {
+              src: "assets/img/comunidade/fael_desordem_1.jpg?v=20261126g",
+              title: "EP DESORDEM (CAPA OFICIAL) // FAEL DO GUETO & @RUANALVES_",
+              res: "1440 × 1440 PX",
+              resShort: "1440×1440",
+              name: "EP DESORDEM (CAPA)",
+              tech: "Lançamento Musical · @zer035oficial",
+              postUrl: "https://www.instagram.com/faeldogueto/p/DSdqswsDV8X/"
+            },
+            {
+              src: "assets/img/comunidade/fael_desordem_2.jpg?v=20261126g",
+              title: "EP DESORDEM (CONTRACAPA & TRACKLIST) // FAEL DO GUETO",
+              res: "1440 × 1440 PX",
+              resShort: "1440×1440",
+              name: "EP DESORDEM (TRACKLIST)",
+              tech: "Direção Visual & Música",
+              postUrl: "https://www.instagram.com/faeldogueto/p/DSdqswsDV8X/"
+            },
+            {
+              src: "assets/img/comunidade/fael_ootd_nov.jpg?v=20261126g",
+              title: "ARCHIVE FASHION EDITORIAL // 3024×4011 PX",
+              res: "3024 × 4011 PX",
+              resShort: "3024×4011",
+              name: "FASHION EDITORIAL I",
+              tech: "Styling & Direção · 3024px",
+              postUrl: "https://www.instagram.com/faeldogueto/p/Dff_q00DTRf/"
+            },
+            {
+              src: "assets/img/comunidade/fael_lifestyle_sp.jpg?v=20261126g",
+              title: "SÃO PAULO LIFESTYLE & STREETSTYLE // 3024×4032 PX",
+              res: "3024 × 4032 PX",
+              resShort: "3024×4032",
+              name: "SÃO PAULO STREETSTYLE",
+              tech: "Fashion & Lifestyle · 3024px",
+              postUrl: "https://www.instagram.com/faeldogueto/p/De2fbH2FGQB/"
+            },
+            {
+              src: "assets/img/comunidade/fael_acromatico.jpg?v=20261126g",
+              title: "ACROMÁTICO 🏴‍☠️ // DARKWEAR & OOTD ARCHIVE",
+              res: "2268 × 3024 PX",
+              resShort: "2268×3024",
+              name: "ACROMÁTICO // DARKWEAR",
+              tech: "Monochrome Styling · 2268px",
+              postUrl: "https://www.instagram.com/faeldogueto/p/DeAFDrSFC_5/"
+            },
+            {
+              src: "assets/img/comunidade/fael_fashion_nights.jpg?v=20261126g",
+              title: "FASHION NIGHTS // SÃO PAULO HIGH FASHION EDITORIAL",
+              res: "2268 × 3024 PX",
+              resShort: "2268×3024",
+              name: "FASHION NIGHTS SP",
+              tech: "Fashion Photography · 2268px",
+              postUrl: "https://www.instagram.com/faeldogueto/p/DdSP7UDFJr2/"
+            },
+            {
+              src: "assets/img/comunidade/fael_traplife.jpg?v=20261126g",
+              title: "TRAPLIFE 🇧🇷 // MUSIC & FASHION ARCHIVE",
+              res: "1440 × 1920 PX",
+              resShort: "1440×1920",
+              name: "TRAPLIFE 🇧🇷",
+              tech: "Music & Streetwear · SP",
+              postUrl: "https://www.instagram.com/faeldogueto/p/DXSnJJuDYTs/"
+            },
+            {
+              src: "assets/img/comunidade/fael_real_over.jpg?v=20261126g",
+              title: "REAL OVER EVERYTHING // VISUAL & OUTFIT ARCHIVE",
+              res: "1440 × 1920 PX",
+              resShort: "1440×1920",
+              name: "REAL OVER EVERYTHING",
+              tech: "Curadoria Visual & Moda",
+              postUrl: "https://www.instagram.com/faeldogueto/p/DVE4C2gDe4T/"
+            }
+          ],
+          copy: {
+            pt: {
+              role: "ARTISTA MUSICAL · TRAP & RAP · CURADORIA DE MODA & LIFESTYLE (@ZER035OFICIAL)",
+              igLabel: "[ ↗ INSTAGRAM @FAELDOGUETO ]",
+              portfolioLabel: "[ ↗ LINKTREE / SPOTIFY (ENJOADO) ]",
+              terminal: [
+                "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"faeldogueto\"",
+                "[+] MEMBRO #007: FAEL DO GUETO (@faeldogueto // Sul de Minas 035 -> São Paulo - SP 🇧🇷)",
+                "[+] O QUE FAZ: Artista musical (Trap / Rap / Música Urbana), integrante do selo e coletivo @zer035oficial, unindo composições autorais com forte curadoria estética de moda underground, darkwear e streetstyle.",
+                "[+] DISCOGRAFIA & PROJETOS: Single \"Enjoado\" (prod. felps16, disponível no Spotify e YouTube), EP \"Desordem\" (em colaboração com @ruanalves_) e participações em lançamentos da @zer035oficial (com direção criativa de @pedroispunk).",
+                "[+] ESTÉTICA & MODA: Editoriais visuais de streetstyle e high-fashion independente em São Paulo (\"Acromático\", \"Fashion Nights\", \"Traplife\").",
+                "[+] STATUS: \"ENJOADO\" & EP \"DESORDEM\" DISPONÍVEIS NO SPOTIFY E YOUTUBE."
+              ].join("\n")
+            },
+            en: {
+              role: "RECORDING ARTIST · TRAP & RAP · FASHION & LIFESTYLE CURATION (@ZER035OFICIAL)",
+              igLabel: "[ ↗ INSTAGRAM @FAELDOGUETO ]",
+              portfolioLabel: "[ ↗ LINKTREE / SPOTIFY (ENJOADO) ]",
+              terminal: [
+                "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"faeldogueto\"",
+                "[+] MEMBER #007: FAEL DO GUETO (@faeldogueto // Minas Gerais 035 -> São Paulo - SP, Brazil 🇧🇷)",
+                "[+] WHAT HE DOES: Recording artist (Trap / Rap / Urban Music) and member of the @zer035oficial collective, merging music production with underground fashion, darkwear, and streetstyle curation.",
+                "[+] RELEASES & PROJECTS: Single \"Enjoado\" (prod. felps16, streaming on Spotify & YouTube), \"Desordem\" EP (with @ruanalves_), and @zer035oficial label releases.",
+                "[+] FASHION & VISUALS: Monochrome and avant-garde streetstyle editorials in São Paulo (\"Acromático\", \"Fashion Nights\", \"Traplife\").",
+                "[+] STATUS: \"ENJOADO\" & \"DESORDEM\" EP STREAMING ON SPOTIFY & YOUTUBE."
+              ].join("\n")
+            }
+          }
+        },
+        ikilledgenji: {
+          "slotIndex": 8,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\IKILLEDGENJI.EXE",
+          "avatar": "assets/img/comunidade/ikilledgenji_member.jpg?v=20261202c",
+          "name": "IKILLEDGENJI",
+          "handle": "@ikilledgenji",
+          "city": "📍 GUARULHOS - SP 🇧🇷",
+          "author": "GEN · @ODEIAMBARULHO · WTF IS T1 EP.01",
+          "igUrl": "https://www.instagram.com/ikilledgenji/",
+          "portfolioUrl": "https://open.spotify.com/artist/4r5kIHyneVMCgcaOKJgIXG?si=920PHSjySqqQ4r-XJbB6IQ",
+          "works": [
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_1.jpg?v=20261202c",
+              "title": "PESCADOS E CONVIDADOS // FT. @LINKDOZAP (364K VIEWS)",
+              "res": "640 × 1136 PX",
+              "resShort": "640×1136",
+              "name": "PESCADOS & CONVIDADOS",
+              "tech": "Reel · @linkdozap · Out/2026",
+              "postUrl": "https://www.instagram.com/ikilledgenji/reel/De-R5HBNKlH/"
+            },
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_2.jpg?v=20261202c",
+              "title": "18:00 SINTÉTICO A TROPA NÃO FECHA // VISUAL EDIT",
+              "res": "640 × 480 PX",
+              "resShort": "640×480",
+              "name": "SINTÉTICO // EDIT",
+              "tech": "Soul Eater Edit · @emersozin__",
+              "postUrl": "https://www.instagram.com/ikilledgenji/reel/DY0O_-TPn2l/"
+            },
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_3.jpg?v=20261202c",
+              "title": "CHORAR POR MIM (PRÉVIA) // FT. @LINKDOZAP",
+              "res": "640 × 1136 PX",
+              "resShort": "640×1136",
+              "name": "CHORAR POR MIM",
+              "tech": "Prod. @treiabeats · @dxty_org",
+              "postUrl": "https://www.instagram.com/ikilledgenji/reel/DYAuRKXRUNW/"
+            },
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_4.jpg?v=20261202c",
+              "title": "O AMOR É PURO* // VISUAL BY @WHYNOTAYLO",
+              "res": "640 × 480 PX",
+              "resShort": "640×480",
+              "name": "O AMOR É PURO*",
+              "tech": "Single Visual · @whynotaylo",
+              "postUrl": "https://www.instagram.com/ikilledgenji/reel/DM5mriKRBcX/"
+            },
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_5.jpg?v=20261202c",
+              "title": "GIRLS BE* // CD BY @KIMURAUPTOWN",
+              "res": "720 × 540 PX",
+              "resShort": "720×540",
+              "name": "GIRLS BE*",
+              "tech": "CD @kimurauptown · @1bloodygoblin",
+              "postUrl": "https://www.instagram.com/ikilledgenji/reel/CsW13d1MndH/"
+            },
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_6.jpg?v=20261202c",
+              "title": "SEJA LIVRE, FAÇA BARULHO // @ODEIAMBARULHO 01",
+              "res": "1152 × 1440 PX",
+              "resShort": "1152×1440",
+              "name": "ODEIAM BARULHO 01",
+              "tech": "Pôster · Movimento Artístico",
+              "postUrl": "https://www.instagram.com/odeiambarulho/p/De6tZgrFvah/"
+            },
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_7.jpg?v=20261202c",
+              "title": "MOVIMENTO ARTÍSTICO BRASILEIRO // @ODEIAMBARULHO 02",
+              "res": "1080 × 1350 PX",
+              "resShort": "1080×1350",
+              "name": "ODEIAM BARULHO 02",
+              "tech": "Editorial · @odeiambarulho",
+              "postUrl": "https://www.instagram.com/odeiambarulho/p/DewyHQjFrea/"
+            },
+            {
+              "src": "assets/img/comunidade/ikilledgenji_hq_8.jpg?v=20261202c",
+              "title": "POR QUE ODEIAM BARULHO? // MANIFESTO REEL",
+              "res": "810 × 1440 PX",
+              "resShort": "810×1440",
+              "name": "FAÇA BARULHO",
+              "tech": "Manifesto Underground",
+              "postUrl": "https://www.instagram.com/odeiambarulho/reel/DesaveFNUbZ/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "MUSICISTA · PRODUTOR UNDERGROUND · @ODEIAMBARULHO · WTF IS (T1 · EP.01)",
+              "igLabel": "[ ↗ INSTAGRAM @IKILLEDGENJI ]",
+              "portfolioLabel": "[ ↗ SPOTIFY // DISCOGRAFIA ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"ikilledgenji\"\n[+] MEMBRO #008: IKILLEDGENJI (gen — @ikilledgenji // Guarulhos - SP 🇧🇷)\n[+] O QUE FAZ: Musicista e produtor da cena underground/experimental brasileira ligado ao movimento @odeiambarulho ('SEJA LIVRE, FAÇA BARULHO').\n[+] LANÇAMENTOS & COLABS: 'Pescados e Convidados' & 'chorar por mim' (ft. @linkdozap, prod. @treiabeats), 'o amor é puro*' (@whynotaylo), 'girls be*' (CD por @kimurauptown) e catálogo no Spotify.\n[+] DESTAQUE WTF IS: Protagonista do Episódio 01 da Temporada 1 da série documental 'WTF IS' (New Cult Destroy × Emorphosis).\n[+] STATUS: DISCOGRAFIA NO SPOTIFY & MOVIMENTO @ODEIAMBARULHO ATIVO."
+            },
+            "en": {
+              "role": "MUSICIAN · UNDERGROUND PRODUCER · @ODEIAMBARULHO · WTF IS (S1 · EP.01)",
+              "igLabel": "[ ↗ INSTAGRAM @IKILLEDGENJI ]",
+              "portfolioLabel": "[ ↗ SPOTIFY // DISCOGRAPHY ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"ikilledgenji\"\n[+] MEMBER #008: IKILLEDGENJI (gen — @ikilledgenji // Guarulhos - SP, Brazil 🇧🇷)\n[+] WHAT HE DOES: Underground musician and producer behind the @odeiambarulho artistic movement ('SEJA LIVRE, FAÇA BARULHO').\n[+] RELEASES & COLLABS: 'Pescados e Convidados' & 'chorar por mim' (ft. @linkdozap), 'o amor é puro*' (@whynotaylo), 'girls be*' (cover by @kimurauptown), streaming on Spotify.\n[+] WTF IS FEATURE: Featured guest on Season 1, Episode 01 of New Cult Destroy × Emorphosis 'WTF IS'.\n[+] STATUS: STREAMING ON SPOTIFY & ACTIVE WITH @ODEIAMBARULHO."
+            }
+          }
+        },
+        lobulo: {
+          "slotIndex": 9,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\LOBULO.EXE",
+          "avatar": "assets/img/comunidade/lobulo_member.jpg?v=20261202c",
+          "name": "LÓBULO",
+          "handle": "@lobulo.art.br",
+          "city": "📍 BAHIA · SP · CURITIBA 🇧🇷",
+          "author": "MARIA ESTER | LÓBULO · WTF IS T1 EP.03",
+          "igUrl": "https://www.instagram.com/lobulo.art.br/",
+          "portfolioUrl": "https://linktr.ee/lobuloart",
+          "works": [
+            {
+              "src": "assets/img/comunidade/lobulo_hq_1.jpg?v=20261202c",
+              "title": "LÓBULO // IDENTIDADE VISUAL & PÔSTER 2026",
+              "res": "1440 × 960 PX",
+              "resShort": "1440×960",
+              "name": "LÓBULO // 2026",
+              "tech": "Direção & Identidade · @lobulo",
+              "postUrl": "https://www.instagram.com/lobulo/p/DgbCYqCHDhXMX5fj5zfgw5EQmIMxCT54lNGO-80/"
+            },
+            {
+              "src": "assets/img/comunidade/lobulo_hq_2.jpg?v=20261202c",
+              "title": "INTÊ JORNALISMO CULTURAL // MARIA ESTER | LÓBULO",
+              "res": "1152 × 1440 PX",
+              "resShort": "1152×1440",
+              "name": "INTÊ // CAPÍTULO 01",
+              "tech": "Matéria Editorial · @inte.blog",
+              "postUrl": "https://www.instagram.com/inte.blog/p/DgYR8kRkmMw/"
+            },
+            {
+              "src": "assets/img/comunidade/lobulo_hq_3.jpg?v=20261202c",
+              "title": "LINK DO ZAP NO SALÃO BRAZIL // COIMBRA EUROTOUR",
+              "res": "1152 × 1440 PX",
+              "resShort": "1152×1440",
+              "name": "SALÃO BRAZIL // PT",
+              "tech": "Eurotour 100Volta · @salao_brazil",
+              "postUrl": "https://www.instagram.com/salao_brazil/p/DgXazyTAYNP/"
+            },
+            {
+              "src": "assets/img/comunidade/lobulo_hq_4.jpg?v=20261202c",
+              "title": "TOUR 100VOLTA BRASIL // LINK DO ZAP × LÓBULO",
+              "res": "896 × 1120 PX",
+              "resShort": "896×1120",
+              "name": "TOUR 100VOLTA BR",
+              "tech": "Produção Nacional · @tour100volta",
+              "postUrl": "https://www.instagram.com/tour100volta/p/DgUl2dQBTq_/"
+            },
+            {
+              "src": "assets/img/comunidade/lobulo_hq_5.jpg?v=20261202c",
+              "title": "TOUR 100VOLTA EUROPE // PORTUGAL & ESPANHA",
+              "res": "1088 × 1344 PX",
+              "resShort": "1088×1344",
+              "name": "TOUR 100VOLTA EU",
+              "tech": "6 Shows na Europa · @lobulo.art.br",
+              "postUrl": "https://www.instagram.com/tour100volta/p/DgSxADzRxmo/"
+            },
+            {
+              "src": "assets/img/comunidade/lobulo_hq_6.jpg?v=20261202c",
+              "title": "ARQUIVO 005/005 © LÓBULO, 2026",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "ARQUIVO 005/005",
+              "tech": "Produção Cultural · @lobulo.art.br",
+              "postUrl": "https://www.instagram.com/lobulo.art.br/reel/DfkAjRSAjdf/"
+            },
+            {
+              "src": "assets/img/comunidade/lobulo_hq_7.jpg?v=20261202c",
+              "title": "ARQUIVO 004/005 © LÓBULO, 2026",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "ARQUIVO 004/005",
+              "tech": "Fotos @bxrgesavage @joao_arquivo",
+              "postUrl": "https://www.instagram.com/lobulo.art.br/reel/DffFWNhA77L/"
+            },
+            {
+              "src": "assets/img/comunidade/lobulo_hq_8.jpg?v=20261202c",
+              "title": "ARQUIVO 003/005 © LÓBULO, 2026",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "ARQUIVO 003/005",
+              "tech": "Direção & Articulação Cultural",
+              "postUrl": "https://www.instagram.com/lobulo.art.br/reel/DfZq4XXAfYA/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "CRIAÇÃO · DIREÇÃO · PRODUÇÃO & ARTICULAÇÃO CULTURAL · WTF IS (T1 · EP.03)",
+              "igLabel": "[ ↗ INSTAGRAM @LOBULO.ART.BR ]",
+              "portfolioLabel": "[ ↗ LINKTR.EE/LOBULOART ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"lobulo.art.br\"\n[+] MEMBRO #009: MARIA ESTER | LÓBULO (@lobulo.art.br / @lobulo // Bahia · SP · Curitiba 🇧🇷)\n[+] BIO: \"Prática independente de criação, direção, produção & articulação cultural.\"\n[+] TRAJETÓRIA: Baiana criada entre São Paulo e Curitiba, formada em cinema — levou Link do Zap, Miseryswin e Chard La Plaga de São Paulo a Manaus sem patrocínio; em 2026 produziu 32 shows em 16 cidades brasileiras + 1ª Eurotour (Tour 100Volta, 2 países e 6 shows).\n[+] DESTAQUE WTF IS: Protagonista do Episódio 03 da Temporada 1 da série 'WTF IS' (New Cult Destroy × Emorphosis).\n[+] LINKS: Instagram @lobulo.art.br · linktr.ee/lobuloart."
+            },
+            "en": {
+              "role": "CREATION · DIRECTION · PRODUCTION & CULTURAL ARTICULATION · WTF IS (S1 · EP.03)",
+              "igLabel": "[ ↗ INSTAGRAM @LOBULO.ART.BR ]",
+              "portfolioLabel": "[ ↗ LINKTR.EE/LOBULOART ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"lobulo.art.br\"\n[+] MEMBER #009: MARIA ESTER | LÓBULO (@lobulo.art.br / @lobulo // Bahia · SP · Curitiba, Brazil 🇧🇷)\n[+] BIO: \"Independent practice of creation, direction, production & cultural articulation.\"\n[+] HIGHLIGHTS: Film graduate who independently booked and produced tours for Link do Zap, Miseryswin & Chard La Plaga from São Paulo to Manaus — 32 shows across 16 Brazilian cities + first Eurotour (Tour 100Volta) in 2026.\n[+] WTF IS FEATURE: Featured guest on Season 1, Episode 03 of New Cult Destroy × Emorphosis 'WTF IS'.\n[+] LINKS: Instagram @lobulo.art.br · linktr.ee/lobuloart."
+            }
+          }
+        },
+        rafavold: {
+          "slotIndex": 10,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\RAFAVOLD.EXE",
+          "avatar": "assets/img/comunidade/rafavold_member.jpg?v=20261202c",
+          "name": "RAFAVOLD",
+          "handle": "@rafavold",
+          "city": "📍 SP // RIO DE JANEIRO - RJ 🇧🇷",
+          "author": "VOLD · @DOPE__STUDIOS · WTF IS T1 EP.06",
+          "igUrl": "https://www.instagram.com/rafavold/",
+          "portfolioUrl": "https://visit.dopetees.com.br/",
+          "works": [
+            {
+              "src": "assets/img/comunidade/rafavold_hq_1.jpg?v=20261202c",
+              "title": "É ATACADÃO PAI // APRESENTAÇÃO & BASTIDORES VOLD",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "VOLD // INTRO REEL",
+              "tech": "Criatividade & Empreendedorismo",
+              "postUrl": "https://www.instagram.com/rafavold/reel/Df24lzZPdUW/"
+            },
+            {
+              "src": "assets/img/comunidade/rafavold_hq_2.jpg?v=20261202c",
+              "title": "DIREÇÃO VISUAL & PRODUTO // @RAFAVOLD",
+              "res": "1080 × 1440 PX",
+              "resShort": "1080×1440",
+              "name": "VOLD // EDITORIAL",
+              "tech": "Streetwear · @dope__studios",
+              "postUrl": "https://www.instagram.com/rafavold/p/DWT6FHHFsBH/"
+            },
+            {
+              "src": "assets/img/comunidade/rafavold_hq_3.jpg?v=20261202c",
+              "title": "A ERA DA INTERNET MORTA CHEGOU // ENSAIO",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "INTERNET MORTA",
+              "tech": "Cultura Digital · @rafavold",
+              "postUrl": "https://www.instagram.com/rafavold/reel/DfVd_4zP9vT/"
+            },
+            {
+              "src": "assets/img/comunidade/rafavold_hq_4.jpg?v=20261202c",
+              "title": "ARTE POP & STREETWEAR // C/ @SOLL_KJK",
+              "res": "1088 × 1408 PX",
+              "resShort": "1088×1408",
+              "name": "VOLD × @SOLL_KJK",
+              "tech": "Visual & Editorial · Set/2026",
+              "postUrl": "https://www.instagram.com/rafavold/p/Ddo-XOUFpG4/"
+            },
+            {
+              "src": "assets/img/comunidade/rafavold_hq_5.jpg?v=20261202c",
+              "title": "VOCÊ SÓ PRECISA DE 1 VÍDEO // I-CALYCA",
+              "res": "810 × 1440 PX",
+              "resShort": "810×1440",
+              "name": "I-CALYCA // REEL",
+              "tech": "c/ @gabriel.jdlg · Conteúdo",
+              "postUrl": "https://www.instagram.com/rafavold/reel/DgIPKPkPyXi/"
+            },
+            {
+              "src": "assets/img/comunidade/rafavold_hq_6.jpg?v=20261202c",
+              "title": "DOPE HOUSE & UMS 458 // @DOPE___HOUSE",
+              "res": "1080 × 1440 PX",
+              "resShort": "1080×1440",
+              "name": "DOPE HOUSE × UMS",
+              "tech": "c/ @ums458 · @dope___house",
+              "postUrl": "https://www.instagram.com/rafavold/p/DfDPNweoGBa/"
+            },
+            {
+              "src": "assets/img/comunidade/rafavold_hq_7.jpg?v=20261202c",
+              "title": "CRIAR UMA LABEL É INVESTIMENTO // @DOPE__STUDIOS",
+              "res": "810 × 1440 PX",
+              "resShort": "810×1440",
+              "name": "DOPE STUDIOS LAB",
+              "tech": "Bastidores de Marca · @dope__lab",
+              "postUrl": "https://www.instagram.com/rafavold/reel/DfAkhbMv3ya/"
+            },
+            {
+              "src": "assets/img/comunidade/rafavold_hq_8.jpg?v=20261202c",
+              "title": "ARQUIVO VISUAL VOLD // @LAET.CONCEPT",
+              "res": "1080 × 1440 PX",
+              "resShort": "1080×1440",
+              "name": "VOLD // ARCHIVE",
+              "tech": "Design & Direção Criativa",
+              "postUrl": "https://www.instagram.com/rafavold/p/DZVpjrhlsnY/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "EMPREENDEDOR · @DOPE__STUDIOS · @DOPE___HOUSE · @DOPE__LAB · @LAET.CONCEPT · WTF IS (T1 · EP.06)",
+              "igLabel": "[ ↗ INSTAGRAM @RAFAVOLD ]",
+              "portfolioLabel": "[ ↗ VISIT.DOPETEES.COM.BR ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"rafavold\"\n[+] MEMBRO #010: VOLD / RAFAVOLD (@rafavold // 📍 sp // rj 🇧🇷)\n[+] BIO: \"acordo e crio coisas / falo sobre criatividade e empreendedorismo\"\n[+] PROJETOS & ECOSISTEMA: @dope__studios · @dope___house · @dope__lab · @laet.concept (visit.dopetees.com.br).\n[+] DESTAQUE WTF IS: Protagonista do Episódio 06 (encerramento da Temporada 1) da série 'WTF IS' da New Cult Destroy × Emorphosis.\n[+] STATUS: CRIANDO & DOCUMENTANDO O STREETWEAR BRASILEIRO."
+            },
+            "en": {
+              "role": "ENTREPRENEUR · @DOPE__STUDIOS · @DOPE___HOUSE · @DOPE__LAB · @LAET.CONCEPT · WTF IS (S1 · EP.06)",
+              "igLabel": "[ ↗ INSTAGRAM @RAFAVOLD ]",
+              "portfolioLabel": "[ ↗ VISIT.DOPETEES.COM.BR ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"rafavold\"\n[+] MEMBER #010: VOLD / RAFAVOLD (@rafavold // 📍 SP // RJ, Brazil 🇧🇷)\n[+] BIO: \"acordo e crio coisas / falo sobre criatividade e empreendedorismo\"\n[+] ECOSYSTEM: @dope__studios · @dope___house · @dope__lab · @laet.concept (visit.dopetees.com.br).\n[+] WTF IS FEATURE: Season 1 finale guest (Episode 06) on New Cult Destroy × Emorphosis 'WTF IS'.\n[+] STATUS: BUILDING & DOCUMENTING BRAZILIAN STREETWEAR."
+            }
+          }
+        },
+        thoyhugo: {
+          "slotIndex": 11,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\THOYHUGO.EXE",
+          "avatar": "assets/img/comunidade/thoyhugo_member.jpg?v=20261202c",
+          "name": "THOYHUGO",
+          "handle": "@thoyhugo",
+          "city": "📍 CAMPO GRANDE - MS 🇧🇷",
+          "author": "HUGO THOY · EMBAIXADOR @READYMAG · WTF IS T2 EP.01",
+          "igUrl": "https://www.instagram.com/thoyhugo/",
+          "portfolioUrl": "https://thoyhugo.world/",
+          "works": [
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_1.jpg?v=20261202c",
+              "title": "EDITORIAL & CULTURA VISUAL // @THOYHUGO (AGO/2026)",
+              "res": "960 × 1280 PX",
+              "resShort": "960×1280",
+              "name": "THOY // EDITORIAL 01",
+              "tech": "Arte, Streetwear & Cultura Visual",
+              "postUrl": "https://www.instagram.com/thoyhugo/p/Dcb6EV9maDg/"
+            },
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_2.jpg?v=20261202c",
+              "title": "ARTE & HOMENAGEM // @RONALDINHO",
+              "res": "1152 × 1440 PX",
+              "resShort": "1152×1440",
+              "name": "RONALDINHO // ART",
+              "tech": "Ilustração & Direção Gráfica",
+              "postUrl": "https://www.instagram.com/thoyhugo/p/C9BK45Ihbwu/"
+            },
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_3.jpg?v=20261202c",
+              "title": "É, É UM POUCO DIFERENTE… // STREET ART & DESIGN",
+              "res": "810 × 1440 PX",
+              "resShort": "810×1440",
+              "name": "STREET ART // REEL",
+              "tech": "Graffiti · Design · Arte",
+              "postUrl": "https://www.instagram.com/thoyhugo/reel/DSGKciMEdoL/"
+            },
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_4.jpg?v=20261202c",
+              "title": "CONHECE? // #BOOTLEG #DESCOBRINDOESTILOS",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "BOOTLEG // ESTILOS",
+              "tech": "Pesquisa Visual · Streetwear",
+              "postUrl": "https://www.instagram.com/thoyhugo/reel/DgYSPUrSX_7/"
+            },
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_5.jpg?v=20261202c",
+              "title": "NOVEMBRO FOI BEM MANEIRO // DUMP CRIATIVO",
+              "res": "720 × 960 PX",
+              "resShort": "720×960",
+              "name": "NOVEMBRO // ARCHIVE",
+              "tech": "Embaixador @readymag",
+              "postUrl": "https://www.instagram.com/thoyhugo/p/DgXv7ipkSKj/"
+            },
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_6.jpg?v=20261202c",
+              "title": "ESTÉTICA & STYLING // @THOYHUGO (NOV/2026)",
+              "res": "1080 × 1440 PX",
+              "resShort": "1080×1440",
+              "name": "THOY // VISUAL 06",
+              "tech": "Moda & Fotografia",
+              "postUrl": "https://www.instagram.com/thoyhugo/p/DgVvsrBESXl/"
+            },
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_7.jpg?v=20261202c",
+              "title": "AMBIENTE × THOY WORLD // @AMBIENTE_____",
+              "res": "1080 × 1440 PX",
+              "resShort": "1080×1440",
+              "name": "AMBIENTE × THOY",
+              "tech": "Colab · @thoy.world",
+              "postUrl": "https://www.instagram.com/ambiente_____/p/Df29CkClpyn/"
+            },
+            {
+              "src": "assets/img/comunidade/thoyhugo_hq_8.jpg?v=20261202c",
+              "title": "CONHECE ALGUMA? // #DESCOBRINDOESTILOS",
+              "res": "640 × 1136 PX",
+              "resShort": "640×1136",
+              "name": "DESCOBRINDO ESTILOS",
+              "tech": "Criatividade & Design Gráfico",
+              "postUrl": "https://www.instagram.com/thoyhugo/reel/DZkwqGkODKO/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "ARTE, STREETWEAR E CULTURA VISUAL · EMBAIXADOR @READYMAG · WTF IS (T2 · EP.01)",
+              "igLabel": "[ ↗ INSTAGRAM @THOYHUGO ]",
+              "portfolioLabel": "[ ↗ THOYHUGO.WORLD ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"thoyhugo\"\n[+] MEMBRO #011: HUGO THOY (@thoyhugo // Campo Grande - MS 🇧🇷)\n[+] BIO: \"arte, streetwear e cultura visual · embaixador @readymag\"\n[+] ESPECIALIDADES: Design gráfico, direção de arte, bootleg/pesquisa de estilos (#descobrindoestilos), moda, graffiti e projetos web em thoyhugo.world (@thoy.world).\n[+] DESTAQUE WTF IS: Abertura da Temporada 2 (Episódio 01) da série 'WTF IS' (New Cult Destroy × Emorphosis).\n[+] LINKS: Instagram @thoyhugo · thoyhugo.world."
+            },
+            "en": {
+              "role": "ART, STREETWEAR & VISUAL CULTURE · @READYMAG AMBASSADOR · WTF IS (S2 · EP.01)",
+              "igLabel": "[ ↗ INSTAGRAM @THOYHUGO ]",
+              "portfolioLabel": "[ ↗ THOYHUGO.WORLD ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"thoyhugo\"\n[+] MEMBER #011: HUGO THOY (@thoyhugo // Campo Grande - MS, Brazil 🇧🇷)\n[+] BIO: \"arte, streetwear e cultura visual · embaixador @readymag\"\n[+] SPECIALTIES: Graphic design, art direction, bootleg & visual culture studies (#descobrindoestilos), fashion, graffiti, and web experiences at thoyhugo.world.\n[+] WTF IS FEATURE: Season 2 premiere guest (Episode 01) on New Cult Destroy × Emorphosis 'WTF IS'.\n[+] LINKS: Instagram @thoyhugo · thoyhugo.world."
+            }
+          }
+        },
+        hanifah: {
+          "slotIndex": 12,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\HANIFAH.EXE",
+          "avatar": "assets/img/comunidade/hanifah_member.jpg?v=20261202c",
+          "name": "HANIFAH",
+          "handle": "@hanifahadowa",
+          "city": "📍 SÃO PAULO - SP 🇧🇷",
+          "author": "ARTE NA MÚSICA · WTF IS T2 EP.02",
+          "igUrl": "https://www.instagram.com/hanifahadowa/",
+          "portfolioUrl": "https://linktr.ee/hanifahhh",
+          "works": [
+            {
+              "src": "assets/img/comunidade/hanifah_hq_1.jpg?v=20261202c",
+              "title": "MEU SILÊNCIO É MINHA VINGANÇA // EDITORIAL 01",
+              "res": "1440 × 1440 PX",
+              "resShort": "1440×1440",
+              "name": "EDITORIAL // NOV 26",
+              "tech": "Arte na Música · @hanifahadowa",
+              "postUrl": "https://www.instagram.com/hanifahadowa/p/DfUuk-LPPyI/"
+            },
+            {
+              "src": "assets/img/comunidade/hanifah_hq_2.jpg?v=20261202c",
+              "title": "HANIFAH // ENSAIO VISUAL (AGO/2026)",
+              "res": "1440 × 1440 PX",
+              "resShort": "1440×1440",
+              "name": "ENSAIO // AGO 26",
+              "tech": "Fotografia & Estética Sonora",
+              "postUrl": "https://www.instagram.com/hanifahadowa/p/DcgOrRdx9NP/"
+            },
+            {
+              "src": "assets/img/comunidade/hanifah_hq_3.jpg?v=20261202c",
+              "title": "HANIFAH × @MENTEDOMALIK // PROJETO MUSICAL",
+              "res": "1440 × 1440 PX",
+              "resShort": "1440×1440",
+              "name": "C/ @MENTEDOMALIK",
+              "tech": "Colab Musical · Jul/2026",
+              "postUrl": "https://www.instagram.com/hanifahadowa/p/Da49iTVRqBF/"
+            },
+            {
+              "src": "assets/img/comunidade/hanifah_hq_4.jpg?v=20261202c",
+              "title": "JET DA HANIFAH // CONVITE ESPECIAL (KATARINA BAR)",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "JET DA HANIFAH",
+              "tech": "Show & Evento · 03/12 SP",
+              "postUrl": "https://www.instagram.com/hanifahadowa/reel/DgXrPARhS0Z/"
+            },
+            {
+              "src": "assets/img/comunidade/hanifah_hq_5.jpg?v=20261202c",
+              "title": "OUÇA: MEU SILÊNCIO É MINHA VINGANÇA // TEASER",
+              "res": "810 × 1440 PX",
+              "resShort": "810×1440",
+              "name": "MEU SILÊNCIO…",
+              "tech": "Lançamento · Todas as Plataformas",
+              "postUrl": "https://www.instagram.com/hanifahadowa/reel/Df41Y68v2dS/"
+            },
+            {
+              "src": "assets/img/comunidade/hanifah_hq_6.jpg?v=20261202c",
+              "title": "HANIFAH × @KLJAYDEEJAY & @MENTEDOMALIK",
+              "res": "1148 × 1440 PX",
+              "resShort": "1148×1440",
+              "name": "C/ @KLJAYDEEJAY",
+              "tech": "Cena Hip-Hop / R&B · SP",
+              "postUrl": "https://www.instagram.com/hanifahadowa/p/DfzyAgqP89s/"
+            },
+            {
+              "src": "assets/img/comunidade/hanifah_hq_7.jpg?v=20261202c",
+              "title": "ROLÊ & MÚSICA BOA // FIM DE ANO SP",
+              "res": "720 × 900 PX",
+              "resShort": "720×900",
+              "name": "LIVE & CONVITE",
+              "tech": "Shotgun · Katarina Bar",
+              "postUrl": "https://www.instagram.com/hanifahadowa/reel/Dfp_5XGv_9e/"
+            },
+            {
+              "src": "assets/img/comunidade/hanifah_hq_8.jpg?v=20261202c",
+              "title": "MEU SILÊNCIO É MINHA VINGANÇA // VISUALIZER",
+              "res": "811 × 1440 PX",
+              "resShort": "811×1440",
+              "name": "VISUALIZER // 08",
+              "tech": "linktr.ee/hanifahhh",
+              "postUrl": "https://www.instagram.com/hanifahadowa/reel/Dfhp2_OPljK/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "ARTE NA MÚSICA · CANTORA & COMPOSITORA · SÃO PAULO - SP · WTF IS (T2 · EP.02)",
+              "igLabel": "[ ↗ INSTAGRAM @HANIFAHADOWA ]",
+              "portfolioLabel": "[ ↗ LINKTR.EE/HANIFAHHH ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"hanifahadowa\"\n[+] MEMBRO #012: HANIFAH (@hanifahadowa // São Paulo - SP 🇧🇷)\n[+] BIO: \"arte na música · Ouça: Meu silêncio é minha vingança↓\"\n[+] PROJETOS & COLABS: Lançamento 'Meu silêncio é minha vingança', conexões com @kljaydeejay e @mentedomalik, e evento próprio 'JET DA HANIFAH' em São Paulo.\n[+] DESTAQUE WTF IS: Protagonista do Episódio 02 da Temporada 2 do 'WTF IS' (edit + prod @alsxiia / @dxty_org).\n[+] LINKS: Instagram @hanifahadowa · linktr.ee/hanifahhh."
+            },
+            "en": {
+              "role": "ART IN MUSIC · SINGER & SONGWRITER · SÃO PAULO - SP · WTF IS (S2 · EP.02)",
+              "igLabel": "[ ↗ INSTAGRAM @HANIFAHADOWA ]",
+              "portfolioLabel": "[ ↗ LINKTR.EE/HANIFAHHH ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"hanifahadowa\"\n[+] MEMBER #012: HANIFAH (@hanifahadowa // São Paulo - SP, Brazil 🇧🇷)\n[+] BIO: \"arte na música · Ouça: Meu silêncio é minha vingança↓\"\n[+] RELEASES & LIVE: Single 'Meu silêncio é minha vingança', collabs with @kljaydeejay & @mentedomalik, and 'JET DA HANIFAH' live event in São Paulo.\n[+] WTF IS FEATURE: Featured guest on Season 2, Episode 02 of 'WTF IS' (edit + prod @alsxiia / @dxty_org).\n[+] LINKS: Instagram @hanifahadowa · linktr.ee/hanifahhh."
+            }
+          }
+        },
+        biancapz: {
+          "slotIndex": 13,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\BIANCA_PZ.EXE",
+          "avatar": "assets/img/comunidade/biancapz_member.jpg?v=20261202c",
+          "name": "BIANCA PZ",
+          "handle": "@bibipzbibipz",
+          "city": "📍 CURITIBA - PR 🇧🇷",
+          "author": "STYLE · CURADORIA · WTF IS T2 EP.04",
+          "igUrl": "https://www.instagram.com/bibipzbibipz/",
+          "portfolioUrl": "https://www.tiktok.com/@bibipzbibipz",
+          "works": [
+            {
+              "src": "assets/img/comunidade/biancapz_hq_1.jpg?v=20261202c",
+              "title": "STYLE 26 // CURADORIA & VISUAL (OUT/2026)",
+              "res": "1085 × 1440 PX",
+              "resShort": "1085×1440",
+              "name": "STYLE // OUT 26",
+              "tech": "Curadoria & Moda · Curitiba",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/p/DemOixytmlw/"
+            },
+            {
+              "src": "assets/img/comunidade/biancapz_hq_2.jpg?v=20261202c",
+              "title": "DETAILS & EYEWEAR // @BIBIPZBIBIPZ (SET/2026)",
+              "res": "1091 × 1440 PX",
+              "resShort": "1091×1440",
+              "name": "DETAILS // SET 26",
+              "tech": "Estética & Styling",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/p/Ddm1i0vDYJ1/"
+            },
+            {
+              "src": "assets/img/comunidade/biancapz_hq_3.jpg?v=20261202c",
+              "title": "LIFESTYLE & STYLING // REEL @BIBIPZBIBIPZ",
+              "res": "811 × 1440 PX",
+              "resShort": "811×1440",
+              "name": "LIFESTYLE // REEL",
+              "tech": "Conteúdo Digital · TikTok/IG",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/reel/Da8MqHgtd_t/"
+            },
+            {
+              "src": "assets/img/comunidade/biancapz_hq_4.jpg?v=20261202c",
+              "title": "EDITORIAL STYLE // JUNHO 2026",
+              "res": "1152 × 1440 PX",
+              "resShort": "1152×1440",
+              "name": "STYLE // JUN 26",
+              "tech": "Moda & Referências",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/p/DZGRcT6EXhc/"
+            },
+            {
+              "src": "assets/img/comunidade/biancapz_hq_5.jpg?v=20261202c",
+              "title": "ARCHIVE LOOK // DEZEMBRO 2025",
+              "res": "769 × 1025 PX",
+              "resShort": "769×1025",
+              "name": "STYLE // ARCHIVE",
+              "tech": "Styling Independente",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/p/DStKpWBDV2k/"
+            },
+            {
+              "src": "assets/img/comunidade/biancapz_hq_6.jpg?v=20261202c",
+              "title": "BIBI × @VISTAMORFIA 🩶🦓 // COLAB",
+              "res": "810 × 1440 PX",
+              "resShort": "810×1440",
+              "name": "BIBI × MORFIA",
+              "tech": "Colab · @vistamorfia",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/reel/DQuycUejTvh/"
+            },
+            {
+              "src": "assets/img/comunidade/biancapz_hq_7.jpg?v=20261202c",
+              "title": "DETAILS & PHOTODUMP // NOVEMBRO 2025",
+              "res": "1440 × 1080 PX",
+              "resShort": "1440×1080",
+              "name": "DETAILS // NOV 25",
+              "tech": "Fotografia & Curadoria",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/p/DQj2346jbSu/"
+            },
+            {
+              "src": "assets/img/comunidade/biancapz_hq_8.jpg?v=20261202c",
+              "title": "BIBI × @VIAVIO.HUB // EDITORIAL",
+              "res": "1080 × 1440 PX",
+              "resShort": "1080×1440",
+              "name": "BIBI × VIAVIO",
+              "tech": "Colab · @viavio.hub",
+              "postUrl": "https://www.instagram.com/bibipzbibipz/p/DQc0NF3jey_/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "CURADORIA DE MODA · STYLING · CULTURA DIGITAL · CURITIBA - PR · WTF IS (T2 · EP.04)",
+              "igLabel": "[ ↗ INSTAGRAM @BIBIPZBIBIPZ ]",
+              "portfolioLabel": "[ ↗ TIKTOK @BIBIPZBIBIPZ ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"bibipzbibipz\"\n[+] MEMBRO #013: BIANCA PZ (@bibipzbibipz // Curitiba - PR 🇧🇷)\n[+] BIO: \"📍curitiba/pr · www.tiktok.com/@bibipzbibipz\"\n[+] O QUE FAZ: Criadora de conteúdo, curadora de estética, styling e cultura fashion independente — com colaborações como @vistamorfia e @viavio.hub.\n[+] DESTAQUE WTF IS: Convidada escalada para o Episódio 04 da Temporada 2 do 'WTF IS' (New Cult Destroy × Emorphosis).\n[+] LINKS: Instagram @bibipzbibipz · tiktok.com/@bibipzbibipz."
+            },
+            "en": {
+              "role": "FASHION CURATION · STYLING · DIGITAL CULTURE · CURITIBA - PR · WTF IS (S2 · EP.04)",
+              "igLabel": "[ ↗ INSTAGRAM @BIBIPZBIBIPZ ]",
+              "portfolioLabel": "[ ↗ TIKTOK @BIBIPZBIBIPZ ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"bibipzbibipz\"\n[+] MEMBER #013: BIANCA PZ (@bibipzbibipz // Curitiba - PR, Brazil 🇧🇷)\n[+] BIO: \"📍curitiba/pr · www.tiktok.com/@bibipzbibipz\"\n[+] WHAT SHE DOES: Content creator and fashion curator documenting styling, details, and independent Brazilian fashion — featuring collabs with @vistamorfia & @viavio.hub.\n[+] WTF IS FEATURE: Featured guest slated for Season 2, Episode 04 of New Cult Destroy × Emorphosis 'WTF IS'.\n[+] LINKS: Instagram @bibipzbibipz · tiktok.com/@bibipzbibipz."
+            }
+          }
+        },
+        marciogreickk: {
+          "slotIndex": 14,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\MARCIO_GREICK.EXE",
+          "avatar": "assets/img/comunidade/marciogreickk_member.jpg?v=20261202c",
+          "name": "MARCIO GREICK",
+          "handle": "@marciogreickk",
+          "city": "📍 BRASIL 🇧🇷",
+          "author": "MARCIOGREICK.COM.BR",
+          "igUrl": "https://www.instagram.com/marciogreickk/",
+          "portfolioUrl": "https://marciogreick.com.br/",
+          "works": [
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_1.jpg?v=20261202c",
+              "title": "ESTREIA DE QUADRO // CURADORIA MUSICAL & ÁLBUNS",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "QUADRO // ÁLBUNS",
+              "tech": "Música & Cultura · @marciogreickk",
+              "postUrl": "https://www.instagram.com/marciogreickk/reel/DgOAxxMhpC4/"
+            },
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_2.jpg?v=20261202c",
+              "title": "EDITORIAL × @SHUI.BR // NOVEMBRO 2026",
+              "res": "1080 × 1440 PX",
+              "resShort": "1080×1440",
+              "name": "MARCIO × @SHUI.BR",
+              "tech": "Moda Independente · @shui.br",
+              "postUrl": "https://www.instagram.com/marciogreickk/p/DfkMajQEeJt/"
+            },
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_3.jpg?v=20261202c",
+              "title": "ESTÉTICA ALTERNATIVA // CURADORIA & MARCAS",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "ESTÉTICA ALT",
+              "tech": "Colab & Curadoria · Reel",
+              "postUrl": "https://www.instagram.com/marciogreickk/reel/DfX8U_xByW1/"
+            },
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_4.jpg?v=20261202c",
+              "title": "COROA CLOTHING // REVIEW & CURADORIA",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "COROA CLOTHING",
+              "tech": "Marcas Nacionais · @coroa.clothing",
+              "postUrl": "https://www.instagram.com/marciogreickk/reel/DfVVkPKh1_n/"
+            },
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_5.jpg?v=20261202c",
+              "title": "@LEPREOFFICIAL // MARCAS FAVORITAS DO CENÁRIO",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "MARCIO × LEPRE",
+              "tech": "Cena Independente · @lepreofficial",
+              "postUrl": "https://www.instagram.com/marciogreickk/reel/DfAwr8hB_O6/"
+            },
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_6.jpg?v=20261202c",
+              "title": "RECOMENDAÇÕES CULTURAIS // O QUE TENHO CONSUMIDO",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "RECOMENDAÇÕES",
+              "tech": "Curadoria Cultural · Reel",
+              "postUrl": "https://www.instagram.com/marciogreickk/reel/DeKsPgnBkaX/"
+            },
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_7.jpg?v=20261202c",
+              "title": "MOVIMENTE-SE — @NEWCULTDESTROY (STYLING @DUDAMAYAXX)",
+              "res": "720 × 720 PX",
+              "resShort": "720×720",
+              "name": "MOVIMENTE-SE // NCD",
+              "tech": "Colab @newcultdestroy",
+              "postUrl": "https://www.instagram.com/marciogreickk/p/Dducz0Bn6NQ/"
+            },
+            {
+              "src": "assets/img/comunidade/marciogreickk_hq_8.jpg?v=20261202c",
+              "title": "ESPECIAL MARCAS NACIONAIS // @COROA.CLOTHING",
+              "res": "720 × 1280 PX",
+              "resShort": "720×1280",
+              "name": "MARCAS BR // REEL",
+              "tech": "marciogreick.com.br",
+              "postUrl": "https://www.instagram.com/marciogreickk/reel/DdUn3F2hcuO/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "CRIADOR DE CONTEÚDO · CURADORIA DE MODA ALTERNATIVA & MÚSICA · MARCIOGREICK.COM.BR",
+              "igLabel": "[ ↗ INSTAGRAM @MARCIOGREICKK ]",
+              "portfolioLabel": "[ ↗ MARCIOGREICK.COM.BR ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"marciogreickk\"\n[+] MEMBRO #014: MARCIO GREICK (@marciogreickk // Brasil 🇧🇷)\n[+] BIO: \"falo sobre as coisas que eu gosto · contatomarcio24@gmail.com\"\n[+] TRABALHOS & COLABS: Curadoria de moda independente brasileira, música e estética alternativa — projetos e reviews com @newcultdestroy ('movimente-se'), @lepreofficial, @shui.br e @coroa.clothing.\n[+] PORTFÓLIO & CONTATO: marciogreick.com.br · contatomarcio24@gmail.com."
+            },
+            "en": {
+              "role": "CONTENT CREATOR · ALTERNATIVE FASHION & MUSIC CURATION · MARCIOGREICK.COM.BR",
+              "igLabel": "[ ↗ INSTAGRAM @MARCIOGREICKK ]",
+              "portfolioLabel": "[ ↗ MARCIOGREICK.COM.BR ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"marciogreickk\"\n[+] MEMBER #014: MARCIO GREICK (@marciogreickk // Brazil 🇧🇷)\n[+] BIO: \"falo sobre as coisas que eu gosto · contatomarcio24@gmail.com\"\n[+] PROJECTS & COLLABS: Curating Brazilian independent fashion, music, and alternative aesthetics — featured work with @newcultdestroy ('movimente-se'), @lepreofficial, @shui.br & @coroa.clothing.\n[+] PORTFOLIO & CONTACT: marciogreick.com.br · contatomarcio24@gmail.com."
+            }
+          }
+        },
+        bxrgesavage: {
+          "slotIndex": 15,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\BORGES.EXE",
+          "avatar": "assets/img/comunidade/bxrgesavage_member.jpg?v=20261203t",
+          "name": "BORGES",
+          "handle": "@bxrgesavage",
+          "city": "📍 SP · RJ · CWB · FOR 🇧🇷",
+          "author": "FOTÓGRAFO · DIR DE CLIPES · VIDEOMAKER · EDITOR · COLORISTA",
+          "igUrl": "https://www.instagram.com/bxrgesavage/",
+          "portfolioUrl": "https://www.behance.net/bxrgesavage",
+          "works": [
+            {
+              "src": "assets/img/comunidade/bxrgesavage_hq_1.jpg?v=20261203t",
+              "title": "@BKTHERULA NO BRASIL POR MIM 🇧🇷",
+              "res": "960 × 1280 PX",
+              "resShort": "960×1280",
+              "name": "BKTHERULA // BRASIL",
+              "tech": "Fotografia · @bxrgesavage",
+              "postUrl": "https://www.instagram.com/bxrgesavage/p/DRfnWQ_kWfT/"
+            },
+            {
+              "src": "assets/img/comunidade/bxrgesavage_hq_2.jpg?v=20261203t",
+              "title": "OBRIGADO 2025 // RETROSPECTIVA & ESTRADA",
+              "res": "1280 × 783 PX",
+              "resShort": "1280×783",
+              "name": "ARCHIVE // 2025",
+              "tech": "Fotografia & Color Grading",
+              "postUrl": "https://www.instagram.com/bxrgesavage/p/DSppzhMkfCV/"
+            },
+            {
+              "src": "assets/img/comunidade/bxrgesavage_hq_3.jpg?v=20261203t",
+              "title": "DUMP DE VIAGEM RJ E CURITIBA 📸",
+              "res": "1280 × 720 PX",
+              "resShort": "1280×720",
+              "name": "RJ & CWB // DUMP",
+              "tech": "Registro Documental · Brasil",
+              "postUrl": "https://www.instagram.com/bxrgesavage/p/DVOalZQkbAT/"
+            },
+            {
+              "src": "assets/img/comunidade/bxrgesavage_hq_4.jpg?v=20261203t",
+              "title": "ANATOMIA DA OBRA, “COISAS CEM CENTIDO” DE @LINKDOZAP",
+              "res": "720 × 540 PX",
+              "resShort": "720×540",
+              "name": "COISAS CEM CENTIDO // DIR",
+              "tech": "Direção & Edição · @bxrgesavage",
+              "postUrl": "https://www.instagram.com/bxrgesavage/reel/DgRBFjNhoRV/"
+            },
+            {
+              "src": "assets/img/comunidade/bxrgesavage_hq_5.jpg?v=20261203t",
+              "title": "@LINKDOZAP EM FORTAL POR MIM! @FESTIVALZEPELIM",
+              "res": "1280 × 853 PX",
+              "resShort": "1280×853",
+              "name": "ZEPELIM // FORTALEZA",
+              "tech": "Festival Zepelim · Foto & Direção",
+              "postUrl": "https://www.instagram.com/bxrgesavage/p/DgGUKpZFlK2/"
+            },
+            {
+              "src": "assets/img/comunidade/bxrgesavage_hq_6.jpg?v=20261203t",
+              "title": "OBRIGADO FORTALEZA! @FESTIVALZEPELIM",
+              "res": "721 × 1280 PX",
+              "resShort": "721×1280",
+              "name": "FORTALEZA // REEL",
+              "tech": "Colab @qgdozap · Festival Zepelim",
+              "postUrl": "https://www.instagram.com/qgdozap/reel/DgFUEI5y1Q2/"
+            }
+          ],
+          "copy": {
+            "pt": {
+              "role": "FOTÓGRAFO · DIRETOR DE CLIPES · VIDEOMAKER, EDITOR E COLORISTA (@LOBULO)",
+              "igLabel": "[ ↗ INSTAGRAM @BXRGESAVAGE ]",
+              "portfolioLabel": "[ ↗ BEHANCE // BXRGESAVAGE ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"bxrgesavage\"\n[+] MEMBRO #015: BORGES (@bxrgesavage · ele/dele // SP · RJ · CWB · FOR 🇧🇷)\n[+] BIO: \"Fotógrafo / Diretor de Clipes · dir @bxrgesavage · Videomaker, editor e colorista · @lobulo\"\n[+] PROJETOS & DESTAQUES: Direção e edição de 'Coisas Cem Centido' (@linkdozap), registros de @bktherula no Brasil e cobertura visual no @festivalzepelim (Fortaleza).\n[+] LINKS: Instagram @bxrgesavage · Portfolio behance.net/bxrgesavage."
+            },
+            "en": {
+              "role": "PHOTOGRAPHER · MUSIC VIDEO DIRECTOR · VIDEOMAKER, EDITOR & COLORIST (@LOBULO)",
+              "igLabel": "[ ↗ INSTAGRAM @BXRGESAVAGE ]",
+              "portfolioLabel": "[ ↗ BEHANCE // BXRGESAVAGE ]",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"bxrgesavage\"\n[+] MEMBER #015: BORGES (@bxrgesavage · he/him // SP · RJ · CWB · FOR, Brazil 🇧🇷)\n[+] BIO: \"Photographer / Music Video Director · dir @bxrgesavage · Videomaker, editor & colorist · @lobulo\"\n[+] HIGHLIGHTS & REELS: Directed/edited 'Coisas Cem Centido' (@linkdozap), live tour photography for @bktherula in Brazil & visual coverage at @festivalzepelim.\n[+] LINKS: Instagram @bxrgesavage · Portfolio behance.net/bxrgesavage."
+            }
+          }
+        },
+        milebot: {
+          "slotIndex": 16,
+          "exeTitle": "C:\\EMORPHOSIS\\C0MUN1DAD3\\MILE_BOTTEGA.EXE",
+          "avatar": "assets/img/comunidade/milebot_member.jpg?v=20261205a",
+          "name": "MILE BOTTEGA",
+          "handle": "@mile.bot_",
+          "city": "📍 CURITIBA - PR 🇧🇷",
+          "author": "DJ · CENA ELETRÔNICA & CULTURA INDEPENDENTE",
+          "igUrl": "https://www.instagram.com/mile.bot_/",
+          "portfolioUrl": "",
+          "works": [],
+          "copy": {
+            "pt": {
+              "role": "DJ · ARTISTA DA CENA ELETRÔNICA & CULTURA UNDERGROUND DE CURITIBA",
+              "igLabel": "[ ↗ INSTAGRAM @MILE.BOT_ ]",
+              "portfolioLabel": "",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"mile.bot_\"\n[+] MEMBRO #016: MILE BOTTEGA (@mile.bot_ // 📍 Curitiba - PR 🇧🇷)\n[+] PRESENÇA NA CENA: DJ e artista presente em line-ups da cena eletrônica e festas independentes de Curitiba (ex.: Violet Réveillon / Shotgun).\n[+] REDE ATIVA: @mile.bot_ (71 publicações · ~2.987 seguidores).\n[+] ACESSO DIRETO: Clique no botão abaixo para abrir o perfil oficial no Instagram."
+            },
+            "en": {
+              "role": "DJ · ELECTRONIC MUSIC & UNDERGROUND CULTURAL SCENE (CURITIBA - PR)",
+              "igLabel": "[ ↗ INSTAGRAM @MILE.BOT_ ]",
+              "portfolioLabel": "",
+              "terminal": "C:\\EMORPHOSIS\\C0MUN1DAD3> member --inspect \"mile.bot_\"\n[+] MEMBER #016: MILE BOTTEGA (@mile.bot_ // 📍 Curitiba - PR, Brazil 🇧🇷)\n[+] SCENE PRESENCE: DJ and artist featured on independent electronic music lineups in Curitiba (e.g. Violet Réveillon / Shotgun).\n[+] ACTIVE PROFILE: @mile.bot_ (71 posts · ~2,987 followers).\n[+] DIRECT ACCESS: Click below to open the official Instagram profile."
+            }
+          }
         }
       };
 
@@ -929,37 +2231,58 @@
 
       let currentLang = (localStorage.getItem("emorphosis_lang") || "pt").toLowerCase() === "en" ? "en" : "pt";
       let currentMemberKey = "systemstudios";
-      let typeTimer = null;
+      let typeRafId = null;
       let hideTimer = null;
+      let hoverIntentTimer = null;
       let isPinned = false;
       let hasTypedCurrentOpen = false;
+      let lastRenderedWorksMember = null;
+
+      function toCommunityThumb(src) {
+        if (!src) return "";
+        const clean = src.split("?")[0];
+        const m = clean.match(/^assets\/img\/comunidade\/([^\/]+)\.(jpg|jpeg|png|webp)$/i);
+        if (!m) return src;
+        return "assets/img/comunidade/thumbs/" + m[1] + ".webp?v=20261203e";
+      }
+
+      function stopTypewriter() {
+        if (typeRafId !== null) {
+          cancelAnimationFrame(typeRafId);
+          typeRafId = null;
+        }
+      }
 
       function startTypewriter(fullText, immediate) {
-        if (typeTimer) {
-          clearInterval(typeTimer);
-          typeTimer = null;
-        }
+        stopTypewriter();
         if (immediate) {
           typedEl.textContent = fullText;
           return;
         }
         typedEl.textContent = "";
-        let idx = 0;
-        const step = 4;
-        typeTimer = setInterval(function () {
-          idx += step;
+        const charsPerSec = 95;
+        let startTime = null;
+        function tick(now) {
+          if (startTime === null) startTime = now;
+          const elapsedSec = (now - startTime) / 1000;
+          const idx = Math.floor(elapsedSec * charsPerSec);
           if (idx >= fullText.length) {
             typedEl.textContent = fullText;
-            clearInterval(typeTimer);
-            typeTimer = null;
+            typeRafId = null;
           } else {
             typedEl.textContent = fullText.slice(0, idx);
+            typeRafId = requestAnimationFrame(tick);
           }
-        }, 12);
+        }
+        typeRafId = requestAnimationFrame(tick);
       }
 
       function renderWorksGrid(member) {
-        worksGridEl.innerHTML = "";
+        if (lastRenderedWorksMember === member.exeTitle && worksGridEl.childElementCount === member.works.length) {
+          return;
+        }
+        lastRenderedWorksMember = member.exeTitle;
+        const frag = document.createDocumentFragment();
         member.works.forEach(function (w) {
           const card = document.createElement("article");
           card.className = "community-work-card";
@@ -970,9 +2293,13 @@
           card.setAttribute("data-res", w.res);
           card.setAttribute("data-post-url", w.postUrl);
 
+          const thumbSrc = toCommunityThumb(w.src);
+          const safeAlt = w.name.replace(/"/g, "&quot;");
+          const safeFull = w.src.replace(/"/g, "&quot;");
+
           card.innerHTML =
             '<div class="community-work-thumb-wrap">' +
-              '<img src="' + w.src + '" alt="' + w.name.replace(/"/g, "&quot;") + '" class="community-work-img" loading="eager" />' +
+              '<img src="' + thumbSrc + '" data-fallback="' + safeFull + '" alt="' + safeAlt + '" class="community-work-img" loading="lazy" decoding="async" onerror="if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}" />' +
               '<span class="community-work-res">' + w.resShort + '</span>' +
             '</div>' +
             '<div class="community-work-caption">' +
@@ -980,19 +2307,29 @@
               '<span class="community-work-tech">' + w.tech + '</span>' +
             '</div>';
 
-          card.addEventListener("click", function (e) {
-            e.stopPropagation();
-            openWorkLightbox(card);
-          });
-          card.addEventListener("keydown", function (e) {
-            if (e.key === "Enter" || e.key === " ") {
-              e.preventDefault();
-              openWorkLightbox(card);
-            }
-          });
-
-          worksGridEl.appendChild(card);
+          frag.appendChild(card);
         });
+        worksGridEl.innerHTML = "";
+        worksGridEl.appendChild(frag);
+      }
+
+      // Delegação única para abrir o Lightbox de qualquer trabalho sem recriar listeners
+      worksGridEl.addEventListener("click", function (e) {
+        const card = e.target.closest(".community-work-card");
+        if (!card) return;
+        e.stopPropagation();
+        openWorkLightbox(card);
+      });
+      worksGridEl.addEventListener("keydown", function (e) {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        const card = e.target.closest(".community-work-card");
+        if (!card) return;
+        e.preventDefault();
+        openWorkLightbox(card);
+      });
+
+      function positionCmdWindowForSlot(slotIndex) {
+        cmdWin.setAttribute("data-slot-index", String(slotIndex || 1));
       }
 
       function populateMember(memberKey, immediateType) {
@@ -1001,10 +2338,10 @@
         const langCopy = member.copy[currentLang] || member.copy.pt;
         const ui = UI_COPY[currentLang] || UI_COPY.pt;
 
-        cmdWin.classList.toggle("is-slot-2", member.slotIndex === 2);
+        positionCmdWindowForSlot(member.slotIndex);
         if (cmdTitleEl) cmdTitleEl.textContent = member.exeTitle;
         if (cmdAvatarEl) {
-          cmdAvatarEl.src = member.avatar;
+          cmdAvatarEl.src = toCommunityThumb(member.avatar);
           cmdAvatarEl.alt = member.name;
         }
         if (cmdNameEl) cmdNameEl.textContent = member.name;
@@ -1022,8 +2359,16 @@
           igBtn.textContent = langCopy.igLabel;
         }
         if (portfolioBtn) {
-          portfolioBtn.href = member.portfolioUrl;
-          portfolioBtn.textContent = langCopy.portfolioLabel;
+          const hasPort = Boolean(member.portfolioUrl);
+          portfolioBtn.hidden = !hasPort;
+          if (hasPort) {
+            portfolioBtn.href = member.portfolioUrl;
+            portfolioBtn.textContent = langCopy.portfolioLabel;
+          }
+        }
+        const worksSec = worksGridEl ? worksGridEl.closest(".community-works-section") : null;
+        if (worksSec) {
+          worksSec.hidden = !member.works || member.works.length === 0;
         }
         renderWorksGrid(member);
         startTypewriter(langCopy.terminal, Boolean(immediateType));
@@ -1046,10 +2391,16 @@
           const bLang = btn.getAttribute("data-lang-btn");
           btn.classList.toggle("active", bLang === currentLang);
         });
-        populateMember(currentMemberKey, Boolean(immediateType));
+        if (cmdWin.classList.contains("is-open")) {
+          populateMember(currentMemberKey, Boolean(immediateType));
+        }
       }
 
       function openCmdWindow(memberKey, pin) {
+        if (hoverIntentTimer) {
+          clearTimeout(hoverIntentTimer);
+          hoverIntentTimer = null;
+        }
         if (hideTimer) {
           clearTimeout(hideTimer);
           hideTimer = null;
@@ -1074,6 +2425,10 @@
       }
 
       function closeCmdWindow(force) {
+        if (hoverIntentTimer) {
+          clearTimeout(hoverIntentTimer);
+          hoverIntentTimer = null;
+        }
         if (force) isPinned = false;
         if (isPinned && !force) return;
         if (lightbox && lightbox.classList.contains("is-open") && !force) return;
@@ -1084,10 +2439,7 @@
           s.setAttribute("aria-expanded", "false");
         });
         hasTypedCurrentOpen = false;
-        if (typeTimer) {
-          clearInterval(typeTimer);
-          typeTimer = null;
-        }
+        stopTypewriter();
       }
 
       function scheduleClose() {
@@ -1109,13 +2461,22 @@
         const memberKey = slot.getAttribute("data-member") || "systemstudios";
 
         slot.addEventListener("mouseenter", function () {
-          if (isPinned && currentMemberKey !== memberKey) {
-            isPinned = false;
-          }
-          openCmdWindow(memberKey, false);
+          cancelClose();
+          if (hoverIntentTimer) clearTimeout(hoverIntentTimer);
+          hoverIntentTimer = setTimeout(function () {
+            hoverIntentTimer = null;
+            if (isPinned && currentMemberKey !== memberKey) {
+              isPinned = false;
+            }
+            openCmdWindow(memberKey, false);
+          }, 110);
         });
 
         slot.addEventListener("mouseleave", function () {
+          if (hoverIntentTimer) {
+            clearTimeout(hoverIntentTimer);
+            hoverIntentTimer = null;
+          }
           scheduleClose();
         });
 
@@ -1231,5 +2592,6 @@
       applyLanguage(currentLang, true);
     })();
   </script>
+  <script src="assets/js/pwa.js?v=20261203i" defer></script>
 </body>
 </html>

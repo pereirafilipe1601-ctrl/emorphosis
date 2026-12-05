@@ -196,20 +196,6 @@
     "avg_price": 625.0
   },
   {
-    "slug": "beer",
-    "name": "Beer",
-    "handle": "b_____________eeer",
-    "ig_url": "https://www.instagram.com/b_____________eeer/",
-    "found": false,
-    "store_url": "https://beer.lojavirtualnuvem.com.br",
-    "min_price": null,
-    "min_item": "",
-    "max_price": null,
-    "max_item": "",
-    "note": "Drop / sob consulta",
-    "avg_price": null
-  },
-  {
     "slug": "bly",
     "name": "Bly",
     "handle": "bly.estetic",
@@ -248,7 +234,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Official Nuvemshop store active (links to @boffboychique), but 0 products currently listed",
     "avg_price": null
   },
   {
@@ -257,26 +243,26 @@
     "handle": "bootllegal",
     "ig_url": "https://www.instagram.com/bootllegal/",
     "found": true,
-    "store_url": "https://bootllegal.store",
+    "store_url": "",
     "min_price": 560.0,
     "min_item": "Jaqueta \"Bootllegal EYE\" - 2XL",
     "max_price": 600.0,
     "max_item": "Jorts \"Latin EYE\" 1/1",
-    "note": "",
+    "note": "Domínio bootllegal.store expirado no momento; drops e contato via Instagram (@bootllegal).",
     "avg_price": 580.0
   },
   {
     "slug": "borra",
     "name": "Borra",
-    "handle": "borra_malware",
-    "ig_url": "https://www.instagram.com/borra_malware/",
+    "handle": "60rr4_malware",
+    "ig_url": "https://www.instagram.com/60rr4_malware/",
     "found": false,
     "store_url": null,
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Upcycling/handmade 1/1 brand operating via Instagram (@60rr4_malware)",
     "avg_price": null
   },
   {
@@ -337,17 +323,17 @@
   },
   {
     "slug": "byeller",
-    "name": "ByEller",
+    "name": "ByEller Ateliê",
     "handle": "ateliebyeller",
     "ig_url": "https://www.instagram.com/ateliebyeller/",
-    "found": true,
-    "store_url": "https://loja.menu/byeller",
-    "min_price": 75.0,
-    "min_item": "Bolsa Selly (jeans reaproveitado)",
-    "max_price": 330.0,
-    "max_item": "Moletom street",
-    "note": "",
-    "avg_price": 202.5
+    "found": false,
+    "store_url": "https://loja.menu/byelle",
+    "min_price": null,
+    "min_item": "",
+    "max_price": null,
+    "max_item": "",
+    "note": "Ateliê sob medida / encomendas via Instagram (@ateliebyeller)",
+    "avg_price": null
   },
   {
     "slug": "carnan",
@@ -430,7 +416,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Store closed/maintenance ('We're working on our shop right now'); handmade 925 silver jewelry brand",
     "avg_price": null
   },
   {
@@ -453,12 +439,12 @@
     "handle": "ewcruel",
     "ig_url": "https://www.instagram.com/ewcruel/",
     "found": false,
-    "store_url": "https://cruel.lojavirtualnuvem.com.br",
+    "store_url": "https://cruelty.com.br",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Site oficial migrado para cruelty.com.br (drop fechado / sem produtos listados no momento).",
     "avg_price": null
   },
   {
@@ -472,7 +458,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Handmade upcycling/patchwork brand by Will Cypriano operating via limited drops on Instagram",
     "avg_price": null
   },
   {
@@ -565,12 +551,12 @@
     "handle": "disorder.com.br",
     "ig_url": "https://www.instagram.com/disorder.com.br/",
     "found": false,
-    "store_url": "https://disorder.com.br",
+    "store_url": "",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Domínio disorder.com.br offline no momento; drops via Instagram (@disorder.com.br).",
     "avg_price": null
   },
   {
@@ -593,12 +579,12 @@
     "handle": "dope__studios",
     "ig_url": "https://www.instagram.com/dope__studios/",
     "found": false,
-    "store_url": null,
+    "store_url": "https://visit.dopetees.com.br/",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Operates via Instagram drops (@dope__studios); no active standalone e-commerce found",
     "avg_price": null
   },
   {
@@ -607,12 +593,12 @@
     "handle": "dothproject",
     "ig_url": "https://www.instagram.com/dothproject/",
     "found": false,
-    "store_url": null,
+    "store_url": "https://dothproject.com.br/",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Modular/handmade brand operating via Instagram and physical pop-ups/events (@dothproject)",
     "avg_price": null
   },
   {
@@ -696,7 +682,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Eclat Sty Ltda (Votorantim/SP) — no active public e-commerce store with prices found",
     "avg_price": null
   },
   {
@@ -738,7 +724,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Nuvemshop store currently offline ('A loja está temporariamente fora de serviço | Teia')",
     "avg_price": null
   },
   {
@@ -761,12 +747,12 @@
     "handle": "exodus.index",
     "ig_url": "https://www.instagram.com/exodus.index/",
     "found": true,
-    "store_url": "https://exodusindex.com",
+    "store_url": "",
     "min_price": 350.0,
     "min_item": "Jersey Manga Longa \"Oxia\" (EXO:DUS + AUN)",
     "max_price": 1100.0,
     "max_item": "Moletom \"Rhyzome\" (EXO:DUS + AUN)",
-    "note": "",
+    "note": "Domínio exodusindex.com offline no momento; conferir via Instagram (@exodus.index).",
     "avg_price": 725.0
   },
   {
@@ -778,10 +764,10 @@
     "store_url": "https://fantasiaceleste.com",
     "min_price": 102.6,
     "min_item": "Colar Silver Heart",
-    "max_price": 1597.9,
-    "max_item": "Vestido Vale Dourado",
+    "max_price": 993.45,
+    "max_item": "Vestidão Jardim Lúdico",
     "note": "",
-    "avg_price": 850.25
+    "avg_price": 548.03
   },
   {
     "slug": "fantasma",
@@ -976,7 +962,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Operates via Instagram drops (@iniquity____); no active standalone e-commerce found",
     "avg_price": null
   },
   {
@@ -990,7 +976,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Nuvemshop store created but unconfigured (only default Nuvemshop template placeholders, 0 real products in sitemap)",
     "avg_price": null
   },
   {
@@ -1013,12 +999,12 @@
     "handle": "kg__studios",
     "ig_url": "https://www.instagram.com/kg__studios/",
     "found": false,
-    "store_url": "https://kgstudios.lojavirtualnuvem.com.br",
+    "store_url": "",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Loja fechada no momento conforme bio (@kg__studios).",
     "avg_price": null
   },
   {
@@ -1088,7 +1074,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Sustainable upcycling/handmade brand by Arthur Lobo (Joinville/SC); operates via Linktree/Instagram",
     "avg_price": null
   },
   {
@@ -1116,7 +1102,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "São Paulo streetwear/skate brand (@lykd_studio); no active public e-commerce store found",
     "avg_price": null
   },
   {
@@ -1144,7 +1130,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Handmade brand (@fashiondwsign / Maison RefTaylor) operating via Instagram",
     "avg_price": null
   },
   {
@@ -1172,7 +1158,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Loja oficial ativa (Yampi), catálogo fechado entre drops",
     "avg_price": null
   },
   {
@@ -1181,12 +1167,12 @@
     "handle": "mldyy444",
     "ig_url": "https://www.instagram.com/mldyy444/",
     "found": false,
-    "store_url": null,
+    "store_url": "https://www.mldy444.com.br/",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Independent brand (@mldyy444 / Melody) operating via Instagram drops",
     "avg_price": null
   },
   {
@@ -1228,7 +1214,7 @@
     "min_item": "$PARKO Shorts Black / Grey",
     "max_price": 299.0,
     "max_item": "$PARKO Hoodie / Zip Up Hoodie",
-    "note": "",
+    "note": "Store currently on /password/; prices retrieved from Google-indexed product pages on monadaxyz.com",
     "avg_price": 254.0
   },
   {
@@ -1242,7 +1228,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Nuvemshop store currently offline ('A loja está temporariamente fora de serviço | MORTE VISUAL')",
     "avg_price": null
   },
   {
@@ -1270,7 +1256,7 @@
     "min_item": "PANCHIKO [ALTERNATIVE CUSTOM]",
     "max_price": 6700.0,
     "max_item": "DESTROY [BANANA]",
-    "note": "",
+    "note": "Vestuário regular até R$ 360,00 (JESUS / [ANTI] R$ 359,00); peça 1of1 DESTROY [BANANA] listada a R$ 6.700,00",
     "avg_price": 3399.5
   },
   {
@@ -1293,12 +1279,12 @@
     "handle": "nimbo_creations",
     "ig_url": "https://www.instagram.com/nimbo_creations/",
     "found": true,
-    "store_url": "https://www.nimbocreations.com",
+    "store_url": "",
     "min_price": 159.0,
     "min_item": "AG DESTROYED CAP",
     "max_price": 459.0,
     "max_item": "N-CARGO PANTS [Dark]",
-    "note": "",
+    "note": "Domínio nimbocreations.com desconectado no momento; drops via Instagram (@nimbo_creations).",
     "avg_price": 309.0
   },
   {
@@ -1312,7 +1298,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Official store is on Shopee (shopee.com.br/ninfacyborg); ninfacyborg.lojavirtualnuvem.com.br only has Nuvemshop placeholder items",
     "avg_price": null
   },
   {
@@ -1410,7 +1396,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Nuvemshop store only contains default placeholder items ('Produto de exemplo')",
     "avg_price": null
   },
   {
@@ -1466,7 +1452,7 @@
     "min_item": "Camiseta \"Heaven\" Preta",
     "max_price": 439.9,
     "max_item": "Zip-Hoodie \"Seventh\" Preto",
-    "note": "",
+    "note": "Store currently on /password; prices retrieved from Google-indexed product pages on preux.com.br",
     "avg_price": 329.9
   },
   {
@@ -1482,20 +1468,6 @@
     "max_item": "MARUÚ PASSENGER BIG LEATHER BAG BLACK",
     "note": "",
     "avg_price": 1049.95
-  },
-  {
-    "slug": "rapha",
-    "name": "Rapha",
-    "handle": "rapha___________",
-    "ig_url": "https://www.instagram.com/rapha___________/",
-    "found": true,
-    "store_url": "https://rapha.fashion",
-    "min_price": 39.0,
-    "min_item": "Black Bandana",
-    "max_price": 269.0,
-    "max_item": "JORTS WASHED DENIM",
-    "note": "",
-    "avg_price": 154.0
   },
   {
     "slug": "reborn",
@@ -1536,7 +1508,7 @@
     "min_item": "Ruined slub",
     "max_price": 239.9,
     "max_item": "Ruined slub",
-    "note": "",
+    "note": "Nuvemshop store currently offline; product price retrieved from Google-indexed page on requiemfi.com.br",
     "avg_price": 239.9
   },
   {
@@ -1550,7 +1522,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Store currently password-protected (/password/)",
     "avg_price": null
   },
   {
@@ -1564,7 +1536,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "No official e-commerce website found (drops via Instagram)",
     "avg_price": null
   },
   {
@@ -1578,7 +1550,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "Nuvemshop store currently offline ('A loja está temporariamente fora de serviço | Saintephemere')",
     "avg_price": null
   },
   {
@@ -1601,12 +1573,12 @@
     "handle": "santapeste",
     "ig_url": "https://www.instagram.com/santapeste/",
     "found": true,
-    "store_url": "https://www.santapeste.com",
+    "store_url": "",
     "min_price": 190.0,
     "min_item": "Trucker Santa Peste / Peste Kid",
     "max_price": 666.0,
     "max_item": "Moletom Ceifador",
-    "note": "",
+    "note": "Domínio santapeste.com offline no momento; conferir via Instagram (@santapeste).",
     "avg_price": 428.0
   },
   {
@@ -1615,12 +1587,12 @@
     "handle": "sarcophvgus",
     "ig_url": "https://www.instagram.com/sarcophvgus/",
     "found": false,
-    "store_url": null,
+    "store_url": "https://www.sarcophagus.com.br/",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "No official e-commerce website found",
     "avg_price": null
   },
   {
@@ -1713,12 +1685,12 @@
     "handle": "sobersince2009",
     "ig_url": "https://www.instagram.com/sobersince2009/",
     "found": false,
-    "store_url": null,
+    "store_url": "https://www.sobersince2009.com.br/",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "No active official e-commerce website found",
     "avg_price": null
   },
   {
@@ -1798,12 +1770,12 @@
     "ig_url": "https://www.instagram.com/usestacci/",
     "found": true,
     "store_url": "https://usestacci.com.br",
-    "min_price": 28.0,
-    "min_item": "Faixas Polka Dots",
-    "max_price": 540.0,
-    "max_item": "Vestido Tulipa Negra",
+    "min_price": 110.0,
+    "min_item": "Regata Polkadots",
+    "max_price": 480.0,
+    "max_item": "T-Shirt Vivienne Westwood",
     "note": "",
-    "avg_price": 284.0
+    "avg_price": 295.0
   },
   {
     "slug": "stlacerda",
@@ -1821,16 +1793,16 @@
   },
   {
     "slug": "theybs",
-    "name": "Theybs",
+    "name": "Ateliê Theybs",
     "handle": "theybs_oficial",
     "ig_url": "https://www.instagram.com/theybs_oficial/",
     "found": false,
-    "store_url": null,
+    "store_url": "",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Sob consulta",
+    "note": "Criações autorais sob encomenda / drops via Instagram (@theybs_oficial)",
     "avg_price": null
   },
   {
@@ -1839,12 +1811,12 @@
     "handle": "trecostudio",
     "ig_url": "https://www.instagram.com/trecostudio/",
     "found": false,
-    "store_url": null,
+    "store_url": "",
     "min_price": null,
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Sem site ativo / Drop ou sob consulta",
+    "note": "Domínio trecostudio.com.br inacessível no momento; drops via Instagram (@trecostudio).",
     "avg_price": null
   },
   {
@@ -1867,7 +1839,7 @@
     "handle": "ukio_____",
     "ig_url": "https://www.instagram.com/ukio_____/",
     "found": true,
-    "store_url": "https://ukio.art.br/",
+    "store_url": "https://ukio.com.br/",
     "min_price": 490.0,
     "min_item": "Sully Bootcut Jeans",
     "max_price": 1650.0,
@@ -1914,7 +1886,7 @@
     "min_item": "‘Sugar-Town’ two piece blouse - Sample sale",
     "max_price": 1854.0,
     "max_item": "Cowboy's Tears Dress - Red & Pink",
-    "note": "",
+    "note": "Preços em BRL na loja oficial Shopify (excluindo Gift Card de R$ 197,23)",
     "avg_price": 1105.0
   },
   {
@@ -1970,7 +1942,7 @@
     "min_item": "Coturno Vilela Boots Infantil Ziper - Preto",
     "max_price": 661.0,
     "max_item": "Coturno Vilela Boots Cano Alto Com 5 Fivelas - Preto",
-    "note": "",
+    "note": "vilelaboots.com.br has an empty SPA shell; prices retrieved from official Galeria do Rock retailer catalog (galleryrock.com.br/vilela-boots)",
     "avg_price": 430.0
   },
   {
@@ -1984,7 +1956,7 @@
     "min_item": "",
     "max_price": null,
     "max_item": "",
-    "note": "Drop / sob consulta",
+    "note": "No active official e-commerce website found",
     "avg_price": null
   },
   {
@@ -2014,5 +1986,102 @@
     "max_item": "Bolsa Blommor Martins 2.0",
     "note": "",
     "avg_price": 222.5
+  },
+  {
+    "slug": "unnmww",
+    "name": "UNNMWW",
+    "handle": "unnmww",
+    "found": false,
+    "min_price": null,
+    "max_price": null,
+    "avg_price": null,
+    "min_item": "",
+    "max_item": "",
+    "store_url": "",
+    "note": "Domínio unnmww.com fora do ar no momento; peças sob medida via Instagram (@unnmww)."
+  },
+  {
+    "slug": "apelostudios",
+    "name": "Apelo Studios",
+    "handle": "apelostudios",
+    "ig_url": "https://www.instagram.com/apelostudios/",
+    "found": true,
+    "store_url": "https://www.apelostudios.com.br",
+    "min_price": 109.9,
+    "min_item": "Baby Tee Apelo Studios",
+    "max_price": 169.9,
+    "max_item": "Camiseta Boxy Apelo Assinatura",
+    "note": "",
+    "avg_price": 139.9
+  },
+  {
+    "slug": "fruto",
+    "name": "Fruto",
+    "handle": "fruto_______",
+    "ig_url": "https://www.instagram.com/fruto_______/",
+    "found": true,
+    "store_url": "https://www.fruto.art.br",
+    "min_price": 130.0,
+    "min_item": "Camiseta Legalize",
+    "max_price": 175.0,
+    "max_item": "Camiseta Blumenau Girls Love My Swag / Anti-War",
+    "note": "",
+    "avg_price": 152.5
+  },
+  {
+    "slug": "soulsco",
+    "name": "Souls Co",
+    "handle": "souls__co",
+    "ig_url": "https://www.instagram.com/souls__co/",
+    "found": false,
+    "store_url": null,
+    "min_price": null,
+    "min_item": "",
+    "max_price": null,
+    "max_item": "",
+    "note": "",
+    "avg_price": null
+  },
+  {
+    "slug": "halfoz",
+    "name": "Half Oz",
+    "handle": "halfoz.com.br",
+    "ig_url": "https://www.instagram.com/halfoz.com.br/",
+    "found": true,
+    "store_url": "https://halfoz.com.br",
+    "min_price": 35.0,
+    "min_item": "Kit de adesivos",
+    "max_price": 499.0,
+    "max_item": "Bolsa 16 Toneladas",
+    "note": "",
+    "avg_price": 267.0
+  },
+  {
+    "slug": "scorpy",
+    "name": "Scorpy",
+    "handle": "scorpy__________",
+    "ig_url": "https://www.instagram.com/scorpy__________/",
+    "found": true,
+    "store_url": "https://www.scorpy.com.br",
+    "min_price": 99.9,
+    "min_item": "TUBE TOP SOAD®",
+    "max_price": 269.99,
+    "max_item": "CONJUNTO SCORPY®",
+    "note": "",
+    "avg_price": 184.95
+  },
+  {
+    "slug": "svarchive",
+    "name": "SV Archive",
+    "handle": "sv.archive_____________",
+    "ig_url": "https://www.instagram.com/sv.archive_____________/",
+    "found": true,
+    "store_url": "https://www.streetverse.com.br",
+    "min_price": 99.0,
+    "min_item": "Camisa cat",
+    "max_price": 10000.0,
+    "max_item": "Camisa Eu nasci para ser um NPC",
+    "note": "Vestuário regular até R$ 999,00 (Moletom Frankstein R$ 899,90); peça especial 'Camisa Eu nasci para ser um NPC' listada a R$ 10.000,00.",
+    "avg_price": 5049.5
   }
 ]

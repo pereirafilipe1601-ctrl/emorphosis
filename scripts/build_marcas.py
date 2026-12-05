@@ -22,7 +22,38 @@ DATA_DIR = ROOT / "assets" / "data"
 UNLINKED_DIR = ROOT / "database" / "imagens_sem_link"
 PRICE_PATH = ROOT / "database" / "brand_prices.json"
 LOCATION_PATH = ROOT / "database" / "brand_locations.json"
-ASSET_VER = "20261126g"
+GARMENTS_PATH = ROOT / "database" / "garments_catalog.json"
+ASSET_VER = "20261205b"
+
+GARMENT_SPECS = [
+    ("saia", "SAIA", "garment.saia"),
+    ("vestido", "VESTIDO", "garment.vestido"),
+    ("top", "TOP / CROPPED", "garment.top"),
+    ("camiseta", "CAMISETA", "garment.camiseta"),
+    ("moletom", "MOLETOM", "garment.moletom"),
+    ("jaqueta", "JAQUETA", "garment.jaqueta"),
+    ("calca", "CALÇA", "garment.calca"),
+    ("shorts", "SHORTS / BERMUDA", "garment.shorts"),
+    ("bone", "BONÉ / TOUCA", "garment.bone"),
+    ("bolsa", "BOLSA / BAG", "garment.bolsa"),
+    ("calcado", "CALÇADO", "garment.calcado"),
+    ("acessorio", "ACESSÓRIOS", "garment.acessorio"),
+]
+GARMENT_LABEL_PT = {k: lbl for k, lbl, _ in GARMENT_SPECS}
+GARMENT_SEARCH_ALIASES = {
+    "saia": "saia skirt",
+    "vestido": "vestido dress",
+    "top": "top cropped regata tank corset",
+    "camiseta": "camiseta camisa tee t-shirt",
+    "moletom": "moletom hoodie sweatshirt",
+    "jaqueta": "jaqueta casaco blazer jacket coat",
+    "calca": "calca calça pants trousers jeans cargo",
+    "shorts": "shorts bermuda",
+    "bone": "bone boné cap beanie touca balaclava hat",
+    "bolsa": "bolsa bag tote backpack mochila",
+    "calcado": "calcado calçado bota boots sneaker tenis derby",
+    "acessorio": "acessorio acessórios jewelry joalheria cinto colar anel",
+}
 
 MAPPING: dict[str, tuple[str, str, str]] = {
     "1of1exclusivist": ("1of1.jpg", "1of1 Exclusivist", "1of1"),
@@ -38,11 +69,10 @@ MAPPING: dict[str, tuple[str, str, str]] = {
     "anty.brand": ("anty.jpg", "Anty", "anty"),
     "apill_____": ("apill.jpg", "Apill", "apill"),
     "arch______studio": ("arch.jpg", "Arch Studio", "arch studio"),
-    "b_____________eeer": ("beer.jpg", "Beer", "beer"),
     "bly.estetic": ("bly.jpg", "Bly", "bly"),
     "boffboychique": ("boffboy.jpg", "Boffboy Chique", "boffboy"),
     "bootllegal": ("boot.jpg", "Bootllegal", "bootllegal"),
-    "borra_malware": ("borra.jpg", "Borra", "borra"),
+    "60rr4_malware": ("borra.jpg", "Borra", "borra"),
     "bosycoys": ("bosy.jpg", "Bosy", "bosy"),
     "bouji.oficial": ("bouji.jpg", "Bouji", "bouji"),
     "bugi.studio": ("bugi.jpg", "Bugi Studio", "bugi"),
@@ -82,6 +112,7 @@ MAPPING: dict[str, tuple[str, str, str]] = {
     "femzor": ("femzor.jpg", "Femzor", "femzor"),
     "flysupply.inc": ("fly.jpg", "Fly Supply", "fly"),
     "gurte": ("gurte.jpg", "Gurte", "gurte"),
+    "halfoz.com.br": ("halfoz.jpg", "Half Oz", "halfoz"),
     "haltfever": ("halt.jpg", "Halt Fever", "halt"),
     "hardjeanssanto": ("hardjeanssanto.jpg", "Hard Jeans Santo", "hard jeans santo"),
     "hasag.store": ("hasag.jpg", "Hasag", "hasag"),
@@ -109,6 +140,7 @@ MAPPING: dict[str, tuple[str, str, str]] = {
     "monadaxyz": ("monada.jpg", "Monada", "monada"),
     "mortevisual": ("mortevisual.jpg", "Morte Visual", "morte visual"),
     "naiceco": ("naice.jpg", "Naice", "naice"),
+    "newcultdestroy": ("newcultdestroy.jpg", "New Cult Destroy", "new cult destroy"),
     "nilmesz": ("nilme.jpg", "Nilme", "nilme"),
     "nimbo_creations": ("nimbo.jpg", "Nimbo Creations", "nimbo"),
     "ninfacyborg": ("ninfa.jpg", "Ninfa Cyborg", "ninfa"),
@@ -123,7 +155,6 @@ MAPPING: dict[str, tuple[str, str, str]] = {
     "prelvde.corp": ("prelvde.jpg", "Prelvde", "prelvde"),
     "preux_official": ("preux.jpg", "Preux", "preux"),
     "quadrocreations": ("quadro.jpg", "Quadro Creations", "quadro"),
-    "rapha___________": ("rapha.jpg", "Rapha", "rapha"),
     "rebornstudio__": ("reborn.jpg", "Reborn Studio", "reborn"),
     "refine.company": ("refine.jpg", "Refine Company", "refine"),
     "requiem.fi": ("requiem.jpg", "Requiem", "requiem"),
@@ -133,6 +164,7 @@ MAPPING: dict[str, tuple[str, str, str]] = {
     "samplecqa": ("sample.jpg", "Sample", "sample"),
     "santapeste": ("santapeste.jpg", "Santa Peste", "santapeste"),
     "sarcophvgus": ("sarcophvgus.jpg", "Sarcophvgus", "sarcophvgus"),
+    "scorpy__________": ("scorpy.jpg", "Scorpy", "scorpy"),
     "sczosix": ("sczosix.jpg", "Sczo-6", "sczosix"),
     "secta.online": ("secta.jpg", "Secta", "secta"),
     "ssexyysymbol": ("sexsymbol.jpg", "Sex Symbol", "sexsymbol"),
@@ -143,6 +175,7 @@ MAPPING: dict[str, tuple[str, str, str]] = {
     "s000ldi": ("soldi.jpg", "Soldi", "soldi"),
     "sopro.co": ("sopro.jpg", "Sopro", "sopro"),
     "sowsupply": ("sow.jpg", "State of Wonder", "sow"),
+    "sv.archive_____________": ("svarchive.jpg", "SV Archive", "svarchive"),
     "spicebysilva": ("spice.jpg", "Spice by Silva", "spice"),
     "spicyjam.studio": ("spicyjam.jpg", "Spicy Jam Studio", "spicyjam"),
     "twovariant": ("twovariant.jpg", "Two Variant", "twovariant"),
@@ -156,19 +189,22 @@ MAPPING: dict[str, tuple[str, str, str]] = {
     "vinegar.archive.br": ("vinegar.jpg", "Vinegar Archive", "vinegar"),
     "wearvsc": ("vscwear.jpg", "Wear VSC", "wearvsc"),
     "wordly.co": ("wordly.jpg", "Wordly", "wordly"),
-    "armuraa": ("armura.jpg", "Armura", "armura"),
-    "bobestudios": ("bobe.jpg", "Bobe Studios", "bobe studios"),
-    "ateliebyeller": ("byeller.jpg", "ByEller", "byeller"),
-    "fantasiaceleste_": ("fantasiaceleste.jpg", "Fantasia Celeste", "fantasia celeste"),
-    "grama____": ("grama.jpg", "Grama", "grama"),
-    "martins__________": ("martins.jpg", "Martins", "martins"),
-    "newcultdestroy": ("newcultdestroy.jpg", "New Cult Destroy", "new cult destroy"),
-    "outliertlr": ("outlier.jpg", "Atelier Outlier", "outlier"),
-    "usestacci": ("stacci.jpg", "Stacci", "stacci"),
     "st.lacerda": ("stlacerda.jpg", "Studio Lacerda", "studio lacerda"),
-    "theybs_oficial": ("theybs.jpg", "Theybs", "theybs"),
+    "grama____": ("grama.jpg", "Grama", "grama"),
+    "ateliebyeller": ("byeller.jpg", "ByEller Ateliê", "byeller"),
+    "theybs_oficial": ("theybs.jpg", "Ateliê Theybs", "theybs"),
     "trecostudio": ("trecostudio.jpg", "Treco Studio", "treco studio"),
     "unselfishlover": ("unselfishlover.jpg", "Unselfish Lover", "unselfish lover"),
+    "fantasiaceleste_": ("fantasiaceleste.jpg", "Fantasia Celeste", "fantasia celeste"),
+    "martins__________": ("martins.jpg", "Martins", "martins"),
+    "usestacci": ("stacci.jpg", "Stacci", "stacci"),
+    "bobestudios": ("bobe.jpg", "Bobe Studios", "bobe studios"),
+    "armuraa": ("armura.jpg", "Armura", "armura"),
+    "outliertlr": ("outlier.jpg", "Atelier Outlier", "outlier"),
+    "unnmww": ("unnmww.jpg", "UNNMWW", "unnmww"),
+    "apelostudios": ("apelostudios.jpg", "Apelo Studios", "apelo studios"),
+    "fruto_______": ("fruto.jpg", "Fruto", "fruto"),
+    "souls__co": ("soulsco.jpg", "Souls Co", "souls co"),
 }
 
 VIBE_OVERRIDES: dict[str, list[str]] = {
@@ -178,8 +214,9 @@ VIBE_OVERRIDES: dict[str, list[str]] = {
     "0br1g0n": ["avantgarde", "artisanal", "darkwear"],
     "noir.division_": ["darkwear", "avantgarde", "artisanal"],
     "ewcruel": ["darkwear", "punk", "graphic"],
-    "iniquity____": ["darkwear", "streetwear", "graphic"],
+    "iniquity____": ["darkwear", "tailoring", "streetwear", "graphic"],
     "mortevisual": ["darkwear", "punk", "graphic"],
+    "newcultdestroy": ["darkwear", "punk", "graphic"],
     "sarcophvgus": ["darkwear", "avantgarde"],
     "requiem.fi": ["darkwear", "avantgarde"],
     "resurgestudios_": ["darkwear", "punk"],
@@ -187,7 +224,10 @@ VIBE_OVERRIDES: dict[str, list[str]] = {
     "santapeste": ["darkwear", "punk"],
     "666fantasma666": ["darkwear", "punk"],
     "sixthaven": ["darkwear", "punk", "graphic"],
-    "borra_malware": ["upcycling", "punk", "artisanal"],
+    "60rr4_malware": ["upcycling", "punk", "artisanal"],
+    "halfoz.com.br": ["streetwear", "graphic", "experimental"],
+    "scorpy__________": ["upcycling", "artisanal", "punk", "streetwear"],
+    "sv.archive_____________": ["streetwear", "archive", "graphic", "darkwear"],
     "ninfacyborg": ["upcycling", "avantgarde", "cyber"],
     "internetradiodismorfia": ["punk", "graphic", "streetwear"],
     "desgosto": ["punk", "darkwear", "graphic"],
@@ -225,19 +265,22 @@ VIBE_OVERRIDES: dict[str, list[str]] = {
     "vilelaboots": ["footwear", "avantgarde", "darkwear"],
     "viga.shoes": ["footwear", "contemporary", "tailoring"],
     "agui.com.br": ["footwear", "streetwear"],
-    "armuraa": ["avantgarde", "artisanal"],
-    "bobestudios": ["streetwear", "graphic", "contemporary"],
-    "ateliebyeller": ["artisanal", "upcycling", "streetwear"],
-    "fantasiaceleste_": ["artisanal", "upcycling", "experimental"],
-    "grama____": ["contemporary", "minimal", "tailoring"],
-    "martins__________": ["avantgarde", "tailoring", "contemporary", "experimental"],
-    "newcultdestroy": ["darkwear", "punk", "graphic"],
-    "outliertlr": ["upcycling", "artisanal", "punk"],
-    "usestacci": ["streetwear", "graphic", "contemporary"],
-    "st.lacerda": ["contemporary", "minimal", "graphic"],
-    "theybs_oficial": ["streetwear", "artisanal", "experimental"],
+    "st.lacerda": ["contemporary", "artisanal"],
+    "grama____": ["contemporary", "artisanal"],
+    "ateliebyeller": ["artisanal", "tailoring"],
+    "theybs_oficial": ["streetwear", "artisanal", "upcycling"],
     "trecostudio": ["punk", "graphic", "streetwear"],
-    "unselfishlover": ["artisanal", "contemporary", "experimental"],
+    "unselfishlover": ["artisanal", "contemporary", "graphic"],
+    "fantasiaceleste_": ["artisanal", "avantgarde"],
+    "martins__________": ["avantgarde", "streetwear", "tailoring"],
+    "usestacci": ["streetwear", "graphic", "contemporary"],
+    "bobestudios": ["streetwear", "graphic"],
+    "armuraa": ["avantgarde", "artisanal"],
+    "outliertlr": ["upcycling", "artisanal", "punk"],
+    "unnmww": ["tailoring", "avantgarde", "darkwear"],
+    "apelostudios": ["streetwear", "graphic", "contemporary"],
+    "fruto_______": ["streetwear", "graphic", "contemporary"],
+    "souls__co": ["streetwear", "contemporary"],
 }
 
 
@@ -299,6 +342,10 @@ def main() -> None:
     if LOCATION_PATH.exists():
         loc_map = json.loads(LOCATION_PATH.read_text(encoding="utf-8"))
 
+    garments_map = {}
+    if GARMENTS_PATH.exists():
+        garments_map = json.loads(GARMENTS_PATH.read_text(encoding="utf-8"))
+
     brands = []
     used_files = set()
 
@@ -339,6 +386,13 @@ def main() -> None:
         avg_p = round((min_p + max_p) / 2.0, 2) if (min_p is not None and max_p is not None) else None
 
         l_info = loc_map.get(slug) or {}
+        g_entry = garments_map.get(slug) or {}
+        g_list = (
+            g_entry.get("garments", [])
+            if isinstance(g_entry, dict)
+            else (g_entry if isinstance(g_entry, list) else [])
+        )
+        g_samples = g_entry.get("samples", {}) if isinstance(g_entry, dict) else {}
 
         brands.append(
             {
@@ -350,6 +404,8 @@ def main() -> None:
                 "img": f"assets/img/marcas/{img_file}",
                 "categories": cats,
                 "vibes": vibes,
+                "garments": g_list,
+                "garment_samples": g_samples,
                 "price_found": found_price,
                 "min_price": min_p,
                 "max_price": max_p,
@@ -388,10 +444,64 @@ def main() -> None:
     cnt_600 = sum(1 for b in brands if b["price_found"] and b["avg_price"] is not None and 350 < b["avg_price"] <= 600)
     cnt_over_600 = sum(1 for b in brands if b["price_found"] and b["avg_price"] is not None and b["avg_price"] > 600)
 
+    g_counts = {k: sum(1 for b in brands if k in b["garments"]) for k, _, _ in GARMENT_SPECS}
+    garment_pill_buttons = [
+        (
+            f'<button type="button" class="garment-pill active" data-garment="all" aria-pressed="true">'
+            f'<span class="garment-pill-name" data-i18n="garment.all">TODAS</span>'
+            f'<span class="garment-pill-count">({len(brands)})</span></button>'
+        )
+    ]
+    for g_key, g_lbl, g_i18n in GARMENT_SPECS:
+        cnt = g_counts.get(g_key, 0)
+        if cnt <= 0:
+            continue
+        garment_pill_buttons.append(
+            f'<button type="button" class="garment-pill" data-garment="{g_key}" aria-pressed="false">'
+            f'<span class="garment-pill-name" data-i18n="{g_i18n}">{html.escape(g_lbl)}</span>'
+            f'<span class="garment-pill-count">({cnt})</span></button>'
+        )
+    garment_pills_joined = "\n            ".join(garment_pill_buttons)
+    garment_filter_html = f"""
+        <div class="garment-filter-wrap" id="garment-filter-wrap" role="region" aria-label="Filtro por tipo de peça ou roupa">
+          <div class="garment-filter-header">
+            <div class="garment-filter-titles">
+              <span class="garment-filter-label" data-i18n="garment.label">FILTRAR POR PEÇA / ROUPA:</span>
+              <span class="garment-filter-sub" data-i18n="garment.sub">Mostra marcas que possuem esta peça no catálogo</span>
+            </div>
+            <div class="garment-filter-meta">
+              <span class="garment-filter-status" id="garment-filter-status">{len(brands)} marca(s) exibida(s)</span>
+              <button type="button" class="garment-clear-btn" id="garment-filter-clear-btn" data-i18n="garment.clear" hidden>Limpar peça</button>
+            </div>
+          </div>
+          <div class="garment-pills" id="garment-pills">
+            {garment_pills_joined}
+          </div>
+        </div>"""
+
     # Grid 3xN direto (<a class="brand-card"> dentro de .brands-grid, com ícone de info no canto inferior esquerdo)
     cards = []
     for idx, b in enumerate(brands):
         cat_str = " ".join(b["categories"])
+        g_list = b["garments"]
+        g_attr_str = " ".join(
+            sorted(
+                set(
+                    g_list
+                    + [
+                        tok
+                        for g in g_list
+                        for tok in GARMENT_SEARCH_ALIASES.get(g, "").split()
+                    ]
+                )
+            )
+        )
+        g_labels_pt = [GARMENT_LABEL_PT[g] for g in g_list if g in GARMENT_LABEL_PT]
+        g_popover_row = (
+            f'<span class="bpi-row bpi-row-garments"><em>PEÇAS:</em> <b>{html.escape(" · ".join(g_labels_pt[:5]))}</b></span>'
+            if g_labels_pt
+            else ""
+        )
         alt_str = html.escape(f"{b['name']} {cat_str}".strip())
         safe_name = html.escape(b["name"])
         if b["price_found"]:
@@ -407,6 +517,7 @@ def main() -> None:
                 f'<span class="bpi-row bpi-row-avg"><em data-i18n="price.card_avg">MÉDIA:</em> <b>{avg_txt}</b></span>'
                 f'<span class="bpi-row"><em data-i18n="price.card_from">MÍNIMO:</em> <b>{min_txt}</b></span>'
                 f'<span class="bpi-row"><em data-i18n="price.card_to">MÁXIMO:</em> <b>{max_txt}</b></span>'
+                f'{g_popover_row}'
                 f"</span>"
                 f"</span>"
             )
@@ -421,6 +532,7 @@ def main() -> None:
                 f'<span class="bpi-popover" role="tooltip">'
                 f'<strong class="bpi-title">{safe_name}</strong>'
                 f'<span class="bpi-row bpi-row-consult" data-i18n="price.badge_consult">DROP / SOB CONSULTA</span>'
+                f'{g_popover_row}'
                 f"</span>"
                 f"</span>"
             )
@@ -433,6 +545,7 @@ def main() -> None:
             f'title="{title_str}" data-slug="{html.escape(b["slug"])}" data-sort-idx="{idx}" '
             f'data-name="{html.escape(b["name"].lower())} {html.escape(b["handle"].lower())}" '
             f'data-categories="{html.escape(cat_str)}" '
+            f'data-garments="{html.escape(g_attr_str)}" '
             f'data-min-price="{min_attr}" data-max-price="{max_attr}" data-avg-price="{avg_attr}">'
             f'<img src="{b["img"]}?v={ASSET_VER}" alt="{alt_str}" loading="lazy" decoding="async" width="260" height="260" />'
             f"{badge_html}"
@@ -489,6 +602,7 @@ def main() -> None:
         <li><a href="m4rcas.html" class="nav-link active" aria-current="page">M4RCAS</a></li>
         <li><a href="c4l3ndar10.html" class="nav-link">C4L3NDAR10</a></li>
         <li><a href="c0mun1dad3.html" class="nav-link">C0MUN1DAD3</a></li>
+        <li><a href="newcultdestroy.html" class="nav-link nav-link-wtf">&quot;WTF 1S&quot;</a></li>
         <li><a href="s0br3.html" class="nav-link">S0BR3</a></li>
       </ul>
     </nav>
@@ -538,7 +652,6 @@ def main() -> None:
             <div class="subtabs-bar" role="tablist" aria-label="Modos da aba Marcas">
               <button type="button" class="subtab-btn active" data-subtab="catalogo" data-i18n="marcas.tab_catalog">CATÁL0G0 ({len(brands)})</button>
               <button type="button" class="subtab-btn" data-subtab="quiz" data-i18n="marcas.tab_quiz">QU1Z GRINGA → BR</button>
-              <button type="button" class="subtab-btn" data-subtab="colecoes" data-i18n="marcas.tab_collections">C0L3ÇÕ3S &amp; F1T LAB</button>
             </div>
           </div>
 
@@ -567,6 +680,7 @@ def main() -> None:
 
       <!-- SUB-ABA 1: CATÁLOGO 3xN + BARRA LATERAL MINIMIZÁVEL DE PREÇO & MÉDIA -->
       <section id="subview-catalogo" class="subview-section">
+        {garment_filter_html}
         <!-- Barra Lateral de Filtro de Preço e Média (Pode ser Minimizada e Maximizada) -->
         <div class="price-sidebar-wrap" id="price-sidebar-wrap">
           <!-- Botão / Aba Lateral quando Minimizada (para Maximizar) -->
@@ -788,188 +902,12 @@ def main() -> None:
           </div>
         </div>
       </section>
-
-      <!-- SUB-ABA 3: ABA DE COLEÇÃO DE MARCAS + MANEQUIM VIRTUAL (FIT BUILDER BETA) -->
-      <section id="subview-colecoes" class="subview-section" hidden>
-        <!-- Manequim Virtual / Fit Builder -->
-        <div class="glass-box fitlab-box">
-          <span class="section-kicker" data-i18n="fit.kicker">PROTÓTIPO INTERATIVO · FIT LAB</span>
-          <h2 class="section-heading" data-i18n="fit.title">Manequim Virtual — Montador de Fits</h2>
-          <p class="section-sub" data-i18n="fit.subtitle">
-            Combine peças por camada (Acessório, Parte Superior, Calça e Calçado) de marcas do diretório Emorphosis para visualizar paleta, proporção e descobrir combinações.
-          </p>
-
-          <div class="fitlab-grid">
-            <!-- Manequim SVG Dinâmico -->
-            <div class="mannequin-stage">
-              <svg id="mannequin-svg" viewBox="0 0 260 460" class="mannequin-svg" aria-label="Manequim Virtual Emorphosis">
-                <!-- Silhueta base -->
-                <circle cx="130" cy="44" r="22" fill="#050c06" stroke="#19f028" stroke-width="1.5" />
-                <rect x="122" y="65" width="16" height="14" rx="4" fill="#050c06" stroke="#19f028" stroke-width="1" />
-                <!-- Footwear / Botas (base inferior) -->
-                <g id="svg-slot-shoes">
-                  <path id="svg-shoes-shape" d="M80 386 L122 386 L122 420 L70 420 Q68 404 80 386 Z M138 386 L180 386 Q192 404 190 420 L138 420 Z" fill="#030704" stroke="#19f028" stroke-width="1.6" />
-                  <image id="svg-shoes-img" href="" x="56" y="376" width="148" height="62" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" style="display:none" />
-                </g>
-                <!-- Bottom / Calça Wide / Alfaiataria -->
-                <g id="svg-slot-bottom">
-                  <path id="svg-bottom-shape" d="M95 218 L165 218 L178 386 L136 386 L130 274 L124 386 L82 386 Z" fill="#050c06" stroke="#19f028" stroke-opacity="0.8" stroke-width="1.6" style="display:none" />
-                  <image id="svg-bottom-img" href="assets/img/fitlab/aevus-calca.png" x="50" y="204" width="160" height="202" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" />
-                </g>
-                <!-- Top / Jaqueta / Camiseta Boxy (sobrepõe o cós da calça naturalmente) -->
-                <g id="svg-slot-top">
-                  <path id="svg-top-shape" d="M74 82 L108 76 L152 76 L186 82 L198 176 L172 180 L166 126 L166 220 L94 220 L94 126 L88 180 L62 176 Z" fill="#09140b" stroke="#19f028" stroke-width="1.8" style="display:none" />
-                  <image id="svg-top-img" href="assets/img/fitlab/aevus-jaqueta.png" x="26" y="50" width="208" height="176" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" />
-                </g>
-                <!-- Acessório / Headwear / Chainmail -->
-                <g id="svg-slot-acc">
-                  <g id="svg-acc-shape" style="display:none">
-                    <path d="M104 38 Q130 14 156 38 L152 46 Q130 34 108 46 Z" fill="#19f028" opacity="0.85" />
-                    <circle cx="130" cy="84" r="14" fill="none" stroke="#19f028" stroke-width="2.5" stroke-dasharray="3 2" />
-                  </g>
-                  <image id="svg-acc-img" href="assets/img/fitlab/drestudio-bone.png" x="96" y="2" width="68" height="58" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" />
-                </g>
-              </svg>
-              <div class="mannequin-note" data-i18n="fit.png_note">
-                Pronto para receber recortes PNG reais das peças das marcas.
-              </div>
-            </div>
-
-            <!-- Controles de cada Camada -->
-            <div class="fitlab-controls" id="fitlab-controls"></div>
-          </div>
-        </div>
-
-        <!-- Estúdio de Upload & Recorte Automático de Peças Pessoais (Salvo Localmente por Usuário) -->
-        <div class="glass-box custom-wardrobe-box" id="fitlab-custom-studio">
-          <span class="section-kicker" data-i18n="fit.custom_kicker">ACERVO PESSOAL PRIVADO · SÓ VOCÊ VÊ</span>
-          <h2 class="section-heading" data-i18n="fit.custom_title">Enviar e Recortar Sua Própria Peça</h2>
-          <p class="section-sub" data-i18n="fit.custom_sub">
-            Envie a foto de uma roupa ou acessório. O site remove o fundo automaticamente, recorta a peça e adiciona à sua coleção pessoal no Manequim Virtual (disponível apenas para você neste navegador).
-          </p>
-
-          <div class="custom-upload-grid">
-            <!-- Coluna 1: Configuração da Peça e Upload -->
-            <div class="custom-upload-form">
-              <div class="custom-field-group">
-                <label for="custom-piece-slot" class="custom-field-label" data-i18n="fit.slot_label">1. Categoria / Camada no Manequim</label>
-                <select id="custom-piece-slot" class="radar-input custom-select">
-                  <option value="top" data-i18n="fit.slot_top">Parte Superior / Top (Jaqueta, Camiseta, Moletom)</option>
-                  <option value="bottom" data-i18n="fit.slot_bottom">Parte Inferior / Calça (Calça, Bermuda, Saia)</option>
-                  <option value="acc" data-i18n="fit.slot_acc">Acessório / Headwear (Boné, Gorro, Bolsa, Joia)</option>
-                  <option value="shoes" data-i18n="fit.slot_shoes">Calçado / Footwear (Bota, Tênis, Sapato)</option>
-                </select>
-              </div>
-
-              <div class="custom-field-group">
-                <label for="custom-piece-name" class="custom-field-label" data-i18n="fit.piece_name_label">2. Nome da Peça</label>
-                <input
-                  type="text"
-                  id="custom-piece-name"
-                  class="radar-input"
-                  placeholder="Ex: Minha Jaqueta Estruturada, Calça Baggy..."
-                  data-i18n-placeholder="fit.piece_name_ph"
-                  maxlength="60"
-                />
-              </div>
-
-              <div class="custom-field-group">
-                <label for="custom-piece-brand" class="custom-field-label" data-i18n="fit.piece_brand_label">3. Marca ou Identificação (opcional)</label>
-                <input
-                  type="text"
-                  id="custom-piece-brand"
-                  class="radar-input"
-                  placeholder="Ex: Acervo Pessoal, Peça Autoral..."
-                  data-i18n-placeholder="fit.piece_brand_ph"
-                  maxlength="40"
-                />
-              </div>
-
-              <div class="custom-file-upload-wrap">
-                <input
-                  type="file"
-                  id="custom-piece-file"
-                  accept="image/*"
-                  class="custom-file-input-hidden"
-                />
-                <label for="custom-piece-file" class="btn-solid-green custom-file-btn" data-i18n="fit.upload_btn">
-                  📷 ESCOLHER FOTO DA ROUPA (RECORTE AUTOMÁTICO)
-                </label>
-              </div>
-
-              <!-- Controles de Sensibilidade do Recorte (aparecem após carregar uma foto) -->
-              <div class="custom-cutout-tuning" id="custom-cutout-tuning" hidden>
-                <div class="tuning-slider-row">
-                  <label for="custom-cutout-tolerance" data-i18n="fit.tolerance_label">Sensibilidade do Recorte de Fundo:</label>
-                  <span id="custom-tolerance-val" class="tuning-val-badge">36</span>
-                </div>
-                <input
-                  type="range"
-                  id="custom-cutout-tolerance"
-                  min="5"
-                  max="95"
-                  value="36"
-                  class="custom-range-slider"
-                />
-
-                <label class="custom-checkbox-row">
-                  <input type="checkbox" id="custom-cutout-inner" checked />
-                  <span data-i18n="fit.inner_pockets_label">Remover vãos internos do fundo (ex: entre as pernas da calça)</span>
-                </label>
-
-                <p class="custom-preview-hint" data-i18n="fit.preview_hint">
-                  Dica: você também pode clicar em qualquer ponto do fundo na prévia para apagar aquela cor.
-                </p>
-
-                <div class="custom-tuning-actions">
-                  <button type="button" class="reset-quiz-btn" id="btn-reset-cutout-clicks" data-i18n="fit.reset_clicks_btn">
-                    Restaurar recorte padrão
-                  </button>
-                  <button type="button" class="btn-solid-green" id="btn-save-custom-piece" data-i18n="fit.save_piece_btn">
-                    + ADICIONAR À MINHA COLEÇÃO E VESTIR NO MANEQUIM
-                  </button>
-                </div>
-              </div>
-              <p id="custom-upload-feedback" class="form-feedback" aria-live="polite"></p>
-            </div>
-
-            <!-- Coluna 2: Prévia Interativa do Recorte Transparente -->
-            <div class="custom-preview-stage" id="custom-preview-stage">
-              <div class="custom-preview-checkerboard" id="custom-preview-box">
-                <canvas id="custom-cutout-canvas" class="custom-cutout-canvas" hidden></canvas>
-                <div class="custom-preview-placeholder" id="custom-preview-placeholder">
-                  <span>✂️</span>
-                  <p>Selecione uma foto de roupa ao lado para visualizar o recorte automático em fundo transparente.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Galeria da Coleção Pessoal do Usuário -->
-          <div class="personal-wardrobe-gallery-wrap">
-            <div class="quiz-results-header">
-              <h3 class="quiz-step-title" data-i18n="fit.my_collection_title">Minha Coleção Pessoal (Visível Apenas para Você)</h3>
-              <span class="sub-selected-counter" id="personal-wardrobe-count">0 peça(s)</span>
-            </div>
-            <div class="personal-wardrobe-grid" id="personal-wardrobe-grid"></div>
-          </div>
-        </div>
-
-        <!-- Arquivo de Coleções & Drops de Marcas -->
-        <div class="glass-box collections-box">
-          <span class="section-kicker" data-i18n="col.kicker">ARQUIVO &amp; LOOKBOOKS</span>
-          <h2 class="section-heading" data-i18n="col.title">Coleções &amp; Drops em Destaque</h2>
-          <p class="section-sub" data-i18n="col.subtitle">
-            Explore lançamentos, colaborações recentes e acesse o Instagram oficial de cada marca.
-          </p>
-          <div class="collections-grid" id="collections-grid"></div>
-        </div>
-      </section>
     </div>
   </main>
 
   <script src="assets/js/i18n.js?v={ASSET_VER}"></script>
   <script src="assets/js/main.js?v={ASSET_VER}"></script>
+  <script src="assets/js/auth-user.js?v={ASSET_VER}"></script>
   <script src="assets/js/marcas-app.js?v={ASSET_VER}"></script>
 </body>
 </html>

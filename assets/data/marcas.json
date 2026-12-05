@@ -13,6 +13,45 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "bone": [
+        "Boné \"Ash Leather Uniform\"",
+        "Boné \"Ash Leather Uniform\"",
+        "Boné \"Ghost Leather Uniform\""
+      ],
+      "moletom": [
+        "Hoodie Zip Off White Rhinestone \"EDH 1OF1 FOREVER\" Ed Hardy & 1OF1 Exclusivist",
+        "1OF1 Hoodrich Gray Hoodie",
+        "1OF1 Hoodrich Black Zip Hoodie"
+      ],
+      "camiseta": [
+        "1OF1 Hoodrich Black Tee",
+        "1OF1 Hoodrich White Tee",
+        "1OF1 Welcome Black Tee"
+      ],
+      "calca": [
+        "1OF1 Hoodrich Gray Pants",
+        "1OF1 Hoodrich Black Pants",
+        "1of1 Kappa Heritage Wide Cut Grey Sweat pants"
+      ],
+      "shorts": [
+        "1OF1 Hoodrich Men's Long Shorts Grey",
+        "1OF1 Hoodrich Men's Long Shorts Black",
+        "1OF1 Hoodrich Women's Mini Shorts Grey"
+      ],
+      "jaqueta": [
+        "1of1 Kappa Black Track Jacket",
+        "1of1 Kappa Black & Blue Track Jacket"
+      ]
+    },
     "price_found": true,
     "min_price": 129.0,
     "max_price": 599.0,
@@ -48,6 +87,14 @@
       "darkwear",
       "artisanal"
     ],
+    "garments": [
+      "acessorio"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "G. 1 (Gravata)"
+      ]
+    },
     "price_found": true,
     "min_price": 48.9,
     "max_price": 499.9,
@@ -81,6 +128,21 @@
       "accessories",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "ANEL MBDTF",
+        "COLAR WASTELAND DOURADO",
+        "COLAR THE DIVINE FEMININE DOURADO"
+      ],
+      "bolsa": [
+        "PORTA CARTÃO YEEZUS",
+        "PORTA CARTÃO YEEZUS"
+      ]
+    },
     "price_found": true,
     "min_price": 124.99,
     "max_price": 199.99,
@@ -112,6 +174,8 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 59.0,
     "max_price": 330.0,
@@ -147,6 +211,44 @@
       "darkwear",
       "artisanal"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "\"CAMISETA CAIXA\" [2023]",
+        "&quot;CAMISETA CAIXA&quot; [2023]",
+        "&quot;EVISCERA&quot; - MANGA LONGA HENLEY [preto + silício]"
+      ],
+      "jaqueta": [
+        "&quot;SENTINAM&quot; - BOMBER DO ANDARILHO",
+        "&quot;REPUX&quot; - JAQUETA MANGA ELÁSTICO [PROTÓTIPO]",
+        "&quot;SENTINAM&quot; [PRETO] - BOMBER DO ANDARILHO [PROTÓTIPO]"
+      ],
+      "moletom": [
+        "“MONOLITH” - MOLETOM DE PILARES",
+        "&quot;MOLETOM ARQUIVOS&quot; [2023]",
+        "&quot;SLLIM&quot; MOLETOM [PROTÓTIPO]"
+      ],
+      "calca": [
+        "&quot;BELLATOR&quot; - CALÇA DO ARTESÃO SEM PAINÉIS",
+        "&quot;MOTOmax&quot; - CALÇA MOTO [PROTÓTIPO]",
+        "CALÇA DE CARGA [2024]"
+      ],
+      "shorts": [
+        "&quot;EXPOSI&quot; - JORTS CAIXA TORÁCICA",
+        "“SOLACIUM” - BERMUDA MOLETOM [TAR]",
+        "&quot;CONK3R JORTS&quot; - 000 [PRETO]"
+      ],
+      "acessorio": [
+        "&quot;AFLIGIO&quot; - CORRENTE DE PUNIÇÃO"
+      ]
+    },
     "price_found": true,
     "min_price": 150.0,
     "max_price": 4000.0,
@@ -180,6 +282,28 @@
       "footwear",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "calcado"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "MEIA TABI OFF WHITE",
+        "CINTO XOTE GUA",
+        "CINTO VENENOSA ROYAL"
+      ],
+      "bolsa": [
+        "Bolsas",
+        "BOLSA DOIS ROYAL",
+        "BOLSA DOIS BRONZE"
+      ],
+      "calcado": [
+        "SANDÁLIA TOTEM MARGIE",
+        "SANDÁLIA PIDA ZEBRA",
+        "SANDÁLIA BEBEL AQUA"
+      ]
+    },
     "price_found": true,
     "min_price": 25.2,
     "max_price": 1038.4,
@@ -211,6 +335,33 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "camiseta"
+    ],
+    "garment_samples": {
+      "bone": [
+        "Boné Alpv x TINDER - Preto",
+        "George Bucket Hat - Vermelho",
+        "George Bucket Hat - Preto"
+      ],
+      "bolsa": [
+        "Smash XXL Bag - Multi Stripes",
+        "Jelly Bag Tote Alpv x TINDER - Branco",
+        "Jelly Bag Tote Alpv x TINDER - Azul"
+      ],
+      "acessorio": [
+        "Belt Alpv x TINDER - Vermelho",
+        "Belt Alpv x TINDER - Preto"
+      ],
+      "camiseta": [
+        "Belt Alpv x TINDER - Vermelho",
+        "Belt Alpv x TINDER - Preto",
+        "Camiseta Alpv x TINDER - Super Like"
+      ]
+    },
     "price_found": true,
     "min_price": 189.0,
     "max_price": 4640.0,
@@ -245,6 +396,34 @@
       "tailoring",
       "contemporary"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "CAMISETA R.26F/W — RESÍDUO - AMNI",
+        "CAMISETA 0226-02 — NASCI",
+        "CAMISETA SOBREPOSIÇÃO 0226-04 — MEMBRANA"
+      ],
+      "jaqueta": [
+        "JAQUETA 0226-07 — ELBA",
+        "MOLETOM 0226-01 — COLETE",
+        "JAQUETA BIKER 0226-03 — MARGEM"
+      ],
+      "moletom": [
+        "MOLETOM 0226-01 — COLETE",
+        "MOLETOM B.26F/W &#8211; PRETO LIMIAR",
+        "MOLETOM B.26F/W – VERDE REATIVO"
+      ],
+      "calca": [
+        "CALÇA D.26F/W &#8211; AZUL ABISSAL",
+        "CALÇA D.26F/W &#8211; ÍNDIGO SUJO",
+        "CALÇA D.26F/W &#8211; MARROM OXIDADO"
+      ]
+    },
     "price_found": true,
     "min_price": 139.99,
     "max_price": 799.0,
@@ -276,6 +455,28 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "bone": [
+        "TOUCA A’s DE COBRE",
+        "TOUCA TRIBAL PRATEADA",
+        "TOUCA A’s DE COBRE"
+      ],
+      "moletom": [
+        "NOVO MUSGO HOODIE LIMITED",
+        "2 AANKHY ZIPPED HOODIE PRATA",
+        "NOVO MUSGO HOODIE LIMITED"
+      ],
+      "camiseta": [
+        "CAMISETA SUFFERING 2 SHINE OFFWHITE",
+        "CAMISETA SUFFERING 2 SHINE PRETA",
+        "BLAAK ANGER CLASSIC BBY TEE/ SLIM FIT"
+      ]
+    },
     "price_found": true,
     "min_price": 86.0,
     "max_price": 656.69,
@@ -307,6 +508,45 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "top"
+    ],
+    "garment_samples": {
+      "top": [
+        "Any tank top",
+        "Any tank top",
+        "Any tank top"
+      ],
+      "jaqueta": [
+        "Any cross jacket",
+        "Any cross jacket",
+        "Any cross jacket"
+      ],
+      "moletom": [
+        "Any Hoodie (999 Merch)",
+        "Any Hoodie (999 Merch)"
+      ],
+      "calca": [
+        "Any sweatpants (Preta)",
+        "Any cargo baggy spotted",
+        "Any cargo baggy black"
+      ],
+      "camiseta": [
+        "Any Raglan Waffle tee (Black)",
+        "Any Raglan Waffle tee (White)",
+        "Any Baby tee goddess"
+      ],
+      "acessorio": [
+        "Any Leather Bracelet (Red)",
+        "Any Leather Bracelet (Black)",
+        "Any leather belt"
+      ]
+    },
     "price_found": true,
     "min_price": 99.0,
     "max_price": 1499.0,
@@ -338,6 +578,51 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "CAMISETA ANTY LAYERED BLACK",
+        "CAMISETA ANTY SIGNATURE V2 WHITE",
+        "CAMISETA ANTY SIGNATURE V2 BLACK"
+      ],
+      "calca": [
+        "CALÇA ANTY TRANSFORM FOREST BROWN",
+        "CALÇA ANTY TRANSFORM FOREST CREAM",
+        "CALÇA ANTY TRANSFORM FOREST PINK"
+      ],
+      "moletom": [
+        "MOLETOM SIGNATURE V2 MINT",
+        "MOLETOM SIGNATURE V2 PINK",
+        "MOLETOM SIGNATURE V2 RED"
+      ],
+      "jaqueta": [
+        "JAQUETA CARGO TRANSPORT DRAGON",
+        "JAQUETA CARGO TRANSPORT PYTHON",
+        "JAQUETA CARGO TRANSPORT COW"
+      ],
+      "top": [
+        "REGATA BLOCK ANTY WHITE",
+        "REGATA BLOCK ANTY BLACK"
+      ],
+      "shorts": [
+        "SHORT ANTY GLEAM SOIL",
+        "SHORT ANTY GLEAM ARMY",
+        "SHORT ANTY GLEAM CACTUS"
+      ],
+      "bone": [
+        "BONÉ ANTY ARMY YELLOW",
+        "BONÉ ANTY ARMY PINK",
+        "BONÉ ANTY ARMY"
+      ]
+    },
     "price_found": true,
     "min_price": 149.9,
     "max_price": 649.9,
@@ -358,6 +643,50 @@
     "state_y": 327.9
   },
   {
+    "slug": "apelostudios",
+    "name": "Apelo Studios",
+    "sort_key": "apelo studios",
+    "handle": "apelostudios",
+    "url": "https://www.instagram.com/apelostudios/",
+    "img": "assets/img/marcas/apelostudios.jpg",
+    "categories": [
+      "roupas"
+    ],
+    "vibes": [
+      "streetwear",
+      "graphic",
+      "contemporary"
+    ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Baby Tee Apelo Studios",
+        "Camiseta Boxy Apelo Assinatura",
+        "baby tee apelo branca"
+      ]
+    },
+    "price_found": true,
+    "min_price": 109.9,
+    "max_price": 169.9,
+    "avg_price": 139.9,
+    "min_item": "Baby Tee Apelo Studios",
+    "max_item": "Camiseta Boxy Apelo Assinatura",
+    "store_url": "https://www.apelostudios.com.br",
+    "city": "Manaus",
+    "state": "AM",
+    "location": "Manaus - AM",
+    "location_source": "Site apelostudios.com.br (/contato/ Av. Professor Nilton Lins, Manaus) e WhatsApp DDD 92 (+55 92 98553-6272)",
+    "location_confidence": "high",
+    "lat": -3.119,
+    "lon": -60.0217,
+    "map_x": 792.9,
+    "map_y": 483.7,
+    "state_x": 709.3,
+    "state_y": 284.3
+  },
+  {
     "slug": "apill",
     "name": "Apill",
     "sort_key": "apill",
@@ -371,6 +700,42 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "camiseta",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "PENTAGRAM METAL WALLET CHAIN",
+        "PENTAGRAM METAL WALLET CHAIN",
+        "PENTAGRAM METAL WALLET CHAIN"
+      ],
+      "acessorio": [
+        "PENTAGRAM METAL WALLET CHAIN",
+        "PENTAGRAM METAL WALLET CHAIN",
+        "CROSS BUCKLE LEATHER BELT (RED)"
+      ],
+      "camiseta": [
+        "APILL™ FAMILY ARMS BLACK TEE",
+        "APILL™ HEAVEN TOUR BLACK TEE",
+        "UNWRITTEN PAGES RUST WASHED TEE"
+      ],
+      "bone": [
+        "CROWN &amp; ARMS CREAM BEANIE",
+        "APILLBOYZ BLACK CAP",
+        "APILL™BOYZ BLOOD CAP"
+      ],
+      "shorts": [
+        "AP LOGO WINE SHORTS"
+      ],
+      "top": [
+        "REVERSE SKULLS TANK-TEE [DOUBLE FACE]"
+      ]
+    },
     "price_found": true,
     "min_price": 74.9,
     "max_price": 424.9,
@@ -404,6 +769,22 @@
       "minimal",
       "contemporary"
     ],
+    "garments": [
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Label T-shirt Black",
+        "Label T-shirt Black",
+        "Label T-shirt Off White"
+      ],
+      "moletom": [
+        "Barcelona Zip hoodie",
+        "Barcelona Zip hoodie",
+        "Barcelona Zip hoodie"
+      ]
+    },
     "price_found": true,
     "min_price": 259.0,
     "max_price": 649.0,
@@ -438,6 +819,18 @@
       "avantgarde",
       "artisanal"
     ],
+    "garments": [
+      "jaqueta",
+      "saia"
+    ],
+    "garment_samples": {
+      "saia": [
+        "saia de luz tempestuosa"
+      ],
+      "jaqueta": [
+        "jaqueta asa rubra"
+      ]
+    },
     "price_found": true,
     "min_price": 250.0,
     "max_price": 1000.0,
@@ -458,37 +851,6 @@
     "state_y": 430.3
   },
   {
-    "slug": "beer",
-    "name": "Beer",
-    "sort_key": "beer",
-    "handle": "b_____________eeer",
-    "url": "https://www.instagram.com/b_____________eeer/",
-    "img": "assets/img/marcas/beer.jpg",
-    "categories": [],
-    "vibes": [
-      "streetwear",
-      "contemporary"
-    ],
-    "price_found": false,
-    "min_price": null,
-    "max_price": null,
-    "avg_price": null,
-    "min_item": "",
-    "max_item": "",
-    "store_url": "https://beer.lojavirtualnuvem.com.br",
-    "city": "São Paulo",
-    "state": "SP",
-    "location": "São Paulo - SP",
-    "location_source": "Diretório de marcas independentes / Ecossistema streetwear SP",
-    "location_confidence": "low",
-    "lat": -23.5505,
-    "lon": -46.6333,
-    "map_x": 1040.6,
-    "map_y": 873.9,
-    "state_x": 692.9,
-    "state_y": 379.5
-  },
-  {
     "slug": "bly",
     "name": "Bly",
     "sort_key": "bly",
@@ -500,6 +862,22 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "top"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Corrente Android 18 | Dragon Ball",
+        "Corrente Luffy Gear 5 | One Piece",
+        "Corrente Batman Que Ri"
+      ],
+      "top": [
+        "Corrente Batman",
+        "Corrente Arlequina",
+        "Corrente Scarface"
+      ]
+    },
     "price_found": true,
     "min_price": 187.8,
     "max_price": 364.0,
@@ -532,9 +910,18 @@
     ],
     "vibes": [
       "streetwear",
-      "graphic",
-      "contemporary"
+      "graphic"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta Regular “Basic Black”",
+        "Camiseta Regular “Basic Black”",
+        "Camiseta Regular “Basic White”"
+      ]
+    },
     "price_found": true,
     "min_price": 180.0,
     "max_price": 250.0,
@@ -566,6 +953,8 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -597,13 +986,25 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "jaqueta",
+      "shorts"
+    ],
+    "garment_samples": {
+      "jaqueta": [
+        "Jaqueta \"Bootllegal EYE\" - 2XL"
+      ],
+      "shorts": [
+        "Jorts \"Latin EYE\" 1/1"
+      ]
+    },
     "price_found": true,
     "min_price": 560.0,
     "max_price": 600.0,
     "avg_price": 580.0,
     "min_item": "Jaqueta \"Bootllegal EYE\" - 2XL",
     "max_item": "Jorts \"Latin EYE\" 1/1",
-    "store_url": "https://bootllegal.store",
+    "store_url": "",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -620,8 +1021,8 @@
     "slug": "borra",
     "name": "Borra",
     "sort_key": "borra",
-    "handle": "borra_malware",
-    "url": "https://www.instagram.com/borra_malware/",
+    "handle": "60rr4_malware",
+    "url": "https://www.instagram.com/60rr4_malware/",
     "img": "assets/img/marcas/borra.jpg",
     "categories": [
       "upcycling",
@@ -632,6 +1033,15 @@
       "punk",
       "artisanal"
     ],
+    "garments": [
+      "acessorio",
+      "bone",
+      "calca",
+      "jaqueta",
+      "moletom",
+      "saia"
+    ],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -663,6 +1073,35 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "bone": [
+        "TRIPPY RACE - DAD HAT PRETO",
+        "TRIPPY RACE - DAD HAT PRETO"
+      ],
+      "camiseta": [
+        "EAU DE PARFUM - CAMISETA PRETA",
+        "NOT A KEEPER - CAMISETA PRETA",
+        "TRIPPY RACE - CAMISETA MARINHO"
+      ],
+      "moletom": [
+        "NOT A KEEPER - MOLETOM PRETO",
+        "TRIPPY RACE - MOLETOM PRETO",
+        "SMART - MOLETOM MARINHO"
+      ],
+      "calca": [
+        "CLASSIC NEW JEANS - BERMUDA"
+      ],
+      "shorts": [
+        "CLASSIC NEW JEANS - BERMUDA"
+      ]
+    },
     "price_found": true,
     "min_price": 177.8,
     "max_price": 4000.0,
@@ -694,6 +1133,22 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "calcado"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Meia",
+        "Meia Algodão",
+        "Meia"
+      ],
+      "calcado": [
+        "Wallabee Velour 9",
+        "Wallabee Velour 8",
+        "Wallabee Velour 7"
+      ]
+    },
     "price_found": true,
     "min_price": 39.0,
     "max_price": 1190.0,
@@ -727,6 +1182,15 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [
+      "bolsa"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "Bolsa Íris",
+        "Bolsa Íris"
+      ]
+    },
     "price_found": true,
     "min_price": 300.0,
     "max_price": 300.0,
@@ -758,6 +1222,18 @@
       "streetwear",
       "graphic"
     ],
+    "garments": [
+      "bone",
+      "moletom"
+    ],
+    "garment_samples": {
+      "bone": [
+        "BALACLAVA AZUL MARINHO"
+      ],
+      "moletom": [
+        "MOLETOM AZUL MARINHO"
+      ]
+    },
     "price_found": true,
     "min_price": 47.77,
     "max_price": 297.77,
@@ -779,29 +1255,28 @@
   },
   {
     "slug": "byeller",
-    "name": "ByEller",
+    "name": "ByEller Ateliê",
     "sort_key": "byeller",
     "handle": "ateliebyeller",
     "url": "https://www.instagram.com/ateliebyeller/",
     "img": "assets/img/marcas/byeller.jpg",
     "categories": [
-      "roupas",
-      "acessorios",
-      "handmade",
-      "upcycling"
+      "sob medida",
+      "handmade"
     ],
     "vibes": [
       "artisanal",
-      "upcycling",
-      "streetwear"
+      "tailoring"
     ],
-    "price_found": true,
-    "min_price": 75.0,
-    "max_price": 330.0,
-    "avg_price": 202.5,
-    "min_item": "Bolsa Selly (jeans reaproveitado)",
-    "max_item": "Moletom street",
-    "store_url": "https://loja.menu/byeller",
+    "garments": [],
+    "garment_samples": {},
+    "price_found": false,
+    "min_price": null,
+    "max_price": null,
+    "avg_price": null,
+    "min_item": "",
+    "max_item": "",
+    "store_url": "https://loja.menu/byelle",
     "city": "Contagem",
     "state": "MG",
     "location": "Contagem - MG",
@@ -829,6 +1304,74 @@
       "contemporary",
       "minimal"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "Apoteose Bag - Black",
+        "Concave Leather Bag - Brown",
+        "Concave Leather Bag - Black"
+      ],
+      "acessorio": [
+        "Tie Shirt",
+        "Carnan x Asics Tie Dye Half Zip",
+        "Classic Belt 30mm - Brown"
+      ],
+      "camiseta": [
+        "Tie Shirt",
+        "Timeless T-Shirt - Off",
+        "Maturity T-Shirt - Washed Black"
+      ],
+      "top": [
+        "Tie Shirt",
+        "Timeless T-Shirt - Off",
+        "Lacing Smock Top"
+      ],
+      "calca": [
+        "String Tailored Pants",
+        "Triple Stitch Pants",
+        "Light Blue Denim Pants"
+      ],
+      "vestido": [
+        "Wavy Dress - Off",
+        "Wavy Dress - Black",
+        "Sketches Slip Dress"
+      ],
+      "bone": [
+        "Fine Sketch Hat - Pink",
+        "Arabesque Hat",
+        "Fine Sketch Hat - Black"
+      ],
+      "shorts": [
+        "Offset Twill Shorts",
+        "Plaid Volley Shorts",
+        "Panel Boardshort"
+      ],
+      "jaqueta": [
+        "Collarless Textured Jacket",
+        "Light Cotton Jacket",
+        "Double Layer Blazer"
+      ],
+      "moletom": [
+        "Standard Hoodie - Black",
+        "Standard Sweatshirt - Black",
+        "Signature Crewneck - Red"
+      ],
+      "saia": [
+        "Cathedral Skirt"
+      ]
+    },
     "price_found": true,
     "min_price": 79.0,
     "max_price": 3099.0,
@@ -860,6 +1403,39 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "saia",
+      "top"
+    ],
+    "garment_samples": {
+      "top": [
+        "Regata Canelada “Brasão“ Preta",
+        "Regata Canelada ”Brasão“ Off",
+        "Regata Canelada “Brasão“ Preta"
+      ],
+      "jaqueta": [
+        "Jaqueta “Oiticica” Preto/Off",
+        "Jaqueta “Oiticica” Preto/Off",
+        "Jaqueta “Yara”"
+      ],
+      "calca": [
+        "Calça “Tim”",
+        "Calça “Yara”",
+        "Calça “Tim”"
+      ],
+      "camiseta": [
+        "Camiseta Henley ”Logo” Preta",
+        "Camiseta Henley “Logo” Cinza",
+        "Polo “Nostra”"
+      ],
+      "saia": [
+        "Saia “Artemisia”",
+        "Saia “Artemisia”"
+      ]
+    },
     "price_found": true,
     "min_price": 179.0,
     "max_price": 649.0,
@@ -893,6 +1469,18 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "jaqueta"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Cinto Cieseason"
+      ],
+      "jaqueta": [
+        "Field Jacket"
+      ]
+    },
     "price_found": true,
     "min_price": 299.0,
     "max_price": 4000.0,
@@ -926,6 +1514,18 @@
       "minimal",
       "contemporary"
     ],
+    "garments": [
+      "camiseta",
+      "jaqueta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Escudo Classic Tee"
+      ],
+      "jaqueta": [
+        "Jaqueta ExP Branca"
+      ]
+    },
     "price_found": true,
     "min_price": 122.68,
     "max_price": 519.0,
@@ -957,6 +1557,50 @@
       "cyber",
       "darkwear"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "top": [
+        "CIPHER BLACK TANK TOP",
+        "CIPHER4GIRLS OFF-WHITE TANK TOP",
+        "CIPHER4GIRLS GREY TANK TOP"
+      ],
+      "calca": [
+        "CIPHER JEANS BLACK CRYSTAL PANTS",
+        "CIPHER GREEN CAMO PANTS",
+        "CIPHER \"CAMO\" SMOKE GREY BAGGY PANTS"
+      ],
+      "bone": [
+        "CIPHER CAMO CAP",
+        "CIPHER BLUE CAP",
+        "CIPHER BLACK CAP"
+      ],
+      "shorts": [
+        "CIPHER GREEN CAMO BERMUDA",
+        "CIPHER CAMO BERMUDA",
+        "CIPHER BLACK BERMUDA"
+      ],
+      "camiseta": [
+        "CIPHER \"AMBICIOSO\" BLACK TEE",
+        "CIPHER \"AMBICIOSO\" OFF-WHITE TEE",
+        "CIPHER \"SPREADING\" BLACK TEE"
+      ],
+      "moletom": [
+        "CIPHER \"FLAG\" GREY HOODIE",
+        "CIPHER \"EXTINCTION\" GREY HOODIE",
+        "CIPHER \"EXTINCTION\" BLACK HOODIE"
+      ],
+      "jaqueta": [
+        "CIPHER JEANS BLACK CRYSTAL JACKET"
+      ]
+    },
     "price_found": true,
     "min_price": 59.9,
     "max_price": 549.9,
@@ -990,6 +1634,10 @@
       "accessories",
       "minimal"
     ],
+    "garments": [
+      "acessorio"
+    ],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -1024,6 +1672,15 @@
       "gorpcore",
       "streetwear"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "BOXY TEE - CORE OC BLACK",
+        "BOXY TEE - CORE OC BLACK"
+      ]
+    },
     "price_found": true,
     "min_price": 190.0,
     "max_price": 190.0,
@@ -1058,13 +1715,15 @@
       "punk",
       "graphic"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": "https://cruel.lojavirtualnuvem.com.br",
+    "store_url": "https://cruelty.com.br",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -1091,6 +1750,8 @@
       "artisanal",
       "avantgarde"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -1122,6 +1783,14 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "jaqueta"
+    ],
+    "garment_samples": {
+      "jaqueta": [
+        "Night Shift Jacket"
+      ]
+    },
     "price_found": true,
     "min_price": 60.0,
     "max_price": 520.0,
@@ -1156,6 +1825,21 @@
       "darkwear",
       "graphic"
     ],
+    "garments": [
+      "acessorio",
+      "bone",
+      "camiseta",
+      "jaqueta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "MEIA ART AZUL"
+      ],
+      "jaqueta": [
+        "JAQUETA BRASIL"
+      ]
+    },
     "price_found": true,
     "min_price": 44.1,
     "max_price": 679.15,
@@ -1190,6 +1874,48 @@
       "darkwear",
       "graphic"
     ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "top"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Desprezo Oversized Tee",
+        "HATE MACHINE LONGSLEEVE",
+        "VIRTUAL LIFE VINTAGE TEE"
+      ],
+      "calca": [
+        "P.U.N.K. Tracksuit Pants (regular R$ 779,90)",
+        "KULTURE BOOTCUT JEANS",
+        "P.U.N.K TRACKSUIT PANTS"
+      ],
+      "moletom": [
+        "DR3AM CREWNECK",
+        "ESSENTIAL STONED CREWNECK",
+        "ANTI POLO SOCIETY THERMAL HOODIE"
+      ],
+      "bone": [
+        "KULTURAL PIRACY CAP",
+        "P.U.N.K CAP",
+        "ANTI POLO SOCIETY CAP"
+      ],
+      "top": [
+        "DES PREZO TANK TOP"
+      ],
+      "jaqueta": [
+        "DES.P SEKURIT LAB BOMBER",
+        "ESSENTIAL GRANDPA CARDIGAN",
+        "P.U.N.K TRACKSUIT JACKET"
+      ],
+      "bolsa": [
+        "UGLY KIDS. DEAD DREAMS. LEATHER TOTE BAG"
+      ]
+    },
     "price_found": true,
     "min_price": 149.9,
     "max_price": 549.9,
@@ -1221,6 +1947,23 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta boxy FORMA (branca)"
+      ],
+      "calca": [
+        "Calça baggy ÂMBAR DENIM"
+      ]
+    },
     "price_found": true,
     "min_price": 119.0,
     "max_price": 389.0,
@@ -1252,6 +1995,11 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "camiseta"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 50.0,
     "max_price": 220.0,
@@ -1287,6 +2035,14 @@
       "graphic",
       "streetwear"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Baby Tee Erotic Underground"
+      ]
+    },
     "price_found": true,
     "min_price": 180.0,
     "max_price": 280.0,
@@ -1318,13 +2074,15 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": "https://disorder.com.br",
+    "store_url": "",
     "city": "Curitiba",
     "state": "PR",
     "location": "Curitiba - PR",
@@ -1352,6 +2110,22 @@
       "tailoring",
       "minimal"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "bone": [
+        "CLASSIC HAT"
+      ],
+      "jaqueta": [
+        "JAQUETA SOUL TENCEL™️"
+      ]
+    },
     "price_found": true,
     "min_price": 299.0,
     "max_price": 2390.0,
@@ -1386,13 +2160,17 @@
       "streetwear",
       "graphic"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": null,
+    "store_url": "https://visit.dopetees.com.br/",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -1421,13 +2199,15 @@
       "techwear",
       "artisanal"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": null,
+    "store_url": "https://dothproject.com.br/",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -1452,6 +2232,66 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "vestido"
+    ],
+    "garment_samples": {
+      "jaqueta": [
+        "BLAZER LUXURY GARMENT JACQUARD.DJ1",
+        "blazer luxury garment jacquard dj1",
+        "blazer luxury garment jacquard dj2"
+      ],
+      "acessorio": [
+        "nhoque belt arabescos special edition",
+        "nhoque belt silver snake special edition",
+        "tie jacquard dj1 special edition"
+      ],
+      "calca": [
+        "baggy jeans luxury garment jacquard 11 special edition",
+        "washed baggy jeans jacquard dj1 special edition",
+        "tailored pants luxury garment jacquard dj1"
+      ],
+      "bone": [
+        "sport jacquard 13 cap special edition",
+        "boxy tee bone love off white jacquard 1wkaq",
+        "boxy tee bone love black jacquard 28qg3"
+      ],
+      "camiseta": [
+        "boxy t shirt down x lepre jacquard 22 black special edition",
+        "boxy t shirt down x lepre jacquard 22 off white special edition",
+        "t shirt luxury garment jacquard dj1"
+      ],
+      "shorts": [
+        "swimming shorts down x lepre versalhes palace",
+        "denim shorts queimaduras jacquard 34 luxury garment",
+        "xvi swimming shorts black 9ijzx"
+      ],
+      "moletom": [
+        "hoodie her moon off white jacquard 1xlja",
+        "hoodie her moon black jacquard 1cbq1",
+        "raglan hoodie nhoque off white jacquard 62 1s8s4"
+      ],
+      "vestido": [
+        "consonant dress jacquard 48 1bcwx",
+        "consonant dress jacquard dj3 special edition dwknx"
+      ],
+      "saia": [
+        "brunel skirt pqudh"
+      ],
+      "bolsa": [
+        "bag pourmour ii jacquard dj3 cxkrr",
+        "nhoque bag jacquard dj4 1v8hi"
+      ]
+    },
     "price_found": true,
     "min_price": 74.9,
     "max_price": 1949.0,
@@ -1486,6 +2326,31 @@
       "punk",
       "graphic"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "moletom",
+      "top"
+    ],
+    "garment_samples": {
+      "calca": [
+        "Calça flared \"julgamentos\"",
+        "Calça flared &quot;julgamentos&quot;"
+      ],
+      "camiseta": [
+        "Longsleeve destroly &quot;cicatrizes&quot;",
+        "Kit compre 1 longsleeve leve 1 camiseta",
+        "Kit compre 1 moletom com moicano leve 1 camiseta"
+      ],
+      "moletom": [
+        "Kit compre 1 moletom com moicano leve 1 camiseta",
+        "Kit compre 1 moletom careca leve 1 camiseta",
+        "Kit compre 1 moletom leve 1 camiseta"
+      ],
+      "top": [
+        "Regata &quot;curativos&quot;"
+      ]
+    },
     "price_found": true,
     "min_price": 25.0,
     "max_price": 350.0,
@@ -1519,6 +2384,60 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "Tote Bag Signature (Pix / R$ 299,90 cheio)",
+        "large bag nomad cinza",
+        "hip bag elipse preta"
+      ],
+      "jaqueta": [
+        "Jaqueta Coach Smart Casual Azul",
+        "jaquetas",
+        "jaqueta coach smart casual"
+      ],
+      "camiseta": [
+        "camiseta boxy 70s club preta",
+        "camiseta over party bullshit marrom",
+        "camiseta boxy college"
+      ],
+      "bone": [
+        "bone dad hat london preto",
+        "bone 5 panel performance airtech marrom",
+        "bone trucker epi preto"
+      ],
+      "calca": [
+        "calca wide jeans rock",
+        "calca daily jeans regular",
+        "calca flare jeans 70s preta"
+      ],
+      "shorts": [
+        "dad shorts jeans preto",
+        "jorts wide jeans preto",
+        "shorts street preto"
+      ],
+      "moletom": [
+        "moletom lab double zip body",
+        "moletom shadow hidden body",
+        "calca moletom latitude hidden body"
+      ],
+      "top": [
+        "regata monaco off white"
+      ],
+      "acessorio": [
+        "cinto daily strap marrom"
+      ]
+    },
     "price_found": true,
     "min_price": 85.47,
     "max_price": 499.9,
@@ -1550,6 +2469,14 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "moletom"
+    ],
+    "garment_samples": {
+      "moletom": [
+        "\"EXTASE\" HOODIE BLACK (DESTROYED)"
+      ]
+    },
     "price_found": true,
     "min_price": 180.0,
     "max_price": 200.0,
@@ -1583,6 +2510,36 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Baby Tee ESSENCE — Off White",
+        "Camiseta each cromo black",
+        "Camiseta cromo off white"
+      ],
+      "jaqueta": [
+        "Jaqueta Flannel Black"
+      ],
+      "calca": [
+        "Baggy pants capuccino",
+        "Baggy pants all black",
+        "baggy pants marinho"
+      ],
+      "shorts": [
+        "Bermuda black yellow",
+        "Bermuda black contraste",
+        "Bermuda Carpenter Black"
+      ],
+      "acessorio": [
+        "Cinto each cromo red"
+      ]
+    },
     "price_found": true,
     "min_price": 89.0,
     "max_price": 400.0,
@@ -1616,6 +2573,8 @@
       "minimal",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -1649,6 +2608,57 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "POST VIVA BAND REGULAR TEE - CHARCOAL",
+        "INDUSTRY REGULAR TEE GRAY",
+        "GRID POLO x WSG"
+      ],
+      "bone": [
+        "BANDITO GOATSKIN JACKET - BONE (pre-order)",
+        "SNAPBACK SUNNY CAP x WSG",
+        "HUNTER CAP ARMY PATCH x WSG"
+      ],
+      "jaqueta": [
+        "BANDITO GOATSKIN JACKET - BONE (pre-order)",
+        "MIDNIGHT LEATHER BLAZER x WSG",
+        "BANDITO LEATHER JACKET - BLOOD (pre-order)"
+      ],
+      "calcado": [
+        "GUERRILLA BOOT - AGED BLACK"
+      ],
+      "shorts": [
+        "BOARD SHORTS - VULTURE CAMO",
+        "ENDLESS SUMMER LINEN SHORTS x WSG",
+        "GRID SHORTS x WSG"
+      ],
+      "acessorio": [
+        "SIGNATURE BELT - RED x WSG",
+        "SIGNATURE BELT - BONE x WSG"
+      ],
+      "calca": [
+        "RED PANTS x WSG",
+        "BONE PANTS x WSG",
+        "WORK FLARE DENIM x WSG"
+      ],
+      "moletom": [
+        "FAITH ZIP HOODIE - PURPLE"
+      ],
+      "bolsa": [
+        "L'OBSCUR LEATHER BAG - TOBACCO"
+      ]
+    },
     "price_found": true,
     "min_price": 134.9,
     "max_price": 2999.0,
@@ -1682,6 +2692,68 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "CAMISETA OVERSIZED “DUST”",
+        "CAMISETA REGULAR \"ARCHIVE\"",
+        "CAMISETA REGULAR \"MOSH-PIT\""
+      ],
+      "jaqueta": [
+        "JAQUETA DE COURO \"PIXEL\"",
+        "\"PUFFER\" RING",
+        "JAQUETA \"BOOMERANG\""
+      ],
+      "acessorio": [
+        "CHAVEIRO \"BOOMRAP\"",
+        "\"PUFFER\" RING",
+        "MANTIS \"RING\""
+      ],
+      "top": [
+        "REGATA \"BOOM\"",
+        "REGATA \"RIDER\"",
+        "REGATA REGULAR  \"FERRUGEM\""
+      ],
+      "bone": [
+        "DAD HAT DESTROYED \"12.12\"",
+        "BONÉ TRUCKER \"DOUBLE CHAIN\"",
+        "TOUCA TRICOT \"VENUS\""
+      ],
+      "bolsa": [
+        "TOTE BAG \"BOOMRAP\"",
+        "BOLSA \"YUMI\"",
+        "BOLSA \"YUMI\""
+      ],
+      "shorts": [
+        "JORTS CAMURÇA \"POCKET\"",
+        "SAIA JEANS \"OZZY\"",
+        "JORTS JEANS \"OZZY\""
+      ],
+      "calca": [
+        "SAIA JEANS \"OZZY\"",
+        "JORTS JEANS \"OZZY\"",
+        "CALÇA JEANS BAGGY \"FADE\""
+      ],
+      "saia": [
+        "SAIA JEANS \"OZZY\""
+      ],
+      "moletom": [
+        "MOLETOM WAFFLE \"TERÇO\"",
+        "CALÇA MOLETOM  \"CATHOLIC\"",
+        "BLUSA MOLETOM  \"CATHOLIC\""
+      ]
+    },
     "price_found": true,
     "min_price": 99.0,
     "max_price": 2400.0,
@@ -1715,6 +2787,19 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Perfect Tee Black"
+      ],
+      "calca": [
+        "Calça Tailored ‘Mescla’"
+      ]
+    },
     "price_found": true,
     "min_price": 79.0,
     "max_price": 249.0,
@@ -1748,13 +2833,25 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Jersey Manga Longa \"Oxia\" (EXO:DUS + AUN)"
+      ],
+      "moletom": [
+        "Moletom \"Rhyzome\" (EXO:DUS + AUN)"
+      ]
+    },
     "price_found": true,
     "min_price": 350.0,
     "max_price": 1100.0,
     "avg_price": 725.0,
     "min_item": "Jersey Manga Longa \"Oxia\" (EXO:DUS + AUN)",
     "max_item": "Moletom \"Rhyzome\" (EXO:DUS + AUN)",
-    "store_url": "https://exodusindex.com",
+    "store_url": "",
     "city": "Bauru",
     "state": "SP",
     "location": "Bauru - SP",
@@ -1777,20 +2874,26 @@
     "categories": [
       "roupas",
       "handmade",
-      "acessorios",
-      "upcycling"
+      "acessorios"
     ],
     "vibes": [
       "artisanal",
-      "upcycling",
-      "experimental"
+      "avantgarde"
     ],
+    "garments": [
+      "acessorio"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Colar Silver Heart"
+      ]
+    },
     "price_found": true,
     "min_price": 102.6,
-    "max_price": 1597.9,
-    "avg_price": 850.25,
+    "max_price": 993.45,
+    "avg_price": 548.02,
     "min_item": "Colar Silver Heart",
-    "max_item": "Vestido Vale Dourado",
+    "max_item": "Vestidão Jardim Lúdico",
     "store_url": "https://fantasiaceleste.com",
     "city": "São Paulo",
     "state": "SP",
@@ -1816,6 +2919,11 @@
       "darkwear",
       "punk"
     ],
+    "garments": [
+      "camiseta",
+      "jaqueta"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 259.0,
     "max_price": 799.0,
@@ -1849,6 +2957,58 @@
       "artisanal",
       "avantgarde"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "bone": [
+        "gorro 4 eyes",
+        "bone crybaby",
+        "bone spider"
+      ],
+      "camiseta": [
+        "polo monstruosa",
+        "camisa homework",
+        "polo manga longa monstruosa"
+      ],
+      "jaqueta": [
+        "sueter kitty",
+        "sueter homework",
+        "sueter ruptura 5w1x3"
+      ],
+      "moletom": [
+        "moletom dalmata",
+        "moletom roblox",
+        "moletom poodle"
+      ],
+      "calca": [
+        "calca chucks",
+        "calca i 3 music",
+        "calca death"
+      ],
+      "vestido": [
+        "vestido troll",
+        "vestido death",
+        "vestido monstruoso"
+      ],
+      "top": [
+        "regata alien",
+        "regata vape",
+        "regata mustache"
+      ],
+      "shorts": [
+        "bermuda babies",
+        "jorts fantasma 1jkdx",
+        "jorts chiclete ghsr3"
+      ]
+    },
     "price_found": true,
     "min_price": 30.0,
     "max_price": 3500.0,
@@ -1880,6 +3040,34 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "shorts"
+    ],
+    "garment_samples": {
+      "bone": [
+        "TOUCA SPORT CINZA",
+        "cap fly bege v2 h9pv2",
+        "cap fly bege v2 h9pv2"
+      ],
+      "calca": [
+        "CALÇA DOUBLE WAIST",
+        "calca double waist 5kxjj",
+        "calca double waist 5kxjj"
+      ],
+      "camiseta": [
+        "polo marrocos preta pre veda",
+        "polo marrocos preta",
+        "polo marrocos preta pre veda"
+      ],
+      "shorts": [
+        "jorts mesh g76jd",
+        "jorts mesh g76jd",
+        "mesh jorts 1uym7"
+      ]
+    },
     "price_found": true,
     "min_price": 59.9,
     "max_price": 297.9,
@@ -1900,6 +3088,49 @@
     "state_y": 474.4
   },
   {
+    "slug": "fruto",
+    "name": "Fruto",
+    "sort_key": "fruto",
+    "handle": "fruto_______",
+    "url": "https://www.instagram.com/fruto_______/",
+    "img": "assets/img/marcas/fruto.jpg",
+    "categories": [
+      "roupas"
+    ],
+    "vibes": [
+      "streetwear",
+      "graphic",
+      "contemporary"
+    ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta Legalize",
+        "Camiseta Blumenau Girls Love My Swag / Anti-War"
+      ]
+    },
+    "price_found": true,
+    "min_price": 130.0,
+    "max_price": 175.0,
+    "avg_price": 152.5,
+    "min_item": "Camiseta Legalize",
+    "max_item": "Camiseta Blumenau Girls Love My Swag / Anti-War",
+    "store_url": "https://www.fruto.art.br",
+    "city": "Blumenau",
+    "state": "SC",
+    "location": "Blumenau - SC",
+    "location_source": "Site fruto.art.br (WhatsApp DDD 47: 47 99756-9602 e coleção autoral Blumenau - SC)",
+    "location_confidence": "high",
+    "lat": -26.9194,
+    "lon": -49.0661,
+    "map_x": 1010.4,
+    "map_y": 951.0,
+    "state_x": 872.6,
+    "state_y": 216.8
+  },
+  {
     "slug": "grama",
     "name": "Grama",
     "sort_key": "grama",
@@ -1907,14 +3138,80 @@
     "url": "https://www.instagram.com/grama____/",
     "img": "assets/img/marcas/grama.jpg",
     "categories": [
-      "roupas",
-      "acessorios"
+      "roupas"
     ],
     "vibes": [
       "contemporary",
-      "minimal",
-      "tailoring"
+      "artisanal"
     ],
+    "garments": [
+      "acessorio",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "calca": [
+        "Calça Disco Marrom",
+        "Calça Nalu Sarja Areia",
+        "CALÇA SUNNY LINHO LISTRAS"
+      ],
+      "vestido": [
+        "Vestido Toranja",
+        "VESTIDO SOLANGE LINHO LISTRA",
+        "VESTIDO SUNNY MELLOW"
+      ],
+      "top": [
+        "BLUSA SAFIRA ELEMENTOS OFF",
+        "BLUSA SAFIRA AZUL",
+        "BLUSA SOLANGE LINHO MARINHO"
+      ],
+      "camiseta": [
+        "CAMISETA LISTRAS SOBREPOSIÇÃO",
+        "BLUSA POLO MELLOW",
+        "CAMISA NORI ELEMENTOS OFF"
+      ],
+      "shorts": [
+        "SHORTS MELLOW MIX",
+        "SHORTS LIS MARINHO",
+        "SHORTS DENIM"
+      ],
+      "saia": [
+        "SAIA NORI LISTRAS",
+        "Saia Crepe Megan",
+        "Calça Saia Miranda"
+      ],
+      "acessorio": [
+        "CAMISETA TIE DYE",
+        "Vestido Cher Bandana",
+        "Meia Xadrez"
+      ],
+      "jaqueta": [
+        "COLETE MELINA DEEP BROWN",
+        "TRENCH COAT CETIM FLORAL",
+        "JAQUETA CORINE DENIM"
+      ],
+      "moletom": [
+        "MOLETOM OLIVIA MILITAR",
+        "Calça Moletom Corine",
+        "Moletom Corine"
+      ],
+      "calcado": [
+        "Sapatilha Grama Listras",
+        "Sapatilha Grama Xadrez"
+      ],
+      "bone": [
+        "Boné Sunny Amarelo",
+        "Boné Solange Marrom"
+      ]
+    },
     "price_found": true,
     "min_price": 48.0,
     "max_price": 3958.0,
@@ -1948,6 +3245,58 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "calca",
+      "camiseta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "CHAVEIRO PELÚCIA GURTÍ",
+        "BRINCO CENTOPEIA",
+        "BRINCO SR GATO"
+      ],
+      "camiseta": [
+        "XYK BABY TEE",
+        "CACHORRO REGULAR TEE - VERMELHA",
+        "CACHORRO REGULAR TEE - ROXA"
+      ],
+      "shorts": [
+        "SHORTS GURTE"
+      ],
+      "bolsa": [
+        "ANA OFF SHOULDER",
+        "TOTE ANA"
+      ],
+      "top": [
+        "REGATA LISTRADA PRETA",
+        "REGATA LISTRADA ROSA",
+        "REGATA LISTRADA AZUL"
+      ],
+      "calca": [
+        "UNISSEX STRAIGHT JEANS GURTE",
+        "MEIA CALÇA CYA",
+        "CALÇA CINTURA BAIXA CINZA NIQUEL"
+      ],
+      "moletom": [
+        "MOLETOM POLO"
+      ],
+      "vestido": [
+        "VESTIDO PONY",
+        "VESTIDO ASSIMÉTRICO VERDE E GRAFITE",
+        "VESTIDO ASSIMÉTRICO MARROM"
+      ],
+      "saia": [
+        "MINI SAIA GATO",
+        "SAIA TULE"
+      ]
+    },
     "price_found": true,
     "min_price": 99.0,
     "max_price": 639.0,
@@ -1968,6 +3317,49 @@
     "state_y": 320.2
   },
   {
+    "slug": "halfoz",
+    "name": "Half Oz",
+    "sort_key": "halfoz",
+    "handle": "halfoz.com.br",
+    "url": "https://www.instagram.com/halfoz.com.br/",
+    "img": "assets/img/marcas/halfoz.jpg",
+    "categories": [],
+    "vibes": [
+      "streetwear",
+      "graphic",
+      "experimental"
+    ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "Bolsa 16 Toneladas"
+      ]
+    },
+    "price_found": true,
+    "min_price": 35.0,
+    "max_price": 499.0,
+    "avg_price": 267.0,
+    "min_item": "Kit de adesivos",
+    "max_item": "Bolsa 16 Toneladas",
+    "store_url": "https://halfoz.com.br",
+    "city": "Curitiba",
+    "state": "PR",
+    "location": "Curitiba - PR",
+    "location_source": "Bio oficial @halfoz.com.br (Curitiba - PR) e registro RDAP halfoz.com.br (Victor Mendes de Mattos)",
+    "location_confidence": "high",
+    "lat": -25.4284,
+    "lon": -49.2733,
+    "map_x": 998.0,
+    "map_y": 929.0,
+    "state_x": 818.0,
+    "state_y": 425.0
+  },
+  {
     "slug": "halt",
     "name": "Halt Fever",
     "sort_key": "halt",
@@ -1979,6 +3371,53 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "jaqueta": [
+        "Drape Heavy Brushed Hooded Parka 600GSM — Red",
+        "Anabaptism Oversized Washed Twill Parka — Military Green",
+        "Drape Heavy Brushed Hooded Parka 600GSM — Red"
+      ],
+      "shorts": [
+        "Pine Frayed Twill Shorts — Oil Camo"
+      ],
+      "calca": [
+        "Dirge Heavy Brushed Baggy Sweatpants 600GSM — Red",
+        "Dirge Heavy Brushed Baggy Sweatpants 600GSM — Black",
+        "Pall Holster Pocket Denim Pants — Washed Black"
+      ],
+      "camiseta": [
+        "Shift Raglan Longline T-Shirt — Grey",
+        "Envoy Boxy T-Shirt — Washed Off-White",
+        "Shrapnel Boxy T-Shirt — Washed Red"
+      ],
+      "top": [
+        "Scrawl Ribbed Tank Top — White",
+        "Scrawl Ribbed Tank Top — Red"
+      ],
+      "bolsa": [
+        "Giant Nomad 3-in-1 Leather Carry Bag — Black",
+        "Giant Nomad 3-in-1 Leather Carry Bag — Red",
+        "Nomad 2-in-1 Denim Carry Bag — Faded Black"
+      ],
+      "acessorio": [
+        "Signal Leather Belt — Red"
+      ],
+      "bone": [
+        "Thorns Cap — Washed",
+        "Thorns Cap — Washed Grey (Gold Embroidery)",
+        "Thorns Cap — Washed Grey (Red Embroidery)"
+      ]
+    },
     "price_found": true,
     "min_price": 119.9,
     "max_price": 900.0,
@@ -2012,6 +3451,50 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "BabyTee PartyClub",
+        "babytee partyclub",
+        "vicious mx longsleeve"
+      ],
+      "moletom": [
+        "Inferno Thrashed Hoodie",
+        "spiked hoodie smacking bitches",
+        "morto dead country hoodie black"
+      ],
+      "calca": [
+        "elite jeans",
+        "elite jeans resinado",
+        "elite jeans raw"
+      ],
+      "saia": [
+        "mini skirt destroy",
+        "mini skirt partyclub",
+        "mini skirt xxx sports team"
+      ],
+      "acessorio": [
+        "cross leather belt black",
+        "cross leather belt brown",
+        "western leather belt black"
+      ],
+      "shorts": [
+        "copia de jorts jeans distressed dark camo",
+        "samael pants raw ocre jeans zipped jorts",
+        "samael pants olive green zipped jorts"
+      ],
+      "jaqueta": [
+        "west jeans jacket copia kxzsm"
+      ]
+    },
     "price_found": true,
     "min_price": 150.0,
     "max_price": 666.0,
@@ -2043,6 +3526,26 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "calcado"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Brinco Prisma",
+        "PULSEIRA MATRIARCA",
+        "PULSEIRA CUMARI"
+      ],
+      "calcado": [
+        "ACESSÓRIO DE TENIS CUMARI",
+        "Acessório de Tênis Aurora",
+        "Acessório de Tênis 1K2Q"
+      ],
+      "calca": [
+        "Acessório de Calça Glacia"
+      ]
+    },
     "price_found": true,
     "min_price": 39.99,
     "max_price": 550.0,
@@ -2076,6 +3579,18 @@
       "minimal",
       "streetwear"
     ],
+    "garments": [
+      "calca",
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta Regular Oda Clan"
+      ],
+      "calca": [
+        "Calça Jeans Balloon Asakusa"
+      ]
+    },
     "price_found": true,
     "min_price": 99.0,
     "max_price": 299.0,
@@ -2107,6 +3622,14 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone"
+    ],
+    "garment_samples": {
+      "bone": [
+        "TOUCA ONÇA PINTADA"
+      ]
+    },
     "price_found": true,
     "min_price": 75.0,
     "max_price": 160.0,
@@ -2140,6 +3663,19 @@
       "darkwear",
       "punk"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Ritual Tee / Hope White Tee (US$ 15)"
+      ],
+      "moletom": [
+        "Witch Hoodie / Mercy Hoodie (US$ 135)"
+      ]
+    },
     "price_found": true,
     "min_price": 87.0,
     "max_price": 783.0,
@@ -2171,6 +3707,78 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "MEIA CANO MÉDIO MONOGRAMA H | PRETA",
+        "CINTO FÍVELA H MINI | VERMELHO",
+        "CINTO FÍVELA H MINI | AZUL"
+      ],
+      "bolsa": [
+        "BOLSA TOTE POCKET \"H\" GRANDE | CAMU",
+        "BOLSA SHOULDER EM COURO EAST-WEST | CARAMELO",
+        "BOLSA SHOULDER EM COURO EAST-WEST | PRETO"
+      ],
+      "shorts": [
+        "BERMUDA LOOSE FIT GANCHO BAIXO ALFAIATARIA| CINZA",
+        "BERMUDA LOOSE FIT GANCHO BAIXO ACETINADA| PRETA",
+        "BERMUDA CÓS ELÁSTICO | ESTAMPA MONOGRAMA"
+      ],
+      "camiseta": [
+        "CAMISETA LOOSE FIT EST. 97 | OFF WHITE",
+        "CAMISETA LOOSE FIT IRONICALLY HOT | AZUL CLARO",
+        "CAMISA MANGA LONGA VISCOSE | ESTAMPA MONOGRAMA"
+      ],
+      "calca": [
+        "CALÇA OVAL TECH | MARROM",
+        "SHORT SAIA ALFAIATARIA | VERMELHO",
+        "SAIA ASSIMÉTRICA ACETINADA | CINZA CHUMBO"
+      ],
+      "saia": [
+        "SHORT SAIA ALFAIATARIA| CINZA CHUMBO",
+        "SHORT SAIA ALFAIATARIA | VERMELHO",
+        "SAIA ASSIMÉTRICA ACETINADA | CINZA CHUMBO"
+      ],
+      "top": [
+        "REGATA WAFFLE | OFF WHITE",
+        "REGATA WAFFLE | PRETO",
+        "REGATA DUPLA | PRETO"
+      ],
+      "bone": [
+        "BONÉ HIST PRETO | LOGO BRANCO",
+        "BONÉ HIST MARROM | LOGO MARROM"
+      ],
+      "jaqueta": [
+        "JAQUETA JEANS RETA LAVAGEM ESCURA",
+        "CAMISA JEANS OVERSIZED MANGA LONGA LAVAGEM DIRTY",
+        "CARDIGAN DE GOLA | CAQUI"
+      ],
+      "moletom": [
+        "MOLETOM BOX RECORTE H | MESCLA",
+        "MOLETOM | MARROM",
+        "MOLETOM | CINZA CHUMBO"
+      ],
+      "calcado": [
+        "CALÇA BOOT CUT DE MALHA | PRETA"
+      ],
+      "vestido": [
+        "VESTIDO TRICOT SLIM TRANSPARENTE | PRETO",
+        "VESTIDO TRICOT SLIM TRANSPARENTE | BRANCO"
+      ]
+    },
     "price_found": true,
     "min_price": 35.6,
     "max_price": 1450.0,
@@ -2204,6 +3812,35 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bone",
+      "calca",
+      "camiseta",
+      "moletom",
+      "top"
+    ],
+    "garment_samples": {
+      "calca": [
+        "'HAVOC' CONVERTIBLE PANTS",
+        "&#039;RIOT&#039; CONVERTIBLE PANTS"
+      ],
+      "top": [
+        "&#039;HIERARCHY&#039; TANK TOP"
+      ],
+      "bone": [
+        "&#039;SANGRIA&#039; BEANIE"
+      ],
+      "camiseta": [
+        "&#039;DRAIN&#039; TEE"
+      ],
+      "acessorio": [
+        "BELT &#039;CARNIVORE&#039;"
+      ],
+      "moletom": [
+        "HOODIE &#039;M4&#039;"
+      ]
+    },
     "price_found": true,
     "min_price": 99.9,
     "max_price": 649.9,
@@ -2231,13 +3868,17 @@
     "url": "https://www.instagram.com/iniquity____/",
     "img": "assets/img/marcas/iniquity.jpg",
     "categories": [
-      "roupas"
+      "roupas",
+      "sob medida"
     ],
     "vibes": [
       "darkwear",
+      "tailoring",
       "streetwear",
       "graphic"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -2271,6 +3912,8 @@
       "streetwear",
       "graphic"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -2304,6 +3947,29 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Silent Hill Tee",
+        "Polo back To black V2"
+      ],
+      "jaqueta": [
+        "Motor Leather Jacket",
+        "Jaqueta Frankenstein",
+        "Knight Bomber Jacket"
+      ],
+      "calca": [
+        "Iron Jeans"
+      ],
+      "moletom": [
+        "Alice Hoodie"
+      ]
+    },
     "price_found": true,
     "min_price": 99.99,
     "max_price": 1500.0,
@@ -2337,13 +4003,15 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": "https://kgstudios.lojavirtualnuvem.com.br",
+    "store_url": "",
     "city": "Santos",
     "state": "SP",
     "location": "Santos - SP",
@@ -2370,6 +4038,10 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "calca"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 369.0,
     "max_price": 369.0,
@@ -2404,6 +4076,30 @@
       "tailoring",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "camiseta",
+      "jaqueta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "CHOPPER TEE",
+        "SAVIOR TEE",
+        "IN MEMORY TEE"
+      ],
+      "jaqueta": [
+        "IN MEMORY JACKET"
+      ],
+      "calca": [
+        "BAGGY JEANS ULTRALIGHT",
+        "BAGGY JEANS DUSTY",
+        "BAGGY JEANS DAYLIGHT"
+      ],
+      "acessorio": [
+        "PUNK BELT"
+      ]
+    },
     "price_found": true,
     "min_price": 119.9,
     "max_price": 649.9,
@@ -2435,6 +4131,47 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "bone": [
+        "Gorro Tricô Lêpre",
+        "Gorro Tricô Lêpre",
+        "Boné Jacquard Lêpre - Grey Camo"
+      ],
+      "moletom": [
+        "Moletom Vintage Drawings",
+        "Moletom zíper tricô \"Jacquard\" - Black",
+        "Moletom Vintage Drawings - Neutral Black"
+      ],
+      "camiseta": [
+        "Black Longsleeve Lêpre",
+        "Camiseta \"Home atelier\" - Off-white",
+        "Camiseta \"Home atelier\" - Black"
+      ],
+      "shorts": [
+        "Bermuda Tricô Lêpre - Black"
+      ],
+      "calca": [
+        "Calça Jeans Lêpre - Light Blue",
+        "Calça Jeans Lêpre - Dark Blue"
+      ],
+      "acessorio": [
+        "Cinto \"Lê Belt Engraved”",
+        "Cinto \"Lê Belt\" Engraved",
+        "Colar em Prata 925 Lêpre"
+      ],
+      "jaqueta": [
+        "Jaqueta Lêpre & Dorgas"
+      ]
+    },
     "price_found": true,
     "min_price": 99.9,
     "max_price": 329.9,
@@ -2468,6 +4205,18 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca"
+    ],
+    "garment_samples": {
+      "bone": [
+        "Touca Jacquard - Losing Grip"
+      ],
+      "calca": [
+        "CALÇA BALLON SACRILEGE"
+      ]
+    },
     "price_found": true,
     "min_price": 115.0,
     "max_price": 550.0,
@@ -2501,6 +4250,8 @@
       "artisanal",
       "avantgarde"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -2532,6 +4283,26 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta LTS Basic / My Eyes (R$ 139,00 cheio)",
+        "CAMISETA LTS WORLD",
+        "CAMISETA LTS GLOBAL"
+      ],
+      "calca": [
+        "Calça Cargo LTS Studios / My Eyes"
+      ],
+      "moletom": [
+        "Moletom Essentials Verde Ervas",
+        "MOLETOM LTS ZIP UP AZUL ROYAL",
+        "Moletom Essentials Grafite"
+      ]
+    },
     "price_found": true,
     "min_price": 118.15,
     "max_price": 520.0,
@@ -2563,6 +4334,8 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -2596,6 +4369,48 @@
       "streetwear",
       "graphic"
     ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "CAMISETA FULL BACK MURAL (OFF WHITE)",
+        "LONGSLEEVE - DEATH CIRCLE (PRETO)",
+        "CAMISETA BOB BOB MARLEY MARLEY (PRETO)"
+      ],
+      "calca": [
+        "CALÇA BALÃO OG (PRETO)",
+        "CALÇA BALÃO OG (PRETO)",
+        "CALÇA BALÃO (CINZA)"
+      ],
+      "moletom": [
+        "BLUSA MOLETOM PORTAL (BRANCO LINHA PRETA)",
+        "BLUSA MOLETOM ENIGMA DO CRISTO (TINTURARIA)",
+        "BLUSA MOLETOM VOCÊ JÁ SONHOU COM A LAURYN? (TINTURARIA)"
+      ],
+      "jaqueta": [
+        "JAQUETA BOMBER - SACRIFÍCIO (LARANJA/FULL-PRINT)"
+      ],
+      "bone": [
+        "BONÉ BASEBALL CAP - 50/50",
+        "BONÉ ABA RETA - TWEED"
+      ],
+      "bolsa": [
+        "CAMISETA MOCHILA OBAMA (PRETO)",
+        "CAMISETA MOCHILA OBAMA (OFF WHITE)",
+        "BOLSA SACOLA PLISSADA (BRANCO)"
+      ],
+      "shorts": [
+        "BERMUDA BALÃO 3/4 LONGA - (PRETO)",
+        "BERMUDA BALÃO 3/4 LONGA - (RISCA DE GIZ)"
+      ]
+    },
     "price_found": true,
     "min_price": 83.65,
     "max_price": 503.2,
@@ -2629,6 +4444,8 @@
       "artisanal",
       "avantgarde"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -2657,16 +4474,25 @@
     "img": "assets/img/marcas/martins.jpg",
     "categories": [
       "roupas",
-      "acessorios",
-      "alfaiataria",
-      "sob medida"
+      "acessorios"
     ],
     "vibes": [
       "avantgarde",
-      "tailoring",
-      "contemporary",
-      "experimental"
+      "streetwear",
+      "tailoring"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "COLAR ESCAPULÁRIO ALEXANDER MCQUEEN"
+      ],
+      "bolsa": [
+        "BOLSA KÔIA - ZEBRA PRETO E BRANCO"
+      ]
+    },
     "price_found": true,
     "min_price": 280.0,
     "max_price": 5890.0,
@@ -2700,6 +4526,8 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -2731,13 +4559,15 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": null,
+    "store_url": "https://www.mldy444.com.br/",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -2762,6 +4592,27 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "jaqueta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Crossword Tee",
+        "Kit-Washed Shirt",
+        "Kage Long Sleeve - Blue"
+      ],
+      "jaqueta": [
+        "Yoroi Denim Jacket",
+        "Oxid Jacket"
+      ],
+      "calca": [
+        "Sabi Denim Pants",
+        "Ura Denim Pants",
+        "Yoake Denim Pants"
+      ]
+    },
     "price_found": true,
     "min_price": 159.0,
     "max_price": 749.0,
@@ -2793,6 +4644,34 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "jaqueta": [
+        "Casaco de Flanela Pandemic"
+      ],
+      "camiseta": [
+        "Camiseta Boxy Tamanduá",
+        "Camiseta Boxy PARAISO",
+        "Baby Tee PARAISO"
+      ],
+      "top": [
+        "Regata Tamanduá"
+      ],
+      "shorts": [
+        "Bermuda PARAISO Sand",
+        "Bermuda PARAISO Coffee"
+      ],
+      "calca": [
+        "Calça Cargo FlowerS"
+      ]
+    },
     "price_found": true,
     "min_price": 75.0,
     "max_price": 559.99,
@@ -2824,6 +4703,18 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "shorts": [
+        "$PARKO Shorts Black / Grey"
+      ],
+      "moletom": [
+        "$PARKO Hoodie / Zip Up Hoodie"
+      ]
+    },
     "price_found": true,
     "min_price": 209.0,
     "max_price": 299.0,
@@ -2858,6 +4749,8 @@
       "punk",
       "graphic"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -2889,6 +4782,52 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "SAMPLE - CARTEIRA NAICE MONOGRAMA",
+        "carteira naice monograma 1ezs2",
+        "carteira naice monograma 1ezs2"
+      ],
+      "jaqueta": [
+        "JAQUETA NAICE MACK",
+        "jaqueta la haine pc1ir",
+        "jaqueta naice mack bijp3"
+      ],
+      "acessorio": [
+        "anel barcelona 76hqt",
+        "cinto monograma preto 18ppg",
+        "cinto monograma rosa 135jt"
+      ],
+      "moletom": [
+        "calca moletom cinza 8kifk",
+        "hoodie ziper 2n cinza",
+        "hoodie ziper cbf idw6o"
+      ],
+      "calca": [
+        "calca moletom cinza 8kifk",
+        "calca naice mack 2pggq",
+        "calca moletom cinza 8kifk"
+      ],
+      "camiseta": [
+        "camiseta p s g off white 39vlx",
+        "camiseta p s g preta 13vpk",
+        "camiseta asas off white 1pkcq"
+      ],
+      "bone": [
+        "touca tricot ncc cinza 13l88",
+        "touca tricot ncc preta 1fwaj",
+        "touca tricot ncc cinza 13l88"
+      ]
+    },
     "price_found": true,
     "min_price": 49.0,
     "max_price": 349.0,
@@ -2924,6 +4863,11 @@
       "punk",
       "graphic"
     ],
+    "garments": [
+      "acessorio",
+      "camiseta"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 99.0,
     "max_price": 6700.0,
@@ -2955,6 +4899,16 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Choker Madrepérola Lunna",
+        "colar moon pvjqi",
+        "colar pearl ring 1z0tm"
+      ]
+    },
     "price_found": true,
     "min_price": 89.0,
     "max_price": 1299.0,
@@ -2986,13 +4940,25 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca"
+    ],
+    "garment_samples": {
+      "bone": [
+        "AG DESTROYED CAP"
+      ],
+      "calca": [
+        "N-CARGO PANTS [Dark]"
+      ]
+    },
     "price_found": true,
     "min_price": 159.0,
     "max_price": 459.0,
     "avg_price": 309.0,
     "min_item": "AG DESTROYED CAP",
     "max_item": "N-CARGO PANTS [Dark]",
-    "store_url": "https://www.nimbocreations.com",
+    "store_url": "",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -3020,6 +4986,8 @@
       "avantgarde",
       "cyber"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -3054,6 +5022,36 @@
       "avantgarde",
       "artisanal"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta | Barking",
+        "Camiseta | Striker | Off-white",
+        "Camiseta | Striker | Preto"
+      ],
+      "jaqueta": [
+        "Jaqueta Bomber | Brutalismus | Off-white"
+      ],
+      "moletom": [
+        "Hybrid : Moletom [ Preto ]",
+        "Hybrid : Moletom [ Chumbo ]",
+        "Hybrid : Moletom [ Bordô ]"
+      ],
+      "calca": [
+        "Calça : Hybrid Moletom [ Preto ]",
+        "Calça : Hybrid Moletom [ Chumbo ]",
+        "Calça : Hybrid Moletom [ Bordô ]"
+      ],
+      "shorts": [
+        "Bermuda | Rips"
+      ]
+    },
     "price_found": true,
     "min_price": 210.0,
     "max_price": 1500.0,
@@ -3085,6 +5083,44 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "jaqueta": [
+        "Memories Jacket Grey",
+        "National Sweater",
+        "National Sweater"
+      ],
+      "camiseta": [
+        "The Last Supper 2.0 &#8211; Regular Tee Preta",
+        "The Last Supper 2.0 &#8211; Regular Tee Branca",
+        "Badge Cream &#8211; Waffle Longsleeve"
+      ],
+      "bolsa": [
+        "Bag Crochê",
+        "Bag Crochê",
+        "Bag Crochê"
+      ],
+      "bone": [
+        "The Eyes &#8211; Crochet Hat Vanilla",
+        "The Eyes &#8211; Crochet Hat Blue",
+        "100% Jesus &#8211; Touca Azul"
+      ],
+      "calcado": [
+        "Boots Off White &#8211; Regular Tee",
+        "Boots Off White &#8211; Regular Tee",
+        "Boots Off White &#8211; Regular Tee"
+      ],
+      "moletom": [
+        "1% Chance, 99% Fé &#8211; Hoodie"
+      ]
+    },
     "price_found": true,
     "min_price": 49.0,
     "max_price": 459.0,
@@ -3120,6 +5156,62 @@
       "artisanal",
       "darkwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Colar Cutis",
+        "colar cutis"
+      ],
+      "jaqueta": [
+        "Jaqueta Xeno",
+        "casacos e jaquetas",
+        "blazer arac"
+      ],
+      "bone": [
+        "touca chiro",
+        "touca visus",
+        "touca osseus"
+      ],
+      "top": [
+        "top piche 2",
+        "top cutis"
+      ],
+      "saia": [
+        "saia xeno"
+      ],
+      "camiseta": [
+        "camisas e camisetas",
+        "baby tee griff",
+        "baby tee ink 1"
+      ],
+      "bolsa": [
+        "bolsas",
+        "bolsa gon 1",
+        "bolsa gon preta"
+      ],
+      "vestido": [
+        "vestidos"
+      ],
+      "calca": [
+        "calcas e shorts"
+      ],
+      "shorts": [
+        "calcas e shorts",
+        "bermuda capillus",
+        "bermuda escam"
+      ]
+    },
     "price_found": true,
     "min_price": 164.0,
     "max_price": 4365.0,
@@ -3155,6 +5247,31 @@
       "tailoring",
       "darkwear"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "camiseta",
+      "shorts"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "[AZURATH SILVER BRACELET]",
+        "aceron white bracelet xfskl",
+        "azrath black bracelet 1tcws"
+      ],
+      "calca": [
+        "onyx zipknee bootcut pants qvjq4",
+        "onyx alcero flare 19upe",
+        "fivezip pants 1fjj7"
+      ],
+      "shorts": [
+        "onyx azrael shorts 1j6pv"
+      ],
+      "camiseta": [
+        "iron longsleeve 1mezf",
+        "iron tshirt 1izfj"
+      ]
+    },
     "price_found": true,
     "min_price": 135.0,
     "max_price": 750.0,
@@ -3190,6 +5307,12 @@
       "artisanal",
       "punk"
     ],
+    "garments": [
+      "bolsa",
+      "camiseta",
+      "top"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 50.0,
     "max_price": 223.3,
@@ -3224,6 +5347,67 @@
       "contemporary",
       "gorpcore"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "I WISH TEE OFF WHITE",
+        "DT2 WAFFLE LS VENTIL - BLACK",
+        "DT2 WAFFLE ZIP UP VENTIL - BLACK"
+      ],
+      "jaqueta": [
+        "TOBI LEATHER LONG COAT BLACK",
+        "DT2 POST WORK JACKET - CAMOUFLAGE",
+        "OBA WORK JACKET - GREEN"
+      ],
+      "top": [
+        "DT2 SEAMLESS SPORTS BRA BLACK",
+        "DT2 POST WORK JACKET - CAMOUFLAGE",
+        "DT2 DRUMMER PACE - CAMO"
+      ],
+      "shorts": [
+        "DT2 SEAMLESS SHORT BODYSUIT BLACK",
+        "DT2 DOUBLE LAYERS SHORTS VELVET - BLACK",
+        "PAPER SHORTS - GREY"
+      ],
+      "calca": [
+        "DT2 HIDEKI PANTS VELVET - BLACK",
+        "DT2 WAFFLE PANTS - BLACK",
+        "DT2 WAFFLE ZIP UP VENTIL - BROWN"
+      ],
+      "acessorio": [
+        "DK BRACELET GREEN JADE - GOLD",
+        "DK BRACELET TIGER'S EYE - GOLD",
+        "DK BRACELET BLACK TOURMALINE - GOLD"
+      ],
+      "calcado": [
+        "BUNNY TOMO V2 SHOES LEATHER - BLACK",
+        "TEXACO BOOTS V2 - DIRTY WHITE",
+        "TEXACO BOOTS V2 - DUST BROWN"
+      ],
+      "moletom": [
+        "RIPPED ZIP HOODIE STONE - BROWN"
+      ],
+      "bone": [
+        "BR-01 V2 LEATHER TOE CAP LOW - LIGHT BLACK",
+        "BR-01 V2 CANVAS TOE CAP LOW LIGHT - BLACK"
+      ],
+      "bolsa": [
+        "IDO STEEL CABLE CLUTCH PHONE CASE",
+        "IDO STEEL CABLE PHONE CASE",
+        "IDO STEEL CABLE KEY HOLDER"
+      ]
+    },
     "price_found": true,
     "min_price": 360.0,
     "max_price": 9000.0,
@@ -3257,6 +5441,8 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -3290,6 +5476,30 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "Manifesto Mailman Leather Bag",
+        "Manifesto Mailman Leather Bag"
+      ],
+      "camiseta": [
+        "Manifesto Working Shirt",
+        "Cowboyfriends T-shirt",
+        "Jesus Christ Was a Cowboy Button Shirt"
+      ],
+      "bone": [
+        "Captory"
+      ],
+      "calca": [
+        "Saint Denis Flare Trousers",
+        "Dear Horse Jeans Trousers"
+      ]
+    },
     "price_found": true,
     "min_price": 49.0,
     "max_price": 649.0,
@@ -3324,6 +5534,70 @@
       "contemporary",
       "gorpcore"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Piet E.E.L Chaveiro - Zamac Vintage",
+        "Cinto PIET Nation - Preto",
+        "Piet E.E.L Meia - Preta"
+      ],
+      "bolsa": [
+        "Mochila Sling Piet + Oakley - Olive Green/Preto",
+        "Cargo Canvas Tote Bag - Olive",
+        "Cargo Canvas Tote Bag - Black"
+      ],
+      "camiseta": [
+        "Camiseta Sub-cultural Networking - Preta",
+        "Camiseta PIET Nation 2.0",
+        "Camiseta PIET First Rate Imitators - Bone White"
+      ],
+      "bone": [
+        "Boné PIET Union Made",
+        "Camiseta PIET First Rate Imitators - Bone White",
+        "Boné PIET F.C. Autógrafo"
+      ],
+      "top": [
+        "Camiseta Sleeveless PIET Peace&Love - Verde",
+        "Camiseta Sleeveless PIET Peace&Love - Vintage Black",
+        "Camiseta Sleeveless PIET Peace&Love - Bege"
+      ],
+      "shorts": [
+        "Bermuda Chino - Xadrez",
+        "Everyday Short - Pinstripe",
+        "Everyday Short - Blue Punnet"
+      ],
+      "calca": [
+        "Everyday Pants -  Camouflage  Blue",
+        "Everyday Pants -  Pinstripe",
+        "Calça Mesh Camo"
+      ],
+      "jaqueta": [
+        "Jaqueta Double Face Camo",
+        "Colete MA-1 - Preto",
+        "Colete MA-1 - Verde"
+      ],
+      "calcado": [
+        "Hoof Sneakers Piet + Oakley - Blackout",
+        "Hoof Zip Boots Piet + Oakley - Khaki",
+        "Soccer Derby PIET - Guava"
+      ],
+      "moletom": [
+        "Moletom Distressed  - Bege",
+        "Moletom Piet + A.MAR - Marinho",
+        "Moletom PIET First Rate Imitators - Sand Wash Guava"
+      ]
+    },
     "price_found": true,
     "min_price": 99.0,
     "max_price": 1199.9,
@@ -3355,6 +5629,16 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "T-SHIRT DESTROYCAPITALISM",
+        "T-SHIRT DESTROYCAPITALISM",
+        "T-SHIRT NOSFERATU"
+      ]
+    },
     "price_found": true,
     "min_price": 89.9,
     "max_price": 89.9,
@@ -3388,6 +5672,31 @@
       "minimal",
       "streetwear"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "moletom"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta \"Heaven\" Preta",
+        "Camiseta \"Soldier\" Branca",
+        "Camiseta \"Puma\" Preta"
+      ],
+      "moletom": [
+        "Zip-Hoodie \"Seventh\" Preto",
+        "Hoodie \"Trashed\" Smoke",
+        "Zip-Hoodie \"Seventh\" Preto"
+      ],
+      "calca": [
+        "Calça \"Scars\" v2 Blackout",
+        "Calça \"Scars\" LooseFit"
+      ],
+      "bone": [
+        "Boné \"Forever\" Digital Camo"
+      ]
+    },
     "price_found": true,
     "min_price": 219.9,
     "max_price": 439.9,
@@ -3421,6 +5730,79 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "MARUÚ PASSENGER BIG LEATHER BAG BLACK",
+        "FIODOR BLACK",
+        "FIODOR CLASSIC"
+      ],
+      "top": [
+        "LINEN DOUBLE TOP WHITE",
+        "LINEN DOUBLE TOP BLACK",
+        "DAILY PACK LOOSE TANK OFF WHITE"
+      ],
+      "jaqueta": [
+        "SHEER ORGANZA JACKET OFF WHITE",
+        "TAILORING LONG COAT MELANGE BEIGE",
+        "TAILORING LONG COAT CHARCOAL"
+      ],
+      "shorts": [
+        "BLOOMER COTTON SHORTS OFF WHITE",
+        "BLOOMER COTTON SHORTS BLACK",
+        "TAILORING MICROSHORTS MELANGE BEIGE"
+      ],
+      "vestido": [
+        "TAILORING DROPWAIST MICRODRESS MELANGE BEIGE",
+        "TAILORING DROPWAIST MICRODRESS CHARCOAL"
+      ],
+      "saia": [
+        "SHEER ORGANZA PENCIL SKIRT OFF WHITE",
+        "SHEER ORGANZA PENCIL SKIRT BLACK"
+      ],
+      "acessorio": [
+        "FRINGED BAG CHARM MALBEC",
+        "FRINGED BAG CHARM METALIC GRAPHITE",
+        "FRINGED LEATHER BELT TURQUOISE"
+      ],
+      "calca": [
+        "COTTON KANVAS DISTRESSED BOOTCUT PANTS BLACK",
+        "COTTON KANVAS DISTRESSED BOOTCUT PANTS OFF WHITE",
+        "DAILY PARACHUTE TROUSERS"
+      ],
+      "camiseta": [
+        "EVENING SHIRT STRIPPED YELLOW",
+        "EVENING SHIRT BLACK",
+        "PARNAÍBA CHORE SHIRT MILITARY GREEN"
+      ],
+      "bone": [
+        "SLICED 2.0 DAD HAT OFF WHITE",
+        "SLICED 2.0 DAD HAT MAUVE",
+        "SLICED 2.0 DAD HAT BLACK"
+      ],
+      "moletom": [
+        "OMEGA ZIP HOODIE BLACK",
+        "OMEGA ZIP HOODIE NAVY BLUE",
+        "BUTTON UP ZIPPED HOODIE MELANGE TABACO"
+      ],
+      "calcado": [
+        "DOOM CHELSEA BOOTS SUEDE BLACK",
+        "DOOM CHELSEA BOOTS LEATHER BLACK"
+      ]
+    },
     "price_found": true,
     "min_price": 199.9,
     "max_price": 1900.0,
@@ -3441,37 +5823,6 @@
     "state_y": 422.8
   },
   {
-    "slug": "rapha",
-    "name": "Rapha",
-    "sort_key": "rapha",
-    "handle": "rapha___________",
-    "url": "https://www.instagram.com/rapha___________/",
-    "img": "assets/img/marcas/rapha.jpg",
-    "categories": [],
-    "vibes": [
-      "streetwear",
-      "contemporary"
-    ],
-    "price_found": true,
-    "min_price": 39.0,
-    "max_price": 269.0,
-    "avg_price": 154.0,
-    "min_item": "Black Bandana",
-    "max_item": "JORTS WASHED DENIM",
-    "store_url": "https://rapha.fashion",
-    "city": "São Paulo",
-    "state": "SP",
-    "location": "São Paulo - SP",
-    "location_source": "Site (/pages/contact - Rua Girassol, 801, Vila Madalena, CEP 05433-001, CNPJ 36.432.062/0001-10)",
-    "location_confidence": "high",
-    "lat": -23.5505,
-    "lon": -46.6333,
-    "map_x": 1084,
-    "map_y": 868.5,
-    "state_x": 648.4,
-    "state_y": 312.8
-  },
-  {
     "slug": "reborn",
     "name": "Reborn Studio",
     "sort_key": "reborn",
@@ -3483,6 +5834,34 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "top"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "BABY TEE REBORN LOGO - OFF WHITE",
+        "Camiseta Pixote",
+        "Camiseta Sin Miedo"
+      ],
+      "calca": [
+        "CALÇA TRAKCSUIT AZUL",
+        "CALÇA TRAKCSUIT AZUL"
+      ],
+      "bolsa": [
+        "Bolsa Third World"
+      ],
+      "top": [
+        "Regata Reckless Habits"
+      ],
+      "bone": [
+        "Boné Pearl",
+        "Gorro scientist"
+      ]
+    },
     "price_found": true,
     "min_price": 59.96,
     "max_price": 221.4,
@@ -3514,6 +5893,21 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "camiseta",
+      "shorts"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "CAMISETA BRANCA REFINE BORDADO",
+        "CAMISETA BRANCA REFINE BORDADO",
+        "CAMISETA PRETA REFINE BORDADO"
+      ],
+      "shorts": [
+        "Jorts RustEdge Stone",
+        "Jorts RustEdge Índigo"
+      ]
+    },
     "price_found": true,
     "min_price": 109.0,
     "max_price": 369.9,
@@ -3547,6 +5941,10 @@
       "darkwear",
       "avantgarde"
     ],
+    "garments": [
+      "acessorio"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 239.9,
     "max_price": 239.9,
@@ -3580,6 +5978,8 @@
       "darkwear",
       "punk"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -3613,6 +6013,8 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -3647,6 +6049,8 @@
       "contemporary",
       "avantgarde"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -3678,6 +6082,40 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "moletom": [
+        "\"THE S\" Moletom Zíper",
+        "\"ARMY GREEN\" HOODIE",
+        "\"THE S\" Moletom Zíper"
+      ],
+      "shorts": [
+        "\"3S\" BLUE NAVY MESH SHORTS",
+        "\"SPIKE LOGO \" Shorts Mesh Estampado"
+      ],
+      "calca": [
+        "\"ARMY GREEN\" PANTS"
+      ],
+      "camiseta": [
+        "\"710 ZAZA\" Camiseta",
+        "\"18CQA\" Camiseta",
+        "\"LASAGNA\" Camiseta"
+      ],
+      "bone": [
+        "\"THE S\" Boné Fitted",
+        "\"SPIKE\" Boné Running"
+      ],
+      "top": [
+        "\"13TH\" Regata Muscle"
+      ]
+    },
     "price_found": true,
     "min_price": 99.9,
     "max_price": 299.9,
@@ -3711,13 +6149,21 @@
       "darkwear",
       "punk"
     ],
+    "garments": [
+      "moletom"
+    ],
+    "garment_samples": {
+      "moletom": [
+        "Moletom Ceifador"
+      ]
+    },
     "price_found": true,
     "min_price": 190.0,
     "max_price": 666.0,
     "avg_price": 428.0,
     "min_item": "Trucker Santa Peste / Peste Kid",
     "max_item": "Moletom Ceifador",
-    "store_url": "https://www.santapeste.com",
+    "store_url": "",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -3745,13 +6191,15 @@
       "darkwear",
       "avantgarde"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": null,
+    "store_url": "https://www.sarcophagus.com.br/",
     "city": "Bauru",
     "state": "SP",
     "location": "Bauru - SP",
@@ -3763,6 +6211,72 @@
     "map_y": 861.3,
     "state_x": 555.2,
     "state_y": 297.2
+  },
+  {
+    "slug": "scorpy",
+    "name": "Scorpy",
+    "sort_key": "scorpy",
+    "handle": "scorpy__________",
+    "url": "https://www.instagram.com/scorpy__________/",
+    "img": "assets/img/marcas/scorpy.jpg",
+    "categories": [],
+    "vibes": [
+      "upcycling",
+      "artisanal",
+      "punk",
+      "streetwear"
+    ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "calcado",
+      "camiseta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "saia": [
+        "SAIA SOAD®",
+        "SAIA SOAD®",
+        "SAIA SOAD®"
+      ],
+      "camiseta": [
+        "TUBE TOP SOAD®",
+        "TUBE TOP SOAD®",
+        "TUBE TOP SOAD®"
+      ],
+      "top": [
+        "TUBE TOP SOAD®",
+        "TUBE TOP SOAD®",
+        "TUBE TOP SOAD®"
+      ],
+      "bolsa": [
+        "BOLSA THE BODY®",
+        "BOLSA DENTES®",
+        "BOLSA THE SHINING®"
+      ]
+    },
+    "price_found": true,
+    "min_price": 99.9,
+    "max_price": 269.99,
+    "avg_price": 184.94,
+    "min_item": "TUBE TOP SOAD®",
+    "max_item": "CONJUNTO SCORPY®",
+    "store_url": "https://www.scorpy.com.br",
+    "city": "Manaus",
+    "state": "AM",
+    "location": "Manaus - AM",
+    "location_source": "Catálogo e marcações oficiais @scorpy__________ em Manaus - AM",
+    "location_confidence": "medium",
+    "lat": -3.119,
+    "lon": -60.0217,
+    "map_x": 796.5,
+    "map_y": 486.0,
+    "state_x": 718.0,
+    "state_y": 289.0
   },
   {
     "slug": "sczosix",
@@ -3779,6 +6293,15 @@
       "gorpcore",
       "experimental"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "jaqueta",
+      "shorts"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 60.0,
     "max_price": 700.0,
@@ -3813,6 +6336,19 @@
       "tailoring",
       "darkwear"
     ],
+    "garments": [
+      "acessorio",
+      "calca",
+      "jaqueta"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "secta black bracelet"
+      ],
+      "jaqueta": [
+        "secta blackmary jacket"
+      ]
+    },
     "price_found": true,
     "min_price": 147.0,
     "max_price": 1729.0,
@@ -3844,6 +6380,14 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone"
+    ],
+    "garment_samples": {
+      "bone": [
+        "JAGUAR BEANIE"
+      ]
+    },
     "price_found": true,
     "min_price": 49.9,
     "max_price": 599.9,
@@ -3875,6 +6419,16 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "SHFTDSNT/NARCISSIST_01:BLACK [BABY] TEE",
+        "SHFTDSNT/NARCISSIST_01:BLACK TEE",
+        "SHFTDSNT/NBA_01:BLACK [BABY] TEE"
+      ]
+    },
     "price_found": true,
     "min_price": 109.0,
     "max_price": 159.0,
@@ -3907,6 +6461,18 @@
       "punk",
       "graphic"
     ],
+    "garments": [
+      "calca",
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Say No To Sin Tee Black"
+      ],
+      "calca": [
+        "BLOOD LEATHER PANTS"
+      ]
+    },
     "price_found": true,
     "min_price": 230.0,
     "max_price": 400.0,
@@ -3940,6 +6506,14 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Camiseta Slub Raw Hem"
+      ]
+    },
     "price_found": true,
     "min_price": 260.0,
     "max_price": 1200.0,
@@ -3973,13 +6547,15 @@
       "artisanal",
       "avantgarde"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": null,
+    "store_url": "https://www.sobersince2009.com.br/",
     "city": "Bauru",
     "state": "SP",
     "location": "Bauru - SP",
@@ -4004,6 +6580,10 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "camiseta"
+    ],
+    "garment_samples": {},
     "price_found": true,
     "min_price": 47.7,
     "max_price": 467.35,
@@ -4035,6 +6615,61 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "calca": [
+        "Calça Desvio",
+        "Calça Desvio",
+        "Calça de Linho Lar"
+      ],
+      "camiseta": [
+        "Camiseta Over Flores de Casa",
+        "Camisa de Linho Tradição",
+        "Camiseta Baby Look Ternura"
+      ],
+      "top": [
+        "Regata Refúgio",
+        "Regata Libre",
+        "Regata Cuerpo"
+      ],
+      "shorts": [
+        "Shorts Poda",
+        "Shorts Vazio",
+        "Shorts Camino"
+      ],
+      "saia": [
+        "Saia Brecha",
+        "Shorts Saia Virada de Jogo"
+      ],
+      "acessorio": [
+        "Cinto Couro Liso Stans",
+        "Cinto Croco Stans",
+        "Meia Bordada Sopro"
+      ],
+      "bolsa": [
+        "Porta Cartão Stans",
+        "Calça de Sarja Bag Apito"
+      ],
+      "moletom": [
+        "Moletom Precio",
+        "Regata Machão Oração",
+        "Camiseta Boxy Casitas"
+      ],
+      "jaqueta": [
+        "Jaqueta de Cotele Capitão",
+        "Jaqueta de Couro Convocação"
+      ]
+    },
     "price_found": true,
     "min_price": 79.0,
     "max_price": 449.0,
@@ -4055,6 +6690,41 @@
     "state_y": 364.8
   },
   {
+    "slug": "soulsco",
+    "name": "Souls Co",
+    "sort_key": "souls co",
+    "handle": "souls__co",
+    "url": "https://www.instagram.com/souls__co/",
+    "img": "assets/img/marcas/soulsco.jpg",
+    "categories": [
+      "roupas"
+    ],
+    "vibes": [
+      "streetwear",
+      "contemporary"
+    ],
+    "garments": [],
+    "garment_samples": {},
+    "price_found": false,
+    "min_price": null,
+    "max_price": null,
+    "avg_price": null,
+    "min_item": "",
+    "max_item": "",
+    "store_url": null,
+    "city": "São Paulo",
+    "state": "SP",
+    "location": "São Paulo - SP",
+    "location_source": "Instagram @souls__co (marca independente brasileira)",
+    "location_confidence": "low",
+    "lat": -23.5505,
+    "lon": -46.6333,
+    "map_x": 1057.1,
+    "map_y": 879.3,
+    "state_x": 771.8,
+    "state_y": 377.7
+  },
+  {
     "slug": "sow",
     "name": "State of Wonder",
     "sort_key": "sow",
@@ -4068,6 +6738,63 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "top": [
+        "Adidas Tank (S)",
+        "T-Funk Hi S X Tati - High-Top Skate Shoes (11US)",
+        "Cropped Workwear Jacket"
+      ],
+      "jaqueta": [
+        "ASYM Jacket I",
+        "Reversible Fleece RANSOM - M / L",
+        "Surreal Stretchy Fleece - L"
+      ],
+      "bolsa": [
+        "Flipside, reversible tote bag (green)",
+        "Flipside, reversible tote bag (grey)",
+        "Flipside, reversible tote bag (blue and white)"
+      ],
+      "camiseta": [
+        "Slate, shirt",
+        "Basecamp, shirt",
+        "Alpenglow, shirt"
+      ],
+      "shorts": [
+        "Sideline, shorts (off-white)",
+        "Sideline, shorts (black)",
+        "Scramble, jeans (blue)"
+      ],
+      "calca": [
+        "Scramble, jeans (blue)",
+        "Scramble, jeans (black)",
+        "Rework, jeans (blue)"
+      ],
+      "moletom": [
+        "Siberia Hills Hoodie - XL (oversized)",
+        "Cargo Hoodie - XL",
+        "Thrashed Crewneck Hoodie - L/XL"
+      ],
+      "bone": [
+        "Green Camo Reversible Beanie",
+        "Black Camo Reversible Beanie",
+        "Nike SB Dunks Low Bone (11US)"
+      ],
+      "calcado": [
+        "T-Funk Hi S X Tati - High-Top Skate Shoes (11US)",
+        "Hogan Shoes (11US)"
+      ]
+    },
     "price_found": true,
     "min_price": 59.0,
     "max_price": 399.0,
@@ -4099,6 +6826,36 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "jaqueta": [
+        "'REPLICA' BOMBER JACKET",
+        "'REPLICA' BOMBER JACKET"
+      ],
+      "camiseta": [
+        "'ARAME' REGULAR T-SHIRT",
+        "'FIVE SPICE POWDER' RELAXED TEE",
+        "'TILTED CAR' RELAXED TEE"
+      ],
+      "top": [
+        "'ARAME' REGULAR T-SHIRT"
+      ],
+      "calca": [
+        "ICE GREEN JEANS - REGULAR FIT",
+        "WIDE COTTON TECH PANTS - PRÉ-VENDA"
+      ],
+      "shorts": [
+        "WIDE PLAID SHORTS",
+        "WIDE CANVAS SHORTS - OLIVE GREEN",
+        "WIDE CANVAS SHORTS - BLACK"
+      ]
+    },
     "price_found": true,
     "min_price": 90.0,
     "max_price": 699.0,
@@ -4130,6 +6887,40 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "moletom",
+      "shorts"
+    ],
+    "garment_samples": {
+      "shorts": [
+        "BERMUDA 3/4 LONGA &quot;PRETO&quot;",
+        "BERMUDA 3/4 LONGA &quot;XADREZ&quot;",
+        "BERMUDA 3/4 LONGA &quot;RISCA&quot;"
+      ],
+      "bone": [
+        "Emblem Denim Dad Cap",
+        "PEACE DADDY CAP &quot;CINZA&quot;",
+        "PEACE DADDY CAP &quot;VERDE&quot;"
+      ],
+      "moletom": [
+        "&quot;FLAME&quot; BAGGY HOODIE",
+        "&quot;CITY&quot; BAGGY HOODIE",
+        "&quot;LION&quot; BAGGY HOODIE"
+      ],
+      "calca": [
+        "&quot;FLAME&quot; BAGGY HOODIE",
+        "&quot;CITY&quot; BAGGY HOODIE",
+        "&quot;LION&quot; BAGGY HOODIE"
+      ],
+      "camiseta": [
+        "BOXY POLO LONGA (BRANCA)",
+        "BOXY POLO LONG (PRETA)",
+        "&quot;DESTROY&quot; CAMISETA MOLETOM"
+      ]
+    },
     "price_found": true,
     "min_price": 79.0,
     "max_price": 259.0,
@@ -4165,12 +6956,41 @@
       "graphic",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "camiseta",
+      "saia",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "top": [
+        "Regata Polkadots",
+        "top orquídea"
+      ],
+      "camiseta": [
+        "T-Shirt Vivienne Westwood",
+        "baby tee cereja do bolo",
+        "Meditating Baby Tee"
+      ],
+      "vestido": [
+        "vestido tulipa negra",
+        "vestido camélia"
+      ],
+      "saia": [
+        "saia dália",
+        "saia mandacaru"
+      ],
+      "acessorio": [
+        "colar flor de estrela"
+      ]
+    },
     "price_found": true,
-    "min_price": 28.0,
-    "max_price": 540.0,
-    "avg_price": 284.0,
-    "min_item": "Faixas Polka Dots",
-    "max_item": "Vestido Tulipa Negra",
+    "min_price": 110.0,
+    "max_price": 480.0,
+    "avg_price": 295.0,
+    "min_item": "Regata Polkadots",
+    "max_item": "T-Shirt Vivienne Westwood",
     "store_url": "https://usestacci.com.br",
     "city": "Uberaba",
     "state": "MG",
@@ -4197,9 +7017,47 @@
     ],
     "vibes": [
       "contemporary",
-      "minimal",
-      "graphic"
+      "artisanal"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "camiseta",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "saia": [
+        "Saia Brasília",
+        "Saia Brasília",
+        "Saia São Paulo"
+      ],
+      "top": [
+        "Kit tops",
+        "Kit tops",
+        "Top Minas"
+      ],
+      "shorts": [
+        "Short Avó",
+        "Short Minas",
+        "Mãe Mini Shorts"
+      ],
+      "camiseta": [
+        "Camiseta Sky",
+        "Camiseta Earth"
+      ],
+      "bolsa": [
+        "Bolsa Brasília",
+        "Bolsa Mãe",
+        "Bolsa Avó"
+      ],
+      "vestido": [
+        "Vestido Sky",
+        "Vestido Earth"
+      ]
+    },
     "price_found": true,
     "min_price": 270.0,
     "max_price": 755.0,
@@ -4220,6 +7078,84 @@
     "state_y": 421.3
   },
   {
+    "slug": "svarchive",
+    "name": "SV Archive",
+    "sort_key": "svarchive",
+    "handle": "sv.archive_____________",
+    "url": "https://www.instagram.com/sv.archive_____________/",
+    "img": "assets/img/marcas/svarchive.jpg",
+    "categories": [],
+    "vibes": [
+      "streetwear",
+      "archive",
+      "graphic",
+      "darkwear"
+    ],
+    "garments": [
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "calca": [
+        "Scarlet Venom Shorts",
+        "Tactical Cargo Pants",
+        "Blood Red Flare Pants"
+      ],
+      "shorts": [
+        "Scarlet Venom Shorts",
+        "Acid Python Shorts"
+      ],
+      "bone": [
+        "Cap Maison Ref Taylor 1/1",
+        "Boné Trucker Sv Archive",
+        "Boné Trucker Street Verse"
+      ],
+      "camiseta": [
+        "Crimson Zip Jacket",
+        "Boné Trucker Sv Archive",
+        "Boné trucker Sasuske"
+      ],
+      "jaqueta": [
+        "Crimson Zip Jacket",
+        "Camiseta Nascido para matar (Full metal jacket ) 4.0",
+        "Camiseta Nascido para matar (Full metal jacket ) 3.0"
+      ],
+      "moletom": [
+        "moletom playboi carti",
+        "Moletom Justin e Jaden",
+        "Moletom Around the world"
+      ],
+      "top": [
+        "Regata oversize Jason",
+        "Baby look top hot to be your ex",
+        "Regata Suga"
+      ]
+    },
+    "price_found": true,
+    "min_price": 99.0,
+    "max_price": 10000.0,
+    "avg_price": 5049.5,
+    "min_item": "Camisa cat",
+    "max_item": "Camisa Eu nasci para ser um NPC",
+    "store_url": "https://www.streetverse.com.br",
+    "city": "Manaus",
+    "state": "AM",
+    "location": "Manaus - AM",
+    "location_source": "Site streetverse.com.br / CNPJ 52.746.394/0001-25 (Joabe Victhor Ramos Sales - Manaus/AM)",
+    "location_confidence": "high",
+    "lat": -3.119,
+    "lon": -60.0217,
+    "map_x": 789.5,
+    "map_y": 481.2,
+    "state_x": 701.0,
+    "state_y": 280.0
+  },
+  {
     "slug": "estudioteia",
     "name": "Teia",
     "sort_key": "teia",
@@ -4233,6 +7169,8 @@
       "experimental",
       "streetwear"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -4254,28 +7192,29 @@
   },
   {
     "slug": "theybs",
-    "name": "Theybs",
+    "name": "Ateliê Theybs",
     "sort_key": "theybs",
     "handle": "theybs_oficial",
     "url": "https://www.instagram.com/theybs_oficial/",
     "img": "assets/img/marcas/theybs.jpg",
     "categories": [
       "roupas",
-      "handmade",
-      "sob medida"
+      "handmade"
     ],
     "vibes": [
       "streetwear",
       "artisanal",
-      "experimental"
+      "upcycling"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": null,
+    "store_url": "",
     "city": "Belo Horizonte",
     "state": "MG",
     "location": "Belo Horizonte - MG",
@@ -4296,21 +7235,22 @@
     "url": "https://www.instagram.com/trecostudio/",
     "img": "assets/img/marcas/trecostudio.jpg",
     "categories": [
-      "roupas",
-      "handmade"
+      "roupas"
     ],
     "vibes": [
       "punk",
       "graphic",
       "streetwear"
     ],
+    "garments": [],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
     "avg_price": null,
     "min_item": "",
     "max_item": "",
-    "store_url": null,
+    "store_url": "",
     "city": "Rio de Janeiro",
     "state": "RJ",
     "location": "Rio de Janeiro - RJ",
@@ -4335,6 +7275,40 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "bone",
+      "calca",
+      "jaqueta",
+      "moletom",
+      "top"
+    ],
+    "garment_samples": {
+      "moletom": [
+        "hoodie variant sox",
+        "hoodie variant sox",
+        "hoodie variant sox"
+      ],
+      "calca": [
+        "utility jeans",
+        "utility jeans",
+        "utility jeans"
+      ],
+      "jaqueta": [
+        "v jacket",
+        "v jacket",
+        "v jacket"
+      ],
+      "bone": [
+        "cap v",
+        "cap v",
+        "cap v"
+      ],
+      "top": [
+        "cropped patchwork",
+        "cropped patchwork",
+        "cropped patchwork"
+      ]
+    },
     "price_found": true,
     "min_price": 100.0,
     "max_price": 2000.0,
@@ -4368,13 +7342,25 @@
       "streetwear",
       "minimal"
     ],
+    "garments": [
+      "calca",
+      "calcado"
+    ],
+    "garment_samples": {
+      "calca": [
+        "Sully Bootcut Jeans"
+      ],
+      "calcado": [
+        "Fredie Boots (FEITO SOB ENCOMENDA)"
+      ]
+    },
     "price_found": true,
     "min_price": 490.0,
     "max_price": 1650.0,
     "avg_price": 1070.0,
     "min_item": "Sully Bootcut Jeans",
     "max_item": "Fredie Boots (FEITO SOB ENCOMENDA)",
-    "store_url": "https://ukio.art.br/",
+    "store_url": "https://ukio.com.br/",
     "city": "São Paulo",
     "state": "SP",
     "location": "São Paulo - SP",
@@ -4403,6 +7389,70 @@
       "artisanal",
       "gorpcore"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "MINI GHOSTFACE CHAIN",
+        "MINI CROWN OF THORN 1000000 GHOSTFACE CHAIN",
+        "MINI GHOSTFACE CHAIN"
+      ],
+      "jaqueta": [
+        "REVERSIBLE PATCH WORK LEATHER BOMBER JACKET",
+        "GREY FLANNEL BLAZER",
+        "WHITE BULLET V-NECK JACKET - UMS 458-LL X AMORTRASH"
+      ],
+      "bone": [
+        "CRUCIFIX MAGENTA BEANIE",
+        "CRUCIFIX PURPLE BEANIE",
+        "CRUCIFIX TIFFANY BEANIE"
+      ],
+      "calcado": [
+        "RED HIKING BOOTS",
+        "TIFFANY HIKING BOOTS",
+        "WHITE HIKING BOOTS"
+      ],
+      "camiseta": [
+        "MOTION TSHIRT",
+        "GABRIEL PORTRAIT TSHIRT",
+        "ULISSES PORTRAIT TSHIRT"
+      ],
+      "calca": [
+        "CRUCIFIX JEANS TRUCKER CAP",
+        "EMO GOTH CARGO PANTS",
+        "GREY FLANNEL PANTS"
+      ],
+      "top": [
+        "FUCKOUT TANK TOP",
+        "SKULL TANK TOP",
+        "BASIC TANK TOP"
+      ],
+      "moletom": [
+        "DAGGERS DOUBLE-ZIP HOODIE",
+        "BLACK DESTROYED DOUBLE-ZIP HOODIE",
+        "PINK DESTROYED DOUBLE-ZIP HOODIE"
+      ],
+      "shorts": [
+        "BALLHOG MESH SHORTS",
+        "BLACK MULTI-POCKET CARGO SHORTS",
+        "DENIM MULTI-POCKET CARGO SHORTS"
+      ],
+      "bolsa": [
+        "UMS458-LL WALLET CHAIN",
+        "SQUARE CROSS WALLET CHAIN",
+        "SKULL WALLET CHAIN"
+      ]
+    },
     "price_found": true,
     "min_price": 115.0,
     "max_price": 9076.89,
@@ -4436,6 +7486,60 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "carteira calça :)",
+        "ung belt bag",
+        "carteira calça :)"
+      ],
+      "calca": [
+        "carteira calça :)",
+        "carteira calça :)"
+      ],
+      "jaqueta": [
+        "misprint jacket",
+        "misprint jacket"
+      ],
+      "shorts": [
+        "lucky cat shorts - preto",
+        "lucky cat shorts - off white",
+        "pink jorts"
+      ],
+      "camiseta": [
+        "daydream long sleeve",
+        "baby tee stay unseen",
+        "daydream long sleeve"
+      ],
+      "saia": [
+        "grey mini skirt",
+        "mini denim skirt"
+      ],
+      "acessorio": [
+        "ung belt bag"
+      ],
+      "moletom": [
+        "unseen hoodie"
+      ],
+      "bone": [
+        "pink pony beanie - rosa",
+        "little guardians beanie - amarelo"
+      ],
+      "top": [
+        "bubble tank top"
+      ]
+    },
     "price_found": true,
     "min_price": 85.5,
     "max_price": 326.0,
@@ -4456,6 +7560,43 @@
     "state_y": 472.6
   },
   {
+    "slug": "unnmww",
+    "name": "UNNMWW",
+    "sort_key": "unnmww",
+    "handle": "unnmww",
+    "url": "https://www.instagram.com/unnmww/",
+    "img": "assets/img/marcas/unnmww.jpg",
+    "categories": [
+      "roupas",
+      "sob medida"
+    ],
+    "vibes": [
+      "tailoring",
+      "avantgarde",
+      "darkwear"
+    ],
+    "garments": [],
+    "garment_samples": {},
+    "price_found": false,
+    "min_price": null,
+    "max_price": null,
+    "avg_price": null,
+    "min_item": "",
+    "max_item": "",
+    "store_url": "",
+    "city": "São Paulo",
+    "state": "SP",
+    "location": "São Paulo - SP",
+    "location_source": "Instagram @unnmww (Sob medida / unnmww.com)",
+    "location_confidence": "medium",
+    "lat": -23.5505,
+    "lon": -46.6333,
+    "map_x": 1054.0,
+    "map_y": 886.0,
+    "state_x": 512.0,
+    "state_y": 338.0
+  },
+  {
     "slug": "unselfishlover",
     "name": "Unselfish Lover",
     "sort_key": "unselfish lover",
@@ -4469,8 +7610,47 @@
     "vibes": [
       "artisanal",
       "contemporary",
-      "experimental"
+      "graphic"
     ],
+    "garments": [
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "saia",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "vestido": [
+        "Cowboy's Tears Dress - Red & Pink",
+        "‘May - Flower’ dress - Sample sale",
+        "‘Paris 1985’ dress - Sample sale"
+      ],
+      "jaqueta": [
+        "Anemone jacket - Sample sale",
+        "Anemone Set",
+        "Anemone Jacket - Forest Green"
+      ],
+      "top": [
+        "Virgínia Plain Top - Yellow",
+        "Virgínia Plain Top - Green",
+        "Virgínia Plain Top - brown"
+      ],
+      "saia": [
+        "Cheree Skirt - Sage Green Plaid",
+        "1973 Skirt",
+        "Ellie skirt - Black"
+      ],
+      "calca": [
+        "Estrelar trousers - Blue",
+        "Anytime Cowboy trousers - Aubergine",
+        "Faux Real x Unselfish Lover  - Trousers"
+      ],
+      "camiseta": [
+        "Cowboy’s Tears - Forest green",
+        "Cademar Velvet Dress"
+      ]
+    },
     "price_found": true,
     "min_price": 356.0,
     "max_price": 1854.0,
@@ -4502,6 +7682,30 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "camiseta",
+      "shorts",
+      "top"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Regular Tee Pretty Sober",
+        "Baby Tee Angelical Wings",
+        "Baby Tee Click to Download"
+      ],
+      "shorts": [
+        "Boxer Shorts Angelical Wings",
+        "Boxer Shorts Click to Download",
+        "Shorts Pony Star"
+      ],
+      "acessorio": [
+        "Meia 7/8 Horsy"
+      ],
+      "top": [
+        "Tank Top Girls vs. Nerds"
+      ]
+    },
     "price_found": true,
     "min_price": 69.0,
     "max_price": 199.0,
@@ -4533,6 +7737,74 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "garment_samples": {
+      "camiseta": [
+        "Polo Cinza Mescla",
+        "CAMISA VNTA RWK",
+        "VESTIDO CAMISA FRONT"
+      ],
+      "jaqueta": [
+        "Blazer Crochê e Xadrez",
+        "Blazer suéter RWK",
+        "BLAZER CROCHê e xadrez"
+      ],
+      "vestido": [
+        "Vestido crochê flor",
+        "Vestido crochê e sanfona",
+        "3 em 1. Vestido/blusa/saia"
+      ],
+      "saia": [
+        "3 em 1. Vestido/blusa/saia",
+        "Brasil Ventana Cup skirt",
+        "Camisa golão Bi"
+      ],
+      "calca": [
+        "calça balão xá",
+        "Moletom Jeans Patchwork",
+        "Calça Larga sobras"
+      ],
+      "top": [
+        "REGATA VENTANA XÁ",
+        "Corset Over ilhós Ventana®",
+        "Top bordado Ventana®"
+      ],
+      "shorts": [
+        "SHORT XÁ",
+        "Short Sanfona Ventana",
+        "Mini shortinho retalhos"
+      ],
+      "moletom": [
+        "Moletom estonado Ventana",
+        "Moletom Jeans Patchwork",
+        "Moletom Ventana® cinza crochê"
+      ],
+      "bone": [
+        "Gorro Utensílio de Cozinha 26",
+        "Gorro Capa de  Filtro",
+        "Gorro Utensílio de Cozinha"
+      ],
+      "bolsa": [
+        "Bolsa Tapeçaria Ventana®",
+        "Bolsa Tapete e Cinto",
+        "Bolsa cachecol"
+      ],
+      "acessorio": [
+        "Bolsa Tapete e Cinto"
+      ]
+    },
     "price_found": true,
     "min_price": 198.0,
     "max_price": 3200.0,
@@ -4567,6 +7839,28 @@
       "contemporary",
       "tailoring"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "calcado"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "Rivet Bag Pine Nut",
+        "Mini Mom’s Bag Sand",
+        "Rivet Bag Black"
+      ],
+      "calcado": [
+        "Clog Mule Soft Gray",
+        "Clog Mule Black",
+        "Derby Black \"Pensamentos Idos\""
+      ],
+      "acessorio": [
+        "Tresse Belt Olive Black",
+        "Stoned Belt",
+        "Pine Nut Tresse Belt"
+      ]
+    },
     "price_found": true,
     "min_price": 120.0,
     "max_price": 2000.0,
@@ -4601,6 +7895,46 @@
       "avantgarde",
       "darkwear"
     ],
+    "garments": [
+      "acessorio",
+      "bolsa",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "top"
+    ],
+    "garment_samples": {
+      "calcado": [
+        "Coturno Vilela Boots Infantil Ziper - Preto",
+        "Coturno Vilela Boots Cano Alto Com 5 Fivelas - Preto",
+        "Coturno Vilela Boots Cano Mdio Costura No Bico - Preto"
+      ],
+      "top": [
+        "Tnis Mad Rats Hi Top - Preto",
+        "Top Calvin Klein Arco-ris - Preto",
+        "Tnis Mad Rats Hi Top - Preto"
+      ],
+      "camiseta": [
+        "Camiseta Stamp AC/DC Power Up PC014",
+        "Camiseta Stamp AC/DC Back In Black TS752",
+        "Camiseta Stamp AC/DC Power Up PC014"
+      ],
+      "acessorio": [
+        "Meia Lupo Infantil Disney - Rapunzel 02300-285-5500R",
+        "Meia Lupo Infantil Disney - Rapunzel 02300-285-5500R",
+        "Meia Lupo Infantil Disney - Rapunzel 02300-285-5500R"
+      ],
+      "bolsa": [
+        "Mochila Jansport Disney High Stakes Super Cute Minnie - Rosa",
+        "Mochila Jansport Disney High Stakes Florest Camp",
+        "Mochila Jansport Disney High Stakes Super Cute Minnie - Rosa"
+      ],
+      "jaqueta": [
+        "Jaqueta Mitts Couro Liso Masculino - Preto",
+        "Jaqueta Mitts Couro Liso Feminino - Preto",
+        "Jaqueta Mitts Couro Retalhos Masculino - Preto"
+      ]
+    },
     "price_found": true,
     "min_price": 199.0,
     "max_price": 661.0,
@@ -4634,6 +7968,10 @@
       "accessories",
       "archive"
     ],
+    "garments": [
+      "acessorio"
+    ],
+    "garment_samples": {},
     "price_found": false,
     "min_price": null,
     "max_price": null,
@@ -4665,6 +8003,18 @@
       "streetwear",
       "contemporary"
     ],
+    "garments": [
+      "acessorio",
+      "jaqueta"
+    ],
+    "garment_samples": {
+      "acessorio": [
+        "Chaveiro VSC x Scorza"
+      ],
+      "jaqueta": [
+        "Jaqueta Crimson Cross Unissex"
+      ]
+    },
     "price_found": true,
     "min_price": 49.9,
     "max_price": 799.9,
@@ -4699,6 +8049,14 @@
       "graphic",
       "experimental"
     ],
+    "garments": [
+      "bolsa"
+    ],
+    "garment_samples": {
+      "bolsa": [
+        "Bolsa Blommor Martins 2.0"
+      ]
+    },
     "price_found": true,
     "min_price": 25.0,
     "max_price": 420.0,

@@ -311,7 +311,7 @@
 
   async function init() {
     try {
-      const res = await fetch("assets/data/marcas.json");
+      const res = await fetch("assets/data/marcas.json?v=20261205b");
       if (res.ok) allBrands = await res.json();
     } catch (_) {}
     renderProfile();

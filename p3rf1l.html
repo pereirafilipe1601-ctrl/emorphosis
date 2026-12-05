@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>P3RF1L — emorphosis.com.br</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Rubik+Glitch&family=Share+Tech+Mono&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261203t" />
+  <link rel="manifest" href="manifest.webmanifest?v=20261203i" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="EMORPHOSIS" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/pwa/apple-touch-icon.png?v=20261203i" />
+</head>
+<body class="page-perfil">
+  <!-- Fundo da aba de Perfil: imagem oficial enviada pelo usuário -->
+  <div class="bg-layer perfil-bg-layer" aria-hidden="true">
+    <img src="assets/img/perfil-bg.jpg?v=20261201g" alt="" class="perfil-bg-img" />
+  </div>
+
+  <!-- Cabeçalho Padrão Emorphosis -->
+  <header class="site-header">
+    <div class="lang-switch" aria-label="Idioma / Language">
+      <span role="button" tabindex="0" class="lang-btn active" data-lang-btn="pt">PT</span>
+      <span class="lang-sep">/</span>
+      <span role="button" tabindex="0" class="lang-btn" data-lang-btn="en">EN</span>
+    </div>
+
+    <div class="brand-wrap">
+      <a href="/?v=20261128d" class="brand-link" aria-label="EMORPHOSIS - Página Inicial">
+        <img src="assets/img/logo.png" alt="EMORPHOSIS" class="brand-logo" />
+      </a>
+      <div class="brand-divider" role="presentation"></div>
+    </div>
+
+    <nav class="site-nav" aria-label="Menu principal">
+      <ul class="nav-list">
+        <li><a href="/?v=20261128d" class="nav-link">H0M3</a></li>
+        <li><a href="m4rcas.html" class="nav-link">M4RCAS</a></li>
+        <li><a href="c4l3ndar10.html" class="nav-link">C4L3NDAR10</a></li>
+        <li><a href="c0mun1dad3.html" class="nav-link">C0MUN1DAD3</a></li>
+        <li><a href="newcultdestroy.html" class="nav-link nav-link-wtf">&quot;WTF 1S&quot;</a></li>
+        <li><a href="s0br3.html" class="nav-link">S0BR3</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-stage">
+    <div class="stage-content perfil-stage">
+
+      <!-- ===================================================================
+           BLOCO 1: TELA DE LOGIN / CRIAÇÃO DE CONTA (Quando deslogado)
+           =================================================================== -->
+      <section class="glass-box perfil-auth-gate" id="perfil-auth-gate">
+        <div class="perfil-auth-grid">
+          <div class="perfil-auth-info">
+            <span class="section-kicker">CONTA EMORPHOSIS · ACESSO DO USUÁRIO</span>
+            <h1 class="section-heading">Crie sua Conta ou Entre no Site</h1>
+            <p class="section-sub">
+              Conecte sua conta para personalizar seu <strong>perfil com foto, banner e bio</strong>, salvar suas <strong>marcas inscritas</strong>, montar looks no <strong>Manequim Virtual (Fit Lab)</strong> e receber <strong>notificações automáticas sempre que uma marca nova for adicionada ao site</strong>.
+            </p>
+
+            <ul class="perfil-benefits-list">
+              <li>
+                <span class="benefit-icon">🎨</span>
+                <div>
+                  <strong>Perfil Personalizado (Foto, Banner, Bio &amp; Estilo)</strong>
+                  <p>Configure sua foto de usuário, envie um banner personalizado, escreva sua bio e destaque suas tags de estética.</p>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-icon">🔔</span>
+                <div>
+                  <strong>Alerta de Novas Marcas no Site</strong>
+                  <p>Seja avisado no sino do site e por e-mail sempre que uma nova marca independente entrar no catálogo Emorphosis.</p>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-icon">🧥</span>
+                <div>
+                  <strong>Fit Lab — Manequim Virtual &amp; Marcas Inscritas</strong>
+                  <p>Monte fits por camada no Manequim Virtual, recorte fotos das suas próprias roupas e acompanhe suas marcas favoritas.</p>
+                </div>
+              </li>
+              <li>
+                <span class="benefit-icon">🕹️</span>
+                <div>
+                  <strong>Criador de Jogo do Perfil, Tutorial &amp; Mural de Feedback</strong>
+                  <p>Construa fases autorais em 8 gêneros com tutorial passo a passo e receba avaliações e feedbacks protegidos por filtro de moderação.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="perfil-auth-card">
+            <div class="google-card-header">
+              <div>
+                <span class="google-card-kicker">ACESSO RÁPIDO · CONTA EMORPHOSIS</span>
+                <h2 class="google-card-title">Entrar / Criar Conta</h2>
+              </div>
+            </div>
+
+            <div id="perfil-gsi-button-slot" class="perfil-gsi-slot" hidden></div>
+
+            <form id="perfil-google-login-form" class="perfil-google-form">
+              <div class="custom-field-group">
+                <label for="google-login-name" class="custom-field-label">Seu Nome / Apelido na Conta</label>
+                <input
+                  type="text"
+                  id="google-login-name"
+                  name="name"
+                  required
+                  placeholder="Ex: Pedro, Kimura, Shadow..."
+                  class="radar-input"
+                  maxlength="60"
+                />
+              </div>
+
+              <div class="custom-field-group">
+                <label for="google-login-email" class="custom-field-label">Seu E-mail</label>
+                <input
+                  type="email"
+                  id="google-login-email"
+                  name="email"
+                  required
+                  placeholder="seuemail@gmail.com"
+                  class="radar-input"
+                  maxlength="120"
+                />
+              </div>
+
+              <div class="custom-field-group">
+                <label for="google-login-password" class="custom-field-label">Sua Senha</label>
+                <div class="password-input-wrap">
+                  <input
+                    type="password"
+                    id="google-login-password"
+                    name="password"
+                    required
+                    minlength="4"
+                    placeholder="Digite sua senha (mín. 4 caracteres)"
+                    class="radar-input password-field-input"
+                    maxlength="80"
+                    autocomplete="current-password"
+                  />
+                  <button
+                    type="button"
+                    class="password-toggle-eye"
+                    id="btn-toggle-login-password"
+                    aria-label="Mostrar ou ocultar senha"
+                    title="Mostrar / ocultar senha"
+                  >👁️</button>
+                </div>
+              </div>
+
+              <label class="custom-checkbox-row perfil-notif-check">
+                <input type="checkbox" id="google-login-notify-brands" checked />
+                <span>🔔 Me avisar sempre que uma marca nova for adicionada no site</span>
+              </label>
+
+              <button type="submit" class="btn-google-cyber" id="btn-submit-google-login">
+                <span>ENTRAR / CRIAR CONTA</span>
+              </button>
+              <p id="perfil-login-feedback" class="form-feedback" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           BLOCO 2: PAINEL DO PERFIL DO USUÁRIO LOGADO
+           =================================================================== -->
+      <div id="perfil-dashboard" class="perfil-dashboard" hidden>
+        <!-- BLOCO PRINCIPAL DO PERFIL (Banner + Foto + Nome e @ ao lado da foto + Bio + Tags + Localização/Data abaixo das tags) -->
+        <section class="glass-box perfil-showcase-card" id="perfil-showcase-card">
+          <!-- Banner do Perfil -->
+          <div class="perfil-banner-stage preset-matrix" id="perfil-banner-stage">
+            <img id="perfil-banner-img" class="perfil-banner-img" src="" alt="Banner do Perfil" hidden />
+            <div class="perfil-banner-overlay"></div>
+
+            <!-- Botões Rápidos no Canto do Banner -->
+            <div class="perfil-banner-actions">
+              <input type="file" id="quick-banner-file-input" accept="image/*,.gif" hidden />
+              <button
+                type="button"
+                class="perfil-banner-edit-btn"
+                id="btn-quick-change-banner"
+                title="Enviar nova imagem ou GIF animado de banner do seu dispositivo"
+              >
+                🖼️ TROCAR BANNER (IMG / GIF)
+              </button>
+              <button
+                type="button"
+                class="perfil-banner-edit-btn primary"
+                id="btn-open-profile-settings"
+                title="Abrir configurações completas do perfil (Foto, Banner, Bio e Tags)"
+              >
+                ⚙️ CONFIGURAR PERFIL
+              </button>
+            </div>
+          </div>
+
+          <!-- Corpo Principal do Perfil -->
+          <div class="perfil-showcase-body">
+            <div class="perfil-identity-col">
+              <!-- Foto do Usuário com Botão de Troca Rápida -->
+              <div class="perfil-avatar-outer">
+                <div class="perfil-avatar-wrap" id="perfil-avatar-wrap">
+                  <span class="perfil-avatar-fallback" id="perfil-avatar-fallback">U</span>
+                </div>
+                <input type="file" id="quick-avatar-file-input" accept="image/*" hidden />
+                <button
+                  type="button"
+                  class="perfil-avatar-cam-btn"
+                  id="btn-quick-change-avatar"
+                  title="Trocar foto de usuário"
+                  aria-label="Trocar foto de usuário"
+                >
+                  📷
+                </button>
+              </div>
+
+              <!-- Nome e @ exatamente ao lado da foto (na altura superior), seguidos por Bio, Tags e Localização/Data embaixo das tags -->
+              <div class="perfil-user-details">
+                <div class="perfil-name-handle-row">
+                  <h1 class="perfil-user-name" id="perfil-user-name">Carregando...</h1>
+                  <span class="perfil-user-handle" id="perfil-user-handle">@usuario</span>
+                </div>
+
+                <!-- Bio do Usuário -->
+                <p class="perfil-user-bio" id="perfil-user-bio"></p>
+
+                <!-- Tags de Estética / Estilo do Usuário (ex: Punk / DIY) -->
+                <div class="perfil-style-tags-row" id="perfil-user-style-tags"></div>
+
+                <!-- Localização, Data de Inscrição, Instagram e Contadores de Amizades ABAIXO das tags -->
+                <div class="perfil-under-tags-meta">
+                  <button type="button" class="perfil-meta-pill social-pill-btn" id="perfil-open-friends-pill" title="Ver lista de amigos">
+                    👥 <strong id="perfil-friends-count">0</strong> AMIGOS
+                  </button>
+                  <button type="button" class="perfil-meta-pill social-pill-btn" id="perfil-open-followers-pill" title="Ver seguidores e seguindo">
+                    📡 <strong id="perfil-followers-count">0</strong> SEGUIDORES · <strong id="perfil-following-count">0</strong> SEGUINDO
+                  </button>
+                  <span class="perfil-meta-pill" id="perfil-user-city" hidden></span>
+                  <span class="perfil-member-since" id="perfil-member-since">MEMBRO EMORPHOSIS</span>
+                  <a href="#" target="_blank" rel="noopener" class="perfil-meta-pill link" id="perfil-user-ig" hidden></a>
+                  <span class="perfil-user-email" id="perfil-user-email">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ===============================================================
+               PAINEL EXPANSÍVEL DE CONFIGURAÇÃO DO PERFIL (FOTO, BANNER, BIO, TAGS)
+               =============================================================== -->
+          <div class="perfil-settings-drawer" id="perfil-settings-drawer" hidden>
+            <div class="perfil-settings-head">
+              <div>
+                <span class="section-kicker">PERSONALIZAÇÃO DA CONTA EMORPHOSIS</span>
+                <h2 class="section-heading" style="margin-bottom:0;">Configurar Meu Perfil</h2>
+              </div>
+              <button type="button" class="reset-quiz-btn" id="btn-close-profile-settings">
+                ✕ FECHAR EDITOR
+              </button>
+            </div>
+
+            <form id="perfil-settings-form" class="perfil-settings-form">
+              <div class="perfil-settings-grid">
+                <!-- Coluna 1: Foto de Usuário & Banner do Perfil -->
+                <div class="perfil-settings-media-col">
+                  <div class="settings-card-block">
+                    <span class="custom-field-label">1. FOTO DE USUÁRIO (AVATAR)</span>
+                    <div class="settings-avatar-editor">
+                      <div class="settings-avatar-preview" id="settings-avatar-preview">
+                        <span>U</span>
+                      </div>
+                      <div class="settings-avatar-btns">
+                        <label for="settings-avatar-input" class="btn-solid-green custom-file-btn">
+                          📷 ESCOLHER FOTO DO DISPOSITIVO
+                        </label>
+                        <input type="file" id="settings-avatar-input" accept="image/*" hidden />
+                        <button type="button" class="reset-quiz-btn" id="btn-remove-custom-avatar">
+                          Restaurar foto padrão
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="settings-card-block">
+                    <span class="custom-field-label">2. BANNER DO PERFIL (TAMBÉM APARECE NO ÍCONE DO TOPO)</span>
+                    <div class="settings-banner-preview preset-matrix" id="settings-banner-preview">
+                      <img id="settings-banner-preview-img" src="" alt="Prévia do Banner" hidden />
+                      <span class="settings-banner-preview-label">PRÉVIA DO BANNER</span>
+                    </div>
+
+                    <div class="settings-banner-actions">
+                      <label for="settings-banner-input" class="btn-solid-green custom-file-btn">
+                        🖼️ ENVIAR IMAGEM OU GIF DE BANNER
+                      </label>
+                      <input type="file" id="settings-banner-input" accept="image/*,.gif" hidden />
+                      <button type="button" class="reset-quiz-btn" id="btn-clear-custom-banner">
+                        Usar Tema Cyber
+                      </button>
+                    </div>
+
+                    <div class="settings-banner-gif-link-row" style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;">
+                      <input
+                        type="url"
+                        id="settings-banner-gif-url"
+                        class="radar-input"
+                        style="flex:1 1 180px;font-size:0.78rem;padding:7px 10px;"
+                        placeholder="Ou cole o link direto de um GIF (https://...gif)"
+                        maxlength="400"
+                      />
+                      <button type="button" class="sub-action-btn" id="btn-apply-banner-gif-url" style="white-space:nowrap;">
+                        ✨ APLICAR GIF
+                      </button>
+                    </div>
+
+                    <span class="settings-sub-label">Ou escolha um tema visual para o seu banner:</span>
+                    <div class="banner-presets-row" id="banner-presets-row">
+                      <button type="button" class="banner-preset-chip active" data-bpreset="matrix">Matrix Grid</button>
+                      <button type="button" class="banner-preset-chip" data-bpreset="darkwear">Darkwear Glitch</button>
+                      <button type="button" class="banner-preset-chip" data-bpreset="chrome">Chrome Industrial</button>
+                      <button type="button" class="banner-preset-chip" data-bpreset="acid">Acid Neon</button>
+                      <button type="button" class="banner-preset-chip" data-bpreset="abyss">Abyss Void</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Coluna 2: Nome, @Username, Bio, Cidade, Instagram e Tags de Estilo -->
+                <div class="perfil-settings-info-col">
+                  <div class="settings-two-cols">
+                    <div class="custom-field-group">
+                      <label for="edit-profile-name" class="custom-field-label">3. Nome de Exibição</label>
+                      <input
+                        type="text"
+                        id="edit-profile-name"
+                        class="radar-input"
+                        placeholder="Seu nome ou apelido"
+                        maxlength="60"
+                        required
+                      />
+                    </div>
+
+                    <div class="custom-field-group">
+                      <label for="edit-profile-username" class="custom-field-label">4. @Username no Site</label>
+                      <input
+                        type="text"
+                        id="edit-profile-username"
+                        class="radar-input"
+                        placeholder="Ex: pedroispunk"
+                        maxlength="36"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="settings-two-cols">
+                    <div class="custom-field-group">
+                      <label for="edit-profile-city" class="custom-field-label">5. Cidade / Estado (opcional)</label>
+                      <input
+                        type="text"
+                        id="edit-profile-city"
+                        class="radar-input"
+                        placeholder="Ex: Curitiba · PR, São Paulo · SP"
+                        maxlength="50"
+                      />
+                    </div>
+
+                    <div class="custom-field-group">
+                      <label for="edit-profile-instagram" class="custom-field-label">6. Seu @Instagram (opcional)</label>
+                      <input
+                        type="text"
+                        id="edit-profile-instagram"
+                        class="radar-input"
+                        placeholder="Ex: @seuinstagram"
+                        maxlength="50"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="custom-field-group">
+                    <div class="settings-label-flex">
+                      <label for="edit-profile-bio" class="custom-field-label">7. Sua Bio / Manifesto Pessoal</label>
+                      <span class="bio-char-counter" id="bio-char-counter">0 / 280</span>
+                    </div>
+                    <textarea
+                      id="edit-profile-bio"
+                      class="radar-input settings-bio-textarea"
+                      rows="3"
+                      maxlength="280"
+                      placeholder="Escreva sua bio, referências de moda, estética favorita ou manifesto pessoal..."
+                    ></textarea>
+                  </div>
+
+                  <div class="custom-field-group">
+                    <label class="custom-field-label">8. Suas Tags de Estética / Estilo (selecione quantas quiser)</label>
+                    <div class="settings-style-chips" id="settings-style-chips">
+                      <button type="button" class="style-tag-chip" data-stag="Darkwear">Darkwear</button>
+                      <button type="button" class="style-tag-chip" data-stag="Avant-Garde">Avant-Garde</button>
+                      <button type="button" class="style-tag-chip" data-stag="Streetwear">Streetwear</button>
+                      <button type="button" class="style-tag-chip" data-stag="Sob Medida / Alfaiataria">Sob Medida / Alfaiataria</button>
+                      <button type="button" class="style-tag-chip" data-stag="Upcycling">Upcycling</button>
+                      <button type="button" class="style-tag-chip" data-stag="Handmade / 1of1">Handmade / 1of1</button>
+                      <button type="button" class="style-tag-chip" data-stag="Punk / DIY">Punk / DIY</button>
+                      <button type="button" class="style-tag-chip" data-stag="Gorpcore / Techwear">Gorpcore / Techwear</button>
+                      <button type="button" class="style-tag-chip" data-stag="Minimal">Minimal</button>
+                      <button type="button" class="style-tag-chip" data-stag="Archive">Archive</button>
+                      <button type="button" class="style-tag-chip" data-stag="Cyber">Cyber</button>
+                    </div>
+                  </div>
+
+                  <div class="custom-field-group">
+                    <label for="edit-profile-new-password" class="custom-field-label">9. Alterar Senha da Conta (opcional)</label>
+                    <input
+                      type="password"
+                      id="edit-profile-new-password"
+                      class="radar-input"
+                      minlength="4"
+                      maxlength="80"
+                      placeholder="Deixe em branco para manter a senha atual"
+                      autocomplete="new-password"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div class="perfil-settings-footer">
+                <span id="perfil-settings-feedback" class="form-feedback" aria-live="polite"></span>
+                <div class="perfil-settings-footer-btns">
+                  <button type="button" class="reset-quiz-btn" id="btn-cancel-profile-settings">
+                    Cancelar
+                  </button>
+                  <button type="submit" class="btn-solid-green" id="btn-save-profile-settings">
+                    💾 SALVAR ALTERAÇÕES DO PERFIL
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- CAIXAS PEQUENAS EMBAIXO DO BLOCO PRINCIPAL: Notificações de Marcas/Drops, Botão Ativar Notificações e Botão Sair -->
+        <div class="perfil-small-controls-row" aria-label="Controles rápidos de notificações e conta">
+          <label class="perfil-mini-box toggle-mini-box">
+            <input type="checkbox" id="toggle-notify-new-brands" checked />
+            <span class="mini-box-copy">
+              <strong>🔔 AVISAR NOVAS MARCAS NO SITE</strong>
+              <small>Sino do site, navegador e e-mail</small>
+            </span>
+          </label>
+
+          <label class="perfil-mini-box toggle-mini-box">
+            <input type="checkbox" id="toggle-notify-drops" checked />
+            <span class="mini-box-copy">
+              <strong>⚡ AVISAR 1H ANTES DOS DROPS</strong>
+              <small>Sincronizado com o Calendário</small>
+            </span>
+          </label>
+
+          <button type="button" class="perfil-mini-box btn-mini-box" id="btn-enable-browser-push">
+            🔔 ATIVAR NOTIFICAÇÕES
+          </button>
+
+          <button type="button" class="perfil-mini-box btn-mini-box logout-mini-box" id="btn-logout-google">
+            [ SAIR DA CONTA ]
+          </button>
+        </div>
+
+        <!-- ===================================================================
+             BARRA DE ABAS DO PERFIL DO USUÁRIO (NAVEGAÇÃO ENTRE CRIADOR DE JOGO, VITRINE, FIT LAB E MARCAS)
+             =================================================================== -->
+        <nav class="perfil-tabs-bar glass-box" id="perfil-tabs-bar" aria-label="Abas do Perfil do Usuário">
+          <button type="button" class="perfil-tab-btn active" data-ptab="all">
+            ⚡ VISÃO GERAL DO PERFIL
+          </button>
+          <button type="button" class="perfil-tab-btn highlight-game-tab" data-ptab="game">
+            🕹️ CRIADOR DE JOGO (MEU JOGO)
+          </button>
+          <button type="button" class="perfil-tab-btn" data-ptab="vitrine">
+            🖼️ VITRINE &amp; PROJETOS
+          </button>
+          <button type="button" class="perfil-tab-btn" data-ptab="fitlab">
+            🧥 FIT LAB (MANEQUIM)
+          </button>
+          <button type="button" class="perfil-tab-btn" data-ptab="marcas">
+            📡 MARCAS &amp; ALERTAS
+          </button>
+        </nav>
+
+        <!-- ===================================================================
+             VITRINE EM DESTAQUE: MEU JOGO PUBLICADO NO PERFIL (COM MINI-MAPA & BOTÃO JOGAR)
+             =================================================================== -->
+        <section class="glass-box perfil-section-box published-game-hero" id="secao-meu-jogo-publicado" data-perfil-section="game">
+          <div class="published-game-layout">
+            <div class="published-game-minimap-wrap">
+              <canvas id="pg-published-minimap" width="384" height="240" aria-label="Prévia visual do mapa do seu jogo"></canvas>
+              <span class="published-game-live-pill" id="pg-published-vis-pill">🌐 PÚBLICO NO PERFIL</span>
+            </div>
+
+            <div class="published-game-info">
+              <div class="published-game-badges">
+                <span class="pg-feed-genre-badge" id="pg-published-genre">🕹️ JOGO DO PERFIL</span>
+                <span class="pg-feed-diff-badge" id="pg-published-diff">Desafio Equilibrado</span>
+                <span class="pg-feed-diff-badge" id="pg-published-grid">Grade 16x10</span>
+              </div>
+
+              <h2 class="published-game-title" id="pg-published-title">MEU JOGO AUTORAL // 01</h2>
+              <p class="published-game-tagline" id="pg-published-tagline">
+                Seu jogo salvo aparece aqui em destaque no seu perfil. Clique em Jogar para testar agora mesmo ou abra o Criador abaixo para editar o mapa.
+              </p>
+
+              <div class="published-game-meta" id="pg-published-meta">
+                <span id="pg-published-theme">🟢 Matrix Topográfico</span>
+                <span id="pg-published-blocks">0 blocos no mapa</span>
+                <span id="pg-published-updated">Status: Pronto para jogar</span>
+              </div>
+
+              <div class="published-game-actions">
+                <button type="button" class="btn-solid-green published-play-btn" id="btn-play-published-game">
+                  ▶ JOGAR MEU JOGO AGORA
+                </button>
+                <button type="button" class="sub-action-btn" id="btn-edit-published-game">
+                  ✏️ EDITAR NO CRIADOR
+                </button>
+                <button type="button" class="sub-action-btn" id="btn-scroll-game-comments">
+                  💬 COMENTÁRIOS &amp; FEEDBACK
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             SESSÃO DE COMENTÁRIOS, DEVLOG & FEEDBACK DO JOGO (COM FILTRO EMBUTIDO)
+             =================================================================== -->
+        <section class="glass-box perfil-section-box" id="secao-comentarios-jogo" data-perfil-section="game">
+          <div id="pg-own-game-comments-mount"></div>
+        </section>
+
+        <!-- ===================================================================
+             ABA: CRIADOR DE JOGO DO PERFIL (SISTEMA DE DESIGN CLIQUE & ARRASTE)
+             O jogo é o material principal que constitui o perfil de cada usuário na Emorphosis.
+             =================================================================== -->
+        <section class="glass-box perfil-section-box game-studio-section" id="secao-game-studio" data-perfil-section="game">
+          <div class="perfil-section-header">
+            <div>
+              <span class="section-kicker">MATERIAL PRINCIPAL DO PERFIL · ESTÚDIO DE DESIGN (BASE MODULAR)</span>
+              <h2 class="section-heading">🕹️ Criador de Jogo do Perfil — Sistema Clique &amp; Arraste</h2>
+              <p class="section-sub">
+                Assim como posts ou tweets definem o perfil em outras redes, na <strong>Emorphosis</strong> o seu <strong>Jogo Autoral</strong> é o material vivo do seu perfil. Escolha o estilo (Puzzle, Parkour, Labirinto, Plataforma...), configure a atmosfera e monte a estrutura clicando e arrastando os elementos para o mapa.
+              </p>
+            </div>
+            <div class="perfil-section-header-right">
+              <span class="sub-selected-counter" id="game-studio-status-badge">PROJETO EM DESIGN</span>
+              <button type="button" class="sub-action-btn" id="btn-open-pg-tutorial-top">
+                📖 TUTORIAL COMPLETO
+              </button>
+              <button type="button" class="sub-action-btn pg-play-inline-btn" id="btn-play-profile-game-top">
+                ▶ TESTAR / JOGAR
+              </button>
+              <button type="button" class="btn-solid-green" id="btn-save-profile-game-top">
+                💾 SALVAR DESIGN DO MEU JOGO
+              </button>
+            </div>
+          </div>
+
+          <!-- ACADEMIA INTERATIVA / TUTORIAL PASSO A PASSO DE GÊNEROS E COMPLEXIDADE -->
+          <div id="pg-tutorial-academy-mount"></div>
+
+          <!-- GALERIA DE JOGOS DE INSPIRAÇÃO (JOGUE OU USE COMO BASE NO SEU PERFIL) -->
+          <div class="game-studio-block pg-inspiration-block" id="pg-inspiration-block">
+            <div class="game-studio-block-head">
+              <div>
+                <span class="game-step-pill">✨ INSPIRAÇÃO &amp; MODELOS JOGÁVEIS</span>
+                <h3 class="game-block-title">Exemplos de Jogos Criados na Emorphosis</h3>
+                <p class="game-block-sub">
+                  Teste jogos prontos em diferentes temas e perspectivas (2D Lateral, Visão Superior, Isométrico 2.5D e Arena) ou clique em <strong>Usar como Base</strong> para importar o mapa inteiro no seu criador e editar do seu jeito.
+                </p>
+              </div>
+            </div>
+            <div class="pg-inspiration-grid" id="pg-inspiration-grid"></div>
+          </div>
+
+          <!-- PASSO 1: IDENTIDADE DO JOGO + ESCOLHA DO ESTILO / GÊNERO DO JOGO -->
+          <div class="game-studio-block">
+            <div class="game-studio-block-head">
+              <span class="game-step-pill">ETAPA 01</span>
+              <h3 class="game-block-title">Identidade &amp; Estilo Principal do Seu Jogo</h3>
+            </div>
+
+            <div class="game-identity-grid">
+              <div class="custom-field-group">
+                <label for="pg-game-title" class="custom-field-label">1. Título do Jogo do Seu Perfil</label>
+                <input
+                  type="text"
+                  id="pg-game-title"
+                  class="radar-input"
+                  placeholder="Ex: LABIRINTO SUBTERRÂNEO // 01, PARKOUR NEON SP..."
+                  maxlength="70"
+                />
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-game-tagline" class="custom-field-label">2. Objetivo / Mensagem para Quem Visitar Seu Perfil</label>
+                <input
+                  type="text"
+                  id="pg-game-tagline"
+                  class="radar-input"
+                  placeholder="Ex: Supere os obstáculos do meu mapa para desbloquear meu arquivo secreto..."
+                  maxlength="140"
+                />
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-game-visibility" class="custom-field-label">3. Exibição como Material do Perfil</label>
+                <select id="pg-game-visibility" class="radar-input custom-select">
+                  <option value="public">🌐 Público — Em destaque para qualquer visitante do meu perfil</option>
+                  <option value="friends">👥 Apenas Amigos — Visível somente para minha lista de amigos</option>
+                  <option value="draft">🛠️ Rascunho — Apenas eu vejo enquanto monto o design</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="custom-field-label" style="margin-top: 14px; display: block;">
+              4. Escolha o Estilo / Gênero do Jogo (clique em qualquer estilo abaixo para selecionar a base do seu projeto):
+            </label>
+            <div class="game-genre-grid" id="pg-genre-grid" role="radiogroup" aria-label="Estilos de Jogo">
+              <button type="button" class="game-genre-card active" data-genre="parkour" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('parkour')">
+                <span class="game-genre-icon">🏃</span>
+                <div class="game-genre-info">
+                  <strong>Parkour &amp; Obstáculos</strong>
+                  <small>Saltos de precisão, wall-jump, trampolins, plataformas móveis e corrida vertical/horizontal.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <button type="button" class="game-genre-card" data-genre="puzzle" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('puzzle')">
+                <span class="game-genre-icon">🧩</span>
+                <div class="game-genre-info">
+                  <strong>Puzzle &amp; Enigma Lógico</strong>
+                  <small>Chaves, portas codificadas, blocos empurráveis, alavancas, terminais de senha e circuitos.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <button type="button" class="game-genre-card" data-genre="platformer" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('platformer')">
+                <span class="game-genre-icon">🕹️</span>
+                <div class="game-genre-info">
+                  <strong>Plataforma 2D / Arcade</strong>
+                  <small>Fase clássica side-scroller com itens colecionáveis, checkpoints, armadilhas e portal final.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <button type="button" class="game-genre-card" data-genre="stealth" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('stealth')">
+                <span class="game-genre-icon">🌀</span>
+                <div class="game-genre-info">
+                  <strong>Labirinto &amp; Stealth Cyber</strong>
+                  <small>Visão superior, corredores secretos, sensores laser, zonas de sombra e infiltração tática.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <button type="button" class="game-genre-card" data-genre="runner" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('runner')">
+                <span class="game-genre-icon">⚡</span>
+                <div class="game-genre-info">
+                  <strong>Speedrun / Runner Neon</strong>
+                  <small>Pistas de alta velocidade, esteiras de impulso, desvio rápido de obstáculos e tempo recorde.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <button type="button" class="game-genre-card" data-genre="arena" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('arena')">
+                <span class="game-genre-icon">🗡️</span>
+                <div class="game-genre-info">
+                  <strong>Arena &amp; Sobrevivência</strong>
+                  <small>Mapa fechado com armadilhas dinâmicas, drones sentinelas, zonas seguras e resistência.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <!-- Modo padrão para todos os usuários (substitui Exploração & Lore para não-donos) -->
+              <button type="button" class="game-genre-card" id="pg-genre-card-public-td" data-genre="tower_defense" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('tower_defense')">
+                <span class="game-genre-icon">🎯</span>
+                <div class="game-genre-info">
+                  <strong>Defesa de Núcleo / Estratégia</strong>
+                  <small>Posicione torretas laser, barricadas táticas e sensores para defender o núcleo do seu perfil.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <!-- Modo exclusivo apenas para o dono do site (oculto para outros usuários) -->
+              <button type="button" class="game-genre-card is-owner-exclusive" id="pg-genre-card-owner-rpg" data-genre="rpg" hidden style="display:none;" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('rpg')">
+                <span class="game-genre-icon">📖</span>
+                <div class="game-genre-info">
+                  <strong>Exploração &amp; Lore <span class="owner-mode-pill">👑 JOGO OFICIAL</span></strong>
+                  <small>Categoria exclusiva do criador — hospeda o Jogo Oficial da Emorphosis (METAMORPHOSIS // RUA VIVA) no seu perfil e no botão 🎮 do site.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+
+              <button type="button" class="game-genre-card" data-genre="rhythm" onclick="if(window.emorphosisSelectGameGenre)window.emorphosisSelectGameGenre('rhythm')">
+                <span class="game-genre-icon">🎵</span>
+                <div class="game-genre-info">
+                  <strong>Ritmo &amp; Reflexo Glitch</strong>
+                  <small>Sequências sincronizadas de portais, pisos pulsantes e desafios de tempo de reação.</small>
+                </div>
+                <span class="game-genre-check-badge">✓ ATIVO</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- PASSO 2: PARÂMETROS DE DESIGN, ATMOSFERA, CÂMERA, FÍSICA E REGRAS -->
+          <div class="game-studio-block">
+            <div class="game-studio-block-head">
+              <span class="game-step-pill">ETAPA 02</span>
+              <h3 class="game-block-title">Atmosfera Visual, Mecânicas, Física &amp; Regras</h3>
+            </div>
+
+            <div class="game-settings-grid">
+              <div class="custom-field-group">
+                <label for="pg-theme-select" class="custom-field-label">Tema Visual / Cenário</label>
+                <select id="pg-theme-select" class="radar-input custom-select">
+                  <option value="matrix">🟢 Matrix Topográfico (Verde &amp; Preto)</option>
+                  <option value="darkwear">🌑 Subterrâneo Gótico / Darkwear</option>
+                  <option value="industrial">⚙️ Concreto &amp; Metal Industrial</option>
+                  <option value="cyber_sp">🌃 Telhados Noturnos Cyber SP</option>
+                  <option value="acid">🧪 Laboratório Acid Glitch</option>
+                  <option value="void">⚪ Vazio Minimal Monocromático</option>
+                </select>
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-camera-select" class="custom-field-label">Perspectiva / Câmera</label>
+                <select id="pg-camera-select" class="radar-input custom-select">
+                  <option value="side2d">↔️ 2D Lateral (Side-Scroller)</option>
+                  <option value="topdown">🔽 Visão Superior (Top-Down)</option>
+                  <option value="iso">📐 Isométrico 2.5D</option>
+                  <option value="fixed">🖥️ Tela Fixa (Arena / Sala Única)</option>
+                </select>
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-difficulty-select" class="custom-field-label">Nível de Dificuldade</label>
+                <select id="pg-difficulty-select" class="radar-input custom-select">
+                  <option value="casual">🟢 Casual / Acessível para Todos</option>
+                  <option value="medium" selected>🟡 Desafio Equilibrado</option>
+                  <option value="hardcore">🔴 Hardcore / Precisão Extrema</option>
+                  <option value="enigmatic">🟣 Enigmático / Quebra-Cabeça Puro</option>
+                </select>
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-gravity-select" class="custom-field-label">Gravidade &amp; Pulo</label>
+                <select id="pg-gravity-select" class="radar-input custom-select">
+                  <option value="low">🪶 Gravidade Baixa (Pulo Flutuante)</option>
+                  <option value="normal" selected>⚖️ Gravidade Padrão</option>
+                  <option value="high">🪨 Gravidade Alta (Impacto Pesado)</option>
+                  <option value="zero">🌌 Sem Gravidade (Visão Topo / Labirinto)</option>
+                </select>
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-speed-select" class="custom-field-label">Ritmo / Velocidade do Jogador</label>
+                <select id="pg-speed-select" class="radar-input custom-select">
+                  <option value="tactical">🐢 Tático / Cadenciado</option>
+                  <option value="normal" selected>🚶 Velocidade Normal</option>
+                  <option value="fast">⚡ Rápido / Parkour Fluido</option>
+                  <option value="hyper">🚀 Frenético (Speedrun)</option>
+                </select>
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-win-select" class="custom-field-label">Condição de Vitória da Fase</label>
+                <select id="pg-win-select" class="radar-input custom-select">
+                  <option value="portal">🌀 Chegar ao Portal de Vitória</option>
+                  <option value="keys">🔑 Coletar Todas as Chaves + Portal</option>
+                  <option value="terminal">💻 Desbloquear o Terminal de Enigma</option>
+                  <option value="collect_all">💎 Coletar Todos os Itens do Perfil</option>
+                </select>
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-avatar-select" class="custom-field-label">Avatar do Jogador na Fase</label>
+                <select id="pg-avatar-select" class="radar-input custom-select">
+                  <option value="fitlab">🧥 Usar o Manequim Atual do Meu Fit Lab</option>
+                  <option value="visitor">👤 Usar a Foto/Avatar do Visitante</option>
+                  <option value="cyber_runner">🤖 Ciborgue / Runner Neon</option>
+                  <option value="ghost">👻 Sombra / Entidade Minimal</option>
+                </select>
+              </div>
+
+              <div class="custom-field-group">
+                <label for="pg-reward-select" class="custom-field-label">Recompensa ao Zerar no Seu Perfil</label>
+                <select id="pg-reward-select" class="radar-input custom-select">
+                  <option value="hall_of_fame">🏆 Assinar o Mural de Vencedores do Meu Perfil</option>
+                  <option value="secret_msg">🔓 Revelar Mensagem / Link Secreto</option>
+                  <option value="secret_fit">👕 Revelar Peça / Projeto Oculto da Vitrine</option>
+                  <option value="badge">⚡ Conceder Insígnia do Meu Perfil</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Habilidades Permitidas no Design do Jogo (Toggles) -->
+            <div class="game-abilities-row" id="pg-abilities-row">
+              <span class="game-abilities-label">Mecânicas Habilitadas no Projeto:</span>
+              <label class="game-ability-chip">
+                <input type="checkbox" value="double_jump" checked />
+                <span>⏫ Pulo Duplo</span>
+              </label>
+              <label class="game-ability-chip">
+                <input type="checkbox" value="wall_jump" checked />
+                <span>🧗 Wall-Jump (Escalar Parede)</span>
+              </label>
+              <label class="game-ability-chip">
+                <input type="checkbox" value="dash" checked />
+                <span>💨 Dash Aéreo</span>
+              </label>
+              <label class="game-ability-chip">
+                <input type="checkbox" value="push_blocks" checked />
+                <span>📦 Empurrar Caixas (Puzzle)</span>
+              </label>
+              <label class="game-ability-chip">
+                <input type="checkbox" value="hack_terminals" checked />
+                <span>💻 Terminais de Código</span>
+              </label>
+              <label class="game-ability-chip">
+                <input type="checkbox" value="timer" />
+                <span>⏱️ Cronômetro Speedrun</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- PASSO 3: ESTÚDIO VISUAL DE MAPA "CLICA E ARRASTA" (DRAG & DROP LEVEL BUILDER) -->
+          <div class="game-studio-block">
+            <div class="game-studio-block-head">
+              <div>
+                <span class="game-step-pill">ETAPA 03 · SISTEMA CLIQUE &amp; ARRASTE</span>
+                <h3 class="game-block-title">Construtor Visual do Mapa — Clique e Arraste os Elementos</h3>
+                <p class="game-block-sub">
+                  Arraste qualquer elemento da paleta à esquerda e solte nos quadrados do mapa (ou clique em um elemento e depois clique/arraste pelo mapa para desenhar). Você também pode arrastar blocos já colocados no mapa para mudá-los de lugar.
+                </p>
+              </div>
+              <div class="game-canvas-top-actions">
+                <button type="button" class="sub-action-btn" id="btn-pg-load-template" title="Preenche o mapa com uma estrutura base do estilo de jogo selecionado">
+                  ⚡ CARREGAR MOLDE DO ESTILO
+                </button>
+                <button type="button" class="sub-action-btn" id="btn-pg-clear-grid" title="Limpar todos os blocos do mapa">
+                  🧹 LIMPAR MAPA
+                </button>
+              </div>
+            </div>
+
+            <div class="game-builder-workspace">
+              <!-- COLUNA 1: PALETA DE ELEMENTOS (DRAG SOURCE) -->
+              <aside class="game-palette-panel" aria-label="Paleta de blocos para arrastar">
+                <div class="game-palette-header">
+                  <strong>📦 PALETA DE ELEMENTOS</strong>
+                  <small>Arraste para o mapa ou clique para selecionar</small>
+                </div>
+
+                <!-- Filtro de Categorias da Paleta -->
+                <div class="game-palette-cats" id="pg-palette-cats">
+                  <button type="button" class="pg-cat-pill active" data-pcat="all">Todos</button>
+                  <button type="button" class="pg-cat-pill" data-pcat="base">Base</button>
+                  <button type="button" class="pg-cat-pill" data-pcat="parkour">Parkour</button>
+                  <button type="button" class="pg-cat-pill" data-pcat="puzzle">Puzzle</button>
+                  <button type="button" class="pg-cat-pill" data-pcat="hazard">Perigos</button>
+                  <button type="button" class="pg-cat-pill" data-pcat="profile">Perfil</button>
+                </div>
+
+                <!-- Lista de Blocos Arrastáveis (gerada e controlada via JS) -->
+                <div class="game-palette-list" id="pg-palette-list"></div>
+              </aside>
+
+              <!-- COLUNA 2: GRADE / CANVAS INTERATIVO DE CLIQUE E ARRASTE -->
+              <div class="game-canvas-panel">
+                <div class="game-canvas-toolbar">
+                  <div class="game-tool-modes" role="group" aria-label="Ferramentas de edição do mapa">
+                    <button type="button" class="pg-tool-btn active" data-pgtool="place" title="Posicionar ou mover blocos clicando e arrastando">
+                      ✋ Posicionar / Arrastar
+                    </button>
+                    <button type="button" class="pg-tool-btn" data-pgtool="paint" title="Pintar vários blocos seguidos ao arrastar pelo mapa">
+                      ✏️ Pintar em Série
+                    </button>
+                    <button type="button" class="pg-tool-btn" data-pgtool="inspect" title="Selecionar bloco do mapa para configurar suas propriedades">
+                      🔧 Configurar Bloco
+                    </button>
+                    <button type="button" class="pg-tool-btn" data-pgtool="erase" title="Apagar blocos do mapa ao clicar ou arrastar">
+                      🗑️ Borracha
+                    </button>
+                  </div>
+
+                  <div class="game-grid-size-ctrl">
+                    <label for="pg-grid-size-select">Grade:</label>
+                    <select id="pg-grid-size-select" class="radar-input custom-select pg-mini-select">
+                      <option value="12x8">12 × 8 (Compacto)</option>
+                      <option value="16x10" selected>16 × 10 (Padrão)</option>
+                      <option value="20x12">20 × 12 (Expandido)</option>
+                      <option value="24x14">24 × 14 (Grande / Complexo)</option>
+                      <option value="28x16">28 × 16 (Mega Fase)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Palco da Grade Visual (Recebe Drag & Drop) -->
+                <div class="game-grid-viewport theme-matrix" id="pg-grid-viewport">
+                  <div class="game-grid-board" id="pg-grid-board" role="grid" aria-label="Mapa de construção do jogo"></div>
+                </div>
+
+                <!-- Barra de Status & Diagnóstico do Design do Mapa -->
+                <div class="game-canvas-statusbar" id="pg-canvas-statusbar">
+                  <span id="pg-stat-genre">ESTILO: <strong>PARKOUR &amp; OBSTÁCULOS</strong></span>
+                  <span id="pg-stat-count">BLOCOS NO MAPA: <strong>0</strong></span>
+                  <span id="pg-stat-spawn">INÍCIO (SPAWN): <strong class="warn">PENDENTE</strong></span>
+                  <span id="pg-stat-goal">PORTAL FINAL: <strong class="warn">PENDENTE</strong></span>
+                </div>
+              </div>
+
+              <!-- COLUNA 3: INSPETOR DO ELEMENTO SELECIONADO & PRÉVIA DO CARTÃO DO PERFIL -->
+              <aside class="game-inspector-panel" aria-label="Propriedades do elemento e resumo">
+                <div class="game-inspector-box" id="pg-inspector-box">
+                  <div class="game-palette-header">
+                    <strong>🔧 PROPRIEDADES DO BLOCO</strong>
+                    <small id="pg-inspector-coords">Clique em um bloco no mapa para editar</small>
+                  </div>
+
+                  <div id="pg-inspector-empty" class="game-inspector-empty">
+                    <span>🎯</span>
+                    <p>Arraste um elemento para o mapa ou clique sobre uma célula preenchida para configurar rótulo, direção, senha de puzzle ou comportamento.</p>
+                  </div>
+
+                  <div id="pg-inspector-fields" class="game-inspector-fields" hidden>
+                    <div class="pg-selected-chip" id="pg-selected-chip"></div>
+
+                    <div class="custom-field-group">
+                      <label for="pg-cell-label" class="custom-field-label">Rótulo / Identificador do Bloco</label>
+                      <input type="text" id="pg-cell-label" class="radar-input" placeholder="Ex: Plataforma A, Porta 01..." maxlength="40" />
+                    </div>
+
+                    <div class="custom-field-group">
+                      <label for="pg-cell-behavior" class="custom-field-label">Comportamento / Estado Inicial</label>
+                      <select id="pg-cell-behavior" class="radar-input custom-select">
+                        <option value="static">Estático / Padrão</option>
+                        <option value="moving_h">Movimento Horizontal ↔️</option>
+                        <option value="moving_v">Movimento Vertical ↕️</option>
+                        <option value="triggered">Ativado por Alavanca / Chave</option>
+                        <option value="timed">Temporizado / Piscante</option>
+                      </select>
+                    </div>
+
+                    <div class="custom-field-group">
+                      <label for="pg-cell-rotation" class="custom-field-label">Orientação / Direção</label>
+                      <select id="pg-cell-rotation" class="radar-input custom-select">
+                        <option value="0">⬆️ 0° (Padrão / Topo)</option>
+                        <option value="90">➡️ 90° (Direita)</option>
+                        <option value="180">⬇️ 180° (Baixo)</option>
+                        <option value="270">⬅️ 270° (Esquerda)</option>
+                      </select>
+                    </div>
+
+                    <div class="custom-field-group">
+                      <label for="pg-cell-note" class="custom-field-label">Texto / Senha do Enigma / Link de Canal</label>
+                      <input type="text" id="pg-cell-note" class="radar-input" placeholder="Ex: Canal #1, Senha: 2077, Texto da placa..." maxlength="80" />
+                    </div>
+
+                    <div class="pg-inspector-actions">
+                      <button type="button" class="reset-quiz-btn" id="btn-pg-delete-cell">
+                        🗑️ Remover Bloco da Célula
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Cartão de Prévia: Como o Jogo Aparece no Perfil para Visitantes -->
+                <div class="game-profile-card-preview">
+                  <span class="section-kicker">PRÉVIA NO FEED DO SEU PERFIL</span>
+                  <div class="pg-feed-card" id="pg-feed-card-preview">
+                    <div class="pg-feed-card-top">
+                      <span class="pg-feed-genre-badge" id="pg-preview-genre">🏃 PARKOUR &amp; OBSTÁCULOS</span>
+                      <span class="pg-feed-diff-badge" id="pg-preview-diff">Desafio Equilibrado</span>
+                    </div>
+                    <h4 id="pg-preview-title">PROJETO DE JOGO SEM TÍTULO</h4>
+                    <p id="pg-preview-tagline">Configure os blocos no mapa ao lado para estruturar o jogo oficial do seu perfil.</p>
+                    <div class="pg-feed-meta-row">
+                      <span id="pg-preview-theme">🟢 Matrix Topográfico</span>
+                      <span id="pg-preview-blocks">0 blocos</span>
+                    </div>
+                  </div>
+
+                  <button type="button" class="sub-action-btn pg-play-full-btn" id="btn-play-profile-game-bottom">
+                    ▶ JOGAR / TESTAR ESTE MAPA AGORA
+                  </button>
+                  <button type="button" class="btn-solid-green pg-save-full-btn" id="btn-save-profile-game">
+                    💾 SALVAR DESIGN DO JOGO NO MEU PERFIL
+                  </button>
+                  <p id="pg-save-feedback" class="form-feedback" aria-live="polite"></p>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             VITRINE DO PERFIL: FOTOS, PROJETOS, TRABALHOS & ARTE (EM DISPLAY PARA OUTROS USUÁRIOS)
+             =================================================================== -->
+        <section class="glass-box perfil-section-box" id="secao-vitrine-portfolio" data-perfil-section="vitrine">
+          <div class="perfil-section-header">
+            <div>
+              <span class="section-kicker">VITRINE PÚBLICA DO SEU PERFIL · VISÍVEL PARA OUTROS USUÁRIOS</span>
+              <h2 class="section-heading">Fotos, Projetos &amp; Trabalhos</h2>
+              <p class="section-sub">
+                Adicione fotos de looks, editoriais, projetos autorais, trabalhos de design, música, arte ou peças próprias para ficarem em exposição no seu perfil para seus amigos e visitantes.
+              </p>
+            </div>
+            <div class="perfil-section-header-right">
+              <span class="sub-selected-counter" id="perfil-portfolio-counter-badge">0 publicação(ões)</span>
+              <button type="button" class="btn-solid-green" id="btn-toggle-portfolio-creator">
+                + ADICIONAR FOTO, PROJETO OU TRABALHO
+              </button>
+            </div>
+          </div>
+
+          <!-- Filtros da Vitrine (Todos | Fotos & Looks | Projetos & Trabalhos | Arte, Design & Música) -->
+          <div class="perfil-portfolio-filters" role="group" aria-label="Filtrar vitrine do perfil">
+            <button type="button" class="filter-pill active" data-pftype="all">TODOS</button>
+            <button type="button" class="filter-pill" data-pftype="foto">📸 FOTOS &amp; LOOKS</button>
+            <button type="button" class="filter-pill" data-pftype="projeto">🛠️ PROJETOS &amp; TRABALHOS</button>
+            <button type="button" class="filter-pill" data-pftype="arte">🎨 ARTE, DESIGN &amp; MÚSICA</button>
+          </div>
+
+          <!-- Formulário Expansível para Publicar Foto, Projeto ou Trabalho -->
+          <div class="perfil-portfolio-creator" id="perfil-portfolio-creator" hidden>
+            <form id="perfil-portfolio-form" class="perfil-portfolio-form">
+              <div class="custom-upload-grid">
+                <div class="custom-upload-form">
+                  <div class="settings-two-cols">
+                    <div class="custom-field-group">
+                      <label for="pf-item-type" class="custom-field-label">1. Categoria da Publicação</label>
+                      <select id="pf-item-type" class="radar-input custom-select">
+                        <option value="foto">📸 Foto / Look / Editorial</option>
+                        <option value="projeto">🛠️ Projeto / Trabalho Autoral</option>
+                        <option value="arte">🎨 Arte / Design / Música / Colab</option>
+                      </select>
+                    </div>
+
+                    <div class="custom-field-group">
+                      <label for="pf-item-title" class="custom-field-label">2. Título da Foto ou Projeto</label>
+                      <input
+                        type="text"
+                        id="pf-item-title"
+                        class="radar-input"
+                        placeholder="Ex: Editorial Darkwear, Drop Autoral, Direção Criativa..."
+                        maxlength="90"
+                        required
+                      />
+                    </div>
+                  </div>
+
+                  <div class="custom-field-group">
+                    <label for="pf-item-desc" class="custom-field-label">3. Descrição / Conceito / Ficha Técnica (opcional)</label>
+                    <textarea
+                      id="pf-item-desc"
+                      class="radar-input settings-bio-textarea"
+                      rows="3"
+                      maxlength="340"
+                      placeholder="Conte sobre este projeto, trabalho, técnicas usadas, créditos ou referências..."
+                    ></textarea>
+                  </div>
+
+                  <div class="custom-field-group">
+                    <label for="pf-item-link" class="custom-field-label">4. Link do Projeto / Trabalho (opcional — Instagram, Behance, Spotify, Site...)</label>
+                    <input
+                      type="url"
+                      id="pf-item-link"
+                      class="radar-input"
+                      placeholder="https://..."
+                      maxlength="240"
+                    />
+                  </div>
+
+                  <div class="custom-file-upload-wrap">
+                    <input
+                      type="file"
+                      id="pf-item-file"
+                      accept="image/*"
+                      class="custom-file-input-hidden"
+                    />
+                    <label for="pf-item-file" class="btn-solid-green custom-file-btn">
+                      📷 ESCOLHER FOTO / IMAGEM DE CAPA DO PROJETO
+                    </label>
+                  </div>
+
+                  <div class="custom-tuning-actions" style="margin-top: 8px;">
+                    <button type="button" class="reset-quiz-btn" id="btn-cancel-portfolio-creator">
+                      Cancelar
+                    </button>
+                    <button type="submit" class="btn-solid-green" id="btn-publish-portfolio-item">
+                      💾 PUBLICAR NA MINHA VITRINE
+                    </button>
+                  </div>
+                  <p id="pf-item-feedback" class="form-feedback" aria-live="polite"></p>
+                </div>
+
+                <!-- Coluna de Prévia da Foto / Projeto -->
+                <div class="custom-preview-stage">
+                  <div class="pf-preview-frame" id="pf-preview-frame">
+                    <img id="pf-item-preview-img" class="pf-item-preview-img" src="" alt="Prévia da publicação" hidden />
+                    <div class="custom-preview-placeholder" id="pf-item-preview-placeholder">
+                      <span>🖼️</span>
+                      <p>Selecione uma foto ou imagem do seu projeto/trabalho ao lado para visualizar como ficará em display no seu perfil.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Grade em Display das Fotos, Projetos e Trabalhos do Usuário -->
+          <div class="perfil-portfolio-grid" id="perfil-portfolio-grid"></div>
+        </section>
+
+        <!-- ===================================================================
+             SEÇÃO 1 (TROCADA DE LUGAR PARA CIMA): ABA COMPLETA DE FIT LAB
+             =================================================================== -->
+        <section id="secao-fitlab" class="perfil-fitlab-wrap" data-perfil-section="fitlab">
+          <!-- Manequim Virtual / Fit Builder -->
+          <div class="glass-box fitlab-box">
+            <span class="section-kicker" data-i18n="fit.kicker">PROTÓTIPO INTERATIVO · FIT LAB</span>
+            <h2 class="section-heading" data-i18n="fit.title">Manequim Virtual — Montador de Fits</h2>
+            <p class="section-sub" data-i18n="fit.subtitle">
+              Combine peças por camada (Acessório, Parte Superior, Calça e Calçado) de marcas do diretório Emorphosis e das suas próprias peças recortadas para visualizar paleta, proporção e descobrir combinações.
+            </p>
+
+            <div class="fitlab-grid">
+              <!-- Manequim SVG Dinâmico -->
+              <div class="mannequin-stage">
+                <svg id="mannequin-svg" viewBox="0 0 260 460" class="mannequin-svg" aria-label="Manequim Virtual Emorphosis">
+                  <circle cx="130" cy="44" r="22" fill="#050c06" stroke="#19f028" stroke-width="1.5" />
+                  <rect x="122" y="65" width="16" height="14" rx="4" fill="#050c06" stroke="#19f028" stroke-width="1" />
+                  <g id="svg-slot-shoes">
+                    <path id="svg-shoes-shape" d="M80 386 L122 386 L122 420 L70 420 Q68 404 80 386 Z M138 386 L180 386 Q192 404 190 420 L138 420 Z" fill="#030704" stroke="#19f028" stroke-width="1.6" style="display:none" />
+                    <image id="svg-shoes-img" href="assets/img/fitlab/shoes-vilela-rock-2fivelas.png" x="46" y="384" width="168" height="66" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" />
+                  </g>
+                  <g id="svg-slot-bottom">
+                    <path id="svg-bottom-shape" d="M95 218 L165 218 L178 386 L136 386 L130 274 L124 386 L82 386 Z" fill="#050c06" stroke="#19f028" stroke-opacity="0.8" stroke-width="1.6" style="display:none" />
+                    <image id="svg-bottom-img" href="assets/img/fitlab/aevus-calca.png" x="50" y="204" width="160" height="200" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" />
+                  </g>
+                  <g id="svg-slot-top">
+                    <path id="svg-top-shape" d="M74 82 L108 76 L152 76 L186 82 L198 176 L172 180 L166 126 L166 220 L94 220 L94 126 L88 180 L62 176 Z" fill="#09140b" stroke="#19f028" stroke-width="1.8" style="display:none" />
+                    <image id="svg-top-img" href="assets/img/fitlab/aevus-jaqueta.png" x="26" y="50" width="208" height="176" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" />
+                  </g>
+                  <g id="svg-slot-acc">
+                    <g id="svg-acc-shape" style="display:none">
+                      <path d="M104 38 Q130 14 156 38 L152 46 Q130 34 108 46 Z" fill="#19f028" opacity="0.85" />
+                      <circle cx="130" cy="84" r="14" fill="none" stroke="#19f028" stroke-width="2.5" stroke-dasharray="3 2" />
+                    </g>
+                    <image id="svg-acc-img" href="assets/img/fitlab/drestudio-bone.png" x="96" y="2" width="68" height="58" preserveAspectRatio="xMidYMid meet" class="mannequin-cutout-img" />
+                  </g>
+                </svg>
+                <div class="mannequin-note" data-i18n="fit.png_note">
+                  Pronto para receber recortes PNG reais das peças das marcas e do seu perfil.
+                </div>
+              </div>
+
+              <!-- Controles de cada Camada -->
+              <div class="fitlab-controls" id="fitlab-controls"></div>
+            </div>
+          </div>
+
+          <!-- Estúdio de Upload & Recorte Automático de Peças Pessoais -->
+          <div class="glass-box custom-wardrobe-box" id="fitlab-custom-studio" style="margin-top: 22px;">
+            <span class="section-kicker" data-i18n="fit.custom_kicker">ACERVO PESSOAL PRIVADO · SINCRONIZADO NO SEU PERFIL</span>
+            <h2 class="section-heading" data-i18n="fit.custom_title">Enviar e Recortar Sua Própria Peça</h2>
+            <p class="section-sub" data-i18n="fit.custom_sub">
+              Envie a foto de uma roupa ou acessório. O site remove o fundo automaticamente, recorta a peça e adiciona à sua coleção pessoal no Manequim Virtual.
+            </p>
+
+            <div class="custom-upload-grid">
+              <div class="custom-upload-form">
+                <div class="custom-field-group">
+                  <label for="custom-piece-slot" class="custom-field-label" data-i18n="fit.slot_label">1. Categoria / Camada no Manequim</label>
+                  <select id="custom-piece-slot" class="radar-input custom-select">
+                    <option value="top" data-i18n="fit.slot_top">Parte Superior / Top (Jaqueta, Camiseta, Moletom)</option>
+                    <option value="bottom" data-i18n="fit.slot_bottom">Parte Inferior / Calça (Calça, Bermuda, Saia)</option>
+                    <option value="acc" data-i18n="fit.slot_acc">Acessório / Headwear (Boné, Gorro, Bolsa, Joia)</option>
+                    <option value="shoes" data-i18n="fit.slot_shoes">Calçado / Footwear (Bota, Tênis, Sapato)</option>
+                  </select>
+                </div>
+
+                <div class="custom-field-group">
+                  <label for="custom-piece-name" class="custom-field-label" data-i18n="fit.piece_name_label">2. Nome da Peça</label>
+                  <input
+                    type="text"
+                    id="custom-piece-name"
+                    class="radar-input"
+                    placeholder="Ex: Minha Jaqueta Estruturada, Calça Baggy..."
+                    data-i18n-placeholder="fit.piece_name_ph"
+                    maxlength="60"
+                  />
+                </div>
+
+                <div class="custom-field-group">
+                  <label for="custom-piece-brand" class="custom-field-label" data-i18n="fit.piece_brand_label">3. Marca ou Identificação (opcional)</label>
+                  <input
+                    type="text"
+                    id="custom-piece-brand"
+                    class="radar-input"
+                    placeholder="Ex: Acervo Pessoal, Peça Autoral..."
+                    data-i18n-placeholder="fit.piece_brand_ph"
+                    maxlength="40"
+                  />
+                </div>
+
+                <div class="custom-file-upload-wrap">
+                  <input
+                    type="file"
+                    id="custom-piece-file"
+                    accept="image/*"
+                    class="custom-file-input-hidden"
+                  />
+                  <label for="custom-piece-file" class="btn-solid-green custom-file-btn" data-i18n="fit.upload_btn">
+                    📷 ESCOLHER FOTO DA ROUPA (RECORTE AUTOMÁTICO)
+                  </label>
+                </div>
+
+                <div class="custom-cutout-tuning" id="custom-cutout-tuning" hidden>
+                  <div class="tuning-slider-row">
+                    <label for="custom-cutout-tolerance" data-i18n="fit.tolerance_label">Sensibilidade do Recorte de Fundo:</label>
+                    <span id="custom-tolerance-val" class="tuning-val-badge">36</span>
+                  </div>
+                  <input
+                    type="range"
+                    id="custom-cutout-tolerance"
+                    min="5"
+                    max="95"
+                    value="36"
+                    class="custom-range-slider"
+                  />
+
+                  <label class="custom-checkbox-row">
+                    <input type="checkbox" id="custom-cutout-inner" checked />
+                    <span data-i18n="fit.inner_pockets_label">Remover vãos internos do fundo (ex: entre as pernas da calça)</span>
+                  </label>
+
+                  <p class="custom-preview-hint" data-i18n="fit.preview_hint">
+                    Dica: você também pode clicar em qualquer ponto do fundo na prévia para apagar aquela cor.
+                  </p>
+
+                  <div class="custom-tuning-actions">
+                    <button type="button" class="reset-quiz-btn" id="btn-reset-cutout-clicks" data-i18n="fit.reset_clicks_btn">
+                      Restaurar recorte padrão
+                    </button>
+                    <button type="button" class="btn-solid-green" id="btn-save-custom-piece" data-i18n="fit.save_piece_btn">
+                      + ADICIONAR À MINHA COLEÇÃO E VESTIR NO MANEQUIM
+                    </button>
+                  </div>
+                </div>
+                <p id="custom-upload-feedback" class="form-feedback" aria-live="polite"></p>
+              </div>
+
+              <div class="custom-preview-stage" id="custom-preview-stage">
+                <div class="custom-preview-checkerboard" id="custom-preview-box">
+                  <canvas id="custom-cutout-canvas" class="custom-cutout-canvas" hidden></canvas>
+                  <div class="custom-preview-placeholder" id="custom-preview-placeholder">
+                    <span>✂️</span>
+                    <p>Selecione uma foto de roupa ao lado para visualizar o recorte automático em fundo transparente.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="personal-wardrobe-gallery-wrap">
+              <div class="quiz-results-header">
+                <h3 class="quiz-step-title" data-i18n="fit.my_collection_title">Minhas Peças Recortadas no Fit Lab</h3>
+                <span class="sub-selected-counter" id="personal-wardrobe-count">0 peça(s)</span>
+              </div>
+              <div class="personal-wardrobe-grid" id="personal-wardrobe-grid"></div>
+            </div>
+          </div>
+
+          <!-- Arquivo de Coleções & Drops de Marcas -->
+          <div class="glass-box collections-box" style="margin-top: 22px;">
+            <span class="section-kicker" data-i18n="col.kicker">ARQUIVO &amp; LOOKBOOKS</span>
+            <h2 class="section-heading" data-i18n="col.title">Coleções &amp; Drops em Destaque</h2>
+            <p class="section-sub" data-i18n="col.subtitle">
+              Explore lançamentos, colaborações recentes e acesse o Instagram oficial de cada marca.
+            </p>
+            <div class="collections-grid" id="collections-grid"></div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             SEÇÃO 2 (TROCADA DE LUGAR COM FIT LAB): MARCAS EM QUE ESTOU INSCRITO
+             + OS 3 CONTADORES DA SEGUNDA IMAGEM DENTRO DESTE BLOCO
+             =================================================================== -->
+        <section class="glass-box perfil-section-box" id="secao-marcas-inscritas" data-perfil-section="marcas">
+          <!-- Os 3 contadores movidos para dentro do bloco Marcas em que Estou Inscrito -->
+          <div class="perfil-kpi-row perfil-kpi-inside-box">
+            <a href="#secao-marcas-inscritas" class="perfil-kpi-card">
+              <span class="kpi-num" id="kpi-subscribed-count">0</span>
+              <span class="kpi-label">MARCAS EM QUE ESTOU INSCRITO</span>
+            </a>
+            <a href="#secao-fitlab" class="perfil-kpi-card">
+              <span class="kpi-num" id="kpi-wardrobe-count">0</span>
+              <span class="kpi-label">PEÇAS SALVAS NO MEU FIT LAB</span>
+            </a>
+            <a href="#secao-novas-marcas" class="perfil-kpi-card">
+              <span class="kpi-num" id="kpi-newbrands-count">0</span>
+              <span class="kpi-label">ALERTAS DE NOVAS MARCAS NO SITE</span>
+            </a>
+          </div>
+
+          <div class="perfil-section-header">
+            <div>
+              <span class="section-kicker">RADAR PESSOAL DE MARCAS &amp; DROPS</span>
+              <h2 class="section-heading">Marcas em que Estou Inscrito</h2>
+              <p class="section-sub">
+                Acompanhe abaixo as marcas que você assinou. Você pode acessar o perfil/Instagram de cada uma, remover marcas ou inscrever-se em novas marcas do catálogo.
+              </p>
+            </div>
+            <div class="perfil-section-header-right">
+              <span class="sub-selected-counter" id="perfil-sub-counter-badge">0 marca(s)</span>
+              <button type="button" class="btn-solid-green" id="btn-toggle-add-brands-panel">
+                + GERENCIAR / ADICIONAR MARCAS
+              </button>
+            </div>
+          </div>
+
+          <!-- Painel Expansível para Adicionar / Selecionar Marcas -->
+          <div class="perfil-brand-picker-drawer" id="perfil-brand-picker-drawer" hidden>
+            <div class="sub-selector-toolbar">
+              <input
+                type="search"
+                id="perfil-brand-picker-search"
+                class="radar-input sub-brand-search"
+                placeholder="Buscar entre as 151 marcas para inscrever ou remover..."
+              />
+              <div class="sub-toolbar-actions">
+                <button type="button" class="sub-action-btn" id="btn-perfil-select-all-brands">
+                  ★ INSCREVER EM TODAS AS MARCAS
+                </button>
+                <button type="button" class="sub-action-btn" id="btn-perfil-clear-all-brands">
+                  Limpar seleção
+                </button>
+              </div>
+            </div>
+            <div class="sub-brands-picker" id="perfil-brands-picker-grid"></div>
+          </div>
+
+          <!-- Grade Visual das Marcas Inscritas -->
+          <div class="perfil-subscribed-grid" id="perfil-subscribed-grid"></div>
+        </section>
+
+        <!-- ===================================================================
+             SEÇÃO 3: CENTRAL DE NOTIFICAÇÕES DE NOVAS MARCAS NO SITE
+             =================================================================== -->
+        <section class="glass-box perfil-section-box" id="secao-novas-marcas" data-perfil-section="marcas">
+          <div class="perfil-section-header">
+            <div>
+              <span class="section-kicker">SISTEMA DE NOTIFICAÇÕES · CATÁLOGO VIVO</span>
+              <h2 class="section-heading">Novas Marcas Adicionadas ao Site</h2>
+              <p class="section-sub">
+                Sempre que uma marca nova é adicionada à Emorphosis, ela aparece aqui e no seu sino de notificações. Inscreva-se com 1 clique nas marcas recém-chegadas.
+              </p>
+            </div>
+            <div class="perfil-section-header-right">
+              <button type="button" class="reset-quiz-btn" id="btn-perfil-mark-notifs-read">
+                ✓ MARCAR TODAS COMO VISTAS
+              </button>
+            </div>
+          </div>
+
+          <div class="perfil-new-brands-grid" id="perfil-new-brands-grid"></div>
+        </section>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="assets/js/i18n.js?v=20261201g"></script>
+  <script src="assets/js/main.js?v=20261203t"></script>
+  <script src="assets/js/marcas-app.js?v=20261201g"></script>
+  <script src="assets/js/auth-user.js?v=20261203t"></script>
+  <script src="assets/js/game-studio-hub.js?v=20261203n"></script>
+  <script src="assets/js/pwa.js?v=20261203i" defer></script>
+</body>
+</html>

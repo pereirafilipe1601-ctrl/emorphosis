@@ -11,6 +11,7 @@
 
   let brandsData = [];
   let activeFilter = "all";
+  let activeGarment = "all";
   let searchQuery = "";
   let currentSubtab = "catalogo";
 
@@ -87,7 +88,7 @@
     }
   };
 
-  // Peças por camada para o Manequim Virtual (Fit Lab)
+  // Peças por camada para o Manequim Virtual (Fit Lab) — 69 recortes PNG reais curados de marcas do diretório (maioria marcas independentes/menores)
   const FIT_SLOTS = [
     {
       id: "acc",
@@ -97,44 +98,84 @@
         {
           slug: "drestudio",
           brand: "Drestudio",
-          piecePt: "Boné Estruturado em Relevo",
-          pieceEn: "Embossed Structured Cap",
+          piecePt: "Boné Estruturado Acid Wash em Relevo",
+          pieceEn: "Embossed Acid Wash Structured Cap",
           cutout: "assets/img/fitlab/drestudio-bone.png",
           comingSoon: true,
           fill: "#19f028",
           stroke: "#52ff5e"
         },
         {
-          slug: "ablaze",
-          brand: "Ablaze",
-          piecePt: "Coifa & Choker Chainmail Artesanal",
-          pieceEn: "Artisanal Chainmail Coif & Choker",
-          fill: "#19f028",
-          stroke: "#52ff5e"
-        },
-        {
-          slug: "vinegar",
-          brand: "Vinegar Archive",
-          piecePt: "Corrente & Óculos Archive",
-          pieceEn: "Archive Silver Chain & Eyewear",
-          fill: "#12b820",
+          slug: "desprezo",
+          brand: "Desprezo",
+          piecePt: "Boné P.U.N.K. World Tour",
+          pieceEn: "P.U.N.K. World Tour Cap",
+          cutout: "assets/img/fitlab/acc-desprezo-punk-cap.png",
+          fill: "#141416",
           stroke: "#19f028"
         },
         {
-          slug: "aboveavarage",
-          brand: "Above Average",
-          piecePt: "Beanie & Joalheria Street",
-          pieceEn: "Street Beanie & Heavy Silver",
-          fill: "#0d3812",
-          stroke: "#19f028"
-        },
-        {
-          slug: "clemente",
-          brand: "Clemente Studio",
-          piecePt: "Peça Metálica Minimalista",
-          pieceEn: "Minimal Sculpted Metal Piece",
-          fill: "#145c1c",
+          slug: "halt",
+          brand: "Halt Fever",
+          piecePt: "Signal Cap Distressed Red",
+          pieceEn: "Signal Distressed Red Cap",
+          cutout: "assets/img/fitlab/acc-halt-signal-cap.png",
+          fill: "#7c1d1d",
           stroke: "#39ff48"
+        },
+        {
+          slug: "1of1",
+          brand: "1of1 Exclusivist",
+          piecePt: "Boné Ash Leather Uniform",
+          pieceEn: "Ash Leather Uniform Dad Hat",
+          cutout: "assets/img/fitlab/acc-1of1-ash-leather-cap.png",
+          fill: "#1a1a1d",
+          stroke: "#19f028"
+        },
+        {
+          slug: "1of1",
+          brand: "1of1 Exclusivist",
+          piecePt: "Boné Ghost Leather Uniform Black",
+          pieceEn: "Ghost Leather Uniform Black Cap",
+          cutout: "assets/img/fitlab/acc-1of1-black-leather-cap.png",
+          fill: "#121214",
+          stroke: "#19f028"
+        },
+        {
+          slug: "misfits",
+          brand: "Misfits",
+          piecePt: "Boné Paraíso Recortes Desconstruídos",
+          pieceEn: "Paraíso Deconstructed Panel Cap",
+          cutout: "assets/img/fitlab/acc-misfits-paraiso-cap.png",
+          fill: "#1e221d",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "diptaller",
+          brand: "Diptaller",
+          piecePt: "Boné Pillbox CARdipÊ em Lã",
+          pieceEn: "CARdipÊ Wool Pillbox Cap",
+          cutout: "assets/img/fitlab/acc-diptaller-pillbox.png",
+          fill: "#e5e4e0",
+          stroke: "#19f028"
+        },
+        {
+          slug: "viga",
+          brand: "Viga Shoes",
+          piecePt: "Bolsa Rivet Bag em Couro Preto",
+          pieceEn: "Rivet Black Leather Tote Bag",
+          cutout: "assets/img/fitlab/acc-viga-rivet-bag.png",
+          fill: "#141416",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "halt",
+          brand: "Halt Fever",
+          piecePt: "Bolsa Giant Nomad 3-in-1 Couro",
+          pieceEn: "Giant Nomad 3-in-1 Leather Carry Bag",
+          cutout: "assets/img/fitlab/acc-halt-nomad-bag.png",
+          fill: "#161618",
+          stroke: "#19f028"
         }
       ]
     },
@@ -146,57 +187,254 @@
         {
           slug: "aevus",
           brand: "Atelier Aevus",
-          piecePt: "Jaqueta Estruturada Handmade",
-          pieceEn: "Structured Handmade Jacket",
+          piecePt: "Jaqueta Couro Estruturada Handmade",
+          pieceEn: "Structured Handmade Leather Jacket",
           cutout: "assets/img/fitlab/aevus-jaqueta.png",
           fill: "#061108",
-          stroke: "#19f028",
-          path: "M72 80 L108 75 L152 75 L188 80 L200 178 L173 182 L166 124 L166 218 L94 218 L94 124 L87 182 L60 178 Z"
+          stroke: "#19f028"
         },
         {
-          slug: "carnan",
-          brand: "Carnan",
-          piecePt: "Overshirt / Tricô Contemporâneo",
-          pieceEn: "Contemporary Knit Overshirt",
-          fill: "#0a1c0d",
-          stroke: "#39ff48",
-          path: "M76 82 L108 76 L152 76 L184 82 L195 174 L170 178 L164 126 L164 222 L96 222 L96 126 L90 178 L65 174 Z"
+          slug: "halt",
+          brand: "Halt Fever",
+          piecePt: "Parka Anabaptism Oversized Military Twill",
+          pieceEn: "Anabaptism Oversized Washed Twill Parka",
+          cutout: "assets/img/fitlab/top-halt-twill-parka.png",
+          fill: "#2d3329",
+          stroke: "#39ff48"
         },
         {
-          slug: "borra",
-          brand: "Borra",
-          piecePt: "Hoodie Upcycling Desconstruído",
-          pieceEn: "Deconstructed Upcycled Hoodie",
-          fill: "#0d2411",
-          stroke: "#19f028",
-          path: "M68 80 L106 72 L154 72 L192 80 L204 182 L175 186 L168 128 L168 224 L92 224 L92 128 L85 186 L56 182 Z"
+          slug: "halt",
+          brand: "Halt Fever",
+          piecePt: "Longsleeve Deadletter Zip-Off Layered",
+          pieceEn: "Deadletter Zip-Off Layered Longsleeve",
+          cutout: "assets/img/fitlab/top-halt-deadletter-ls.png",
+          fill: "#1c1c1e",
+          stroke: "#19f028"
         },
         {
-          slug: "doth",
-          brand: "Doth Project",
-          piecePt: "Shell Modular Utilitária",
-          pieceEn: "Modular Utilitarian Shell",
-          fill: "#07170a",
-          stroke: "#29ff38",
-          path: "M72 80 L108 75 L152 75 L188 80 L198 180 L172 182 L166 126 L166 220 L94 220 L94 126 L88 182 L62 180 Z"
+          slug: "hextermina",
+          brand: "Hextermina",
+          piecePt: "Longsleeve Blade Layered",
+          pieceEn: "Blade Layered Graphic Longsleeve",
+          cutout: "assets/img/fitlab/top-hextermina-blade-ls.png",
+          fill: "#141416",
+          stroke: "#39ff48"
         },
         {
-          slug: "piet",
-          brand: "Piet",
-          piecePt: "Camiseta Boxy Heavyweight",
-          pieceEn: "Heavyweight Boxy Graphic Tee",
-          fill: "#091a0c",
-          stroke: "#19f028",
-          path: "M74 82 L108 76 L152 76 L186 82 L196 142 L168 148 L164 122 L164 220 L96 220 L96 122 L92 148 L64 142 Z"
+          slug: "hextermina",
+          brand: "Hextermina",
+          piecePt: "Moletom Zip Magic Exists",
+          pieceEn: "Magic Exists Zip Hoodie",
+          cutout: "assets/img/fitlab/top-hextermina-magic-hoodie.png",
+          fill: "#18181c",
+          stroke: "#19f028"
         },
         {
-          slug: "cruel",
-          brand: "Cruel",
-          piecePt: "Longsleeve Darkwear Gráfica",
-          pieceEn: "Darkwear Graphic Longsleeve",
-          fill: "#040b05",
-          stroke: "#19f028",
-          path: "M75 82 L108 76 L152 76 L185 82 L196 178 L172 180 L165 126 L165 218 L95 218 L95 126 L88 180 L64 178 Z"
+          slug: "cipher",
+          brand: "Cipher Plague",
+          piecePt: "Moletom Zip Extinction Black",
+          pieceEn: "Extinction Black Zip Hoodie",
+          cutout: "assets/img/fitlab/top-cipher-extinction-hoodie.png",
+          fill: "#121214",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "cipher",
+          brand: "Cipher Plague",
+          piecePt: "Longsleeve Waffle Tribal Black",
+          pieceEn: "Waffle Tribal Black Longsleeve",
+          cutout: "assets/img/fitlab/top-cipher-waffle-ls.png",
+          fill: "#161618",
+          stroke: "#19f028"
+        },
+        {
+          slug: "desprezo",
+          brand: "Desprezo",
+          piecePt: "Jaqueta Tracksuit P.U.N.K.",
+          pieceEn: "P.U.N.K. Cutout Tracksuit Jacket",
+          cutout: "assets/img/fitlab/top-desprezo-track-jacket.png",
+          fill: "#151517",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "desprezo",
+          brand: "Desprezo",
+          piecePt: "Polo Longsleeve P.U.N.K. Anti Polo",
+          pieceEn: "P.U.N.K. Anti Polo Longsleeve",
+          cutout: "assets/img/fitlab/top-desprezo-anti-polo.png",
+          fill: "#18181b",
+          stroke: "#19f028"
+        },
+        {
+          slug: "dyingbrains",
+          brand: "Dying Brains",
+          piecePt: "Moletom Extase Destroyed Black",
+          pieceEn: "Extase Destroyed Black Hoodie",
+          cutout: "assets/img/fitlab/top-dyingbrains-extase-hoodie.png",
+          fill: "#161618",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "duck",
+          brand: "Duck",
+          piecePt: "Moletom c/ Moicano Desgosto",
+          pieceEn: "Mohawk Hood Graphic Hoodie",
+          cutout: "assets/img/fitlab/top-duck-moicano-hoodie.png",
+          fill: "#18181a",
+          stroke: "#19f028"
+        },
+        {
+          slug: "eto",
+          brand: "Eto Gallery",
+          piecePt: "Moletom Zip Camo Panel Black",
+          pieceEn: "Camo Panel Zip Hoodie Black",
+          cutout: "assets/img/fitlab/top-eto-camo-hoodie.png",
+          fill: "#1d1f1c",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "eto",
+          brand: "Eto Gallery",
+          piecePt: "Longsleeve Waffle Sliced Black",
+          pieceEn: "Waffle Sliced Raglan Longsleeve",
+          cutout: "assets/img/fitlab/top-eto-waffle-ls.png",
+          fill: "#171719",
+          stroke: "#19f028"
+        },
+        {
+          slug: "hardjeanssanto",
+          brand: "Hard Jeans Santo",
+          piecePt: "Moletom Pierced Party Club Black",
+          pieceEn: "Pierced Party Club Black Hoodie",
+          cutout: "assets/img/fitlab/top-hardjeans-pierced-hoodie.png",
+          fill: "#141416",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "hardjeanssanto",
+          brand: "Hard Jeans Santo",
+          piecePt: "Long Double Sleeve Daddypirate",
+          pieceEn: "Double Sleeve Daddypirate Top",
+          cutout: "assets/img/fitlab/top-hardjeans-daddypirate-ls.png",
+          fill: "#1b1b1e",
+          stroke: "#19f028"
+        },
+        {
+          slug: "onyx",
+          brand: "Onyx Five",
+          piecePt: "Longsleeve [IRON] Raw Seam",
+          pieceEn: "[IRON] Raw Seam Longsleeve",
+          cutout: "assets/img/fitlab/top-onyx-iron-ls.png",
+          fill: "#161618",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "secta",
+          brand: "Secta",
+          piecePt: "Blazer Double Breasted Switch",
+          pieceEn: "Double Breasted Switch Blazer",
+          cutout: "assets/img/fitlab/top-secta-switch-blazer.png",
+          fill: "#141518",
+          stroke: "#19f028"
+        },
+        {
+          slug: "egho",
+          brand: "Egho Studios",
+          piecePt: "Jaqueta Workwear Vermelha x WSG",
+          pieceEn: "Red Work Jacket x WSG",
+          cutout: "assets/img/fitlab/top-egho-red-work-jacket.png",
+          fill: "#6e1a1a",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "egho",
+          brand: "Egho Studios",
+          piecePt: "Moletom Zip Faith Washed Purple",
+          pieceEn: "Faith Washed Zip Hoodie",
+          cutout: "assets/img/fitlab/top-egho-faith-hoodie.png",
+          fill: "#3b234a",
+          stroke: "#19f028"
+        },
+        {
+          slug: "1of1",
+          brand: "1of1 Exclusivist",
+          piecePt: "Jersey Black Phantom Alternate",
+          pieceEn: "Black Phantom Alternate Jersey",
+          cutout: "assets/img/fitlab/top-1of1-phantom-jersey.png",
+          fill: "#141416",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "core",
+          brand: "Core Archivist",
+          piecePt: "Camiseta Boxy Core OC Black",
+          pieceEn: "Boxy Tee Core OC Black",
+          cutout: "assets/img/fitlab/top-core-boxy-tee.png",
+          fill: "#151517",
+          stroke: "#19f028"
+        },
+        {
+          slug: "misfits",
+          brand: "Misfits",
+          piecePt: "Casaco de Flanela Pandemic c/ Capuz",
+          pieceEn: "Pandemic Hooded Flannel Jacket",
+          cutout: "assets/img/fitlab/top-misfits-flanela-pandemic.png",
+          fill: "#382b24",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "misfits",
+          brand: "Misfits",
+          piecePt: "Camiseta Boxy Tamanduá Off-White",
+          pieceEn: "Tamanduá Boxy Tee Off-White",
+          cutout: "assets/img/fitlab/top-misfits-tamandua-tee.png",
+          fill: "#1a1a1d",
+          stroke: "#19f028"
+        },
+        {
+          slug: "desgosto",
+          brand: "Desgosto",
+          piecePt: "Camiseta Oversized Compre Minha Arte",
+          pieceEn: "Compre Minha Arte Oversized Tee",
+          cutout: "assets/img/fitlab/top-desgosto-compre-arte.png",
+          fill: "#161618",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "sczosix",
+          brand: "Sczo-6",
+          piecePt: "Jaqueta Assimétrica Zip SJ02",
+          pieceEn: "SJ02 Asymmetric Zip Jacket",
+          cutout: "assets/img/fitlab/top-sczo6-sj02-jacket.png",
+          fill: "#1a1c1e",
+          stroke: "#19f028"
+        },
+        {
+          slug: "diptaller",
+          brand: "Diptaller",
+          piecePt: "Jaqueta Bieral 2 Verde Oliva",
+          pieceEn: "Bieral 2 Olive Work Jacket",
+          cutout: "assets/img/fitlab/top-diptaller-bieral-jacket.png",
+          fill: "#1e3528",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "pace",
+          brand: "Pace",
+          piecePt: "Jaqueta Oba Work Distressed",
+          pieceEn: "Oba Distressed Work Jacket",
+          cutout: "assets/img/fitlab/top-pace-oba-jacket.png",
+          fill: "#28362b",
+          stroke: "#19f028"
+        },
+        {
+          slug: "pace",
+          brand: "Pace",
+          piecePt: "Jaqueta Couro Tobi Gola Shearling",
+          pieceEn: "Tobi Leather Shearling Collar Jacket",
+          cutout: "assets/img/fitlab/top-pace-tobi-leather.png",
+          fill: "#3b281e",
+          stroke: "#39ff48"
         }
       ]
     },
@@ -212,53 +450,169 @@
           pieceEn: "Distressed Washed Wide Denim Trousers",
           cutout: "assets/img/fitlab/aevus-calca.png",
           fill: "#061208",
-          stroke: "#19f028",
-          path: "M95 218 L165 218 L180 386 L136 386 L130 272 L124 386 L80 386 Z"
+          stroke: "#19f028"
         },
         {
-          slug: "dod-alfaiataria",
-          brand: "DOD Alfaiataria",
-          piecePt: "Calça Alfaiataria Pregueada Wide",
-          pieceEn: "Wide Pleated Tailored Trousers",
-          fill: "#061208",
-          stroke: "#19f028",
-          path: "M95 218 L165 218 L180 386 L136 386 L130 272 L124 386 L80 386 Z"
+          slug: "halt",
+          brand: "Halt Fever",
+          piecePt: "Calça Pall Holster Pocket Denim Black",
+          pieceEn: "Pall Holster Pocket Washed Black Denim",
+          cutout: "assets/img/fitlab/bottom-halt-holster-denim.png",
+          fill: "#1b1c1f",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "halt",
+          brand: "Halt Fever",
+          piecePt: "Bermuda Pine Frayed Twill Oil Camo",
+          pieceEn: "Pine Frayed Twill Shorts Oil Camo",
+          cutout: "assets/img/fitlab/bottom-halt-oil-camo-shorts.png",
+          fill: "#2c2f27",
+          stroke: "#19f028"
+        },
+        {
+          slug: "desprezo",
+          brand: "Desprezo",
+          piecePt: "Calça Kulture Bootcut Jeans",
+          pieceEn: "Kulture Bootcut Black Jeans",
+          cutout: "assets/img/fitlab/bottom-desprezo-bootcut-jeans.png",
+          fill: "#1c222b",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "desprezo",
+          brand: "Desprezo",
+          piecePt: "Calça Classic Barrel Denim Light Wash",
+          pieceEn: "Classic Barrel Light Wash Denim",
+          cutout: "assets/img/fitlab/bottom-desprezo-barrel-denim.png",
+          fill: "#263140",
+          stroke: "#19f028"
+        },
+        {
+          slug: "cipher",
+          brand: "Cipher Plague",
+          piecePt: "Calça Shadow Tribal Black",
+          pieceEn: "Shadow Tribal Wide Black Pants",
+          cutout: "assets/img/fitlab/bottom-cipher-shadow-pants.png",
+          fill: "#141416",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "cipher",
+          brand: "Cipher Plague",
+          piecePt: "Bermuda Cargo Camo",
+          pieceEn: "Urban Camo Cargo Shorts",
+          cutout: "assets/img/fitlab/bottom-cipher-camo-bermuda.png",
+          fill: "#2f332a",
+          stroke: "#19f028"
+        },
+        {
+          slug: "hextermina",
+          brand: "Hextermina",
+          piecePt: "Calça Moletom Wide Swords",
+          pieceEn: "Swords Graphic Wide Sweatpants",
+          cutout: "assets/img/fitlab/bottom-hextermina-swords-sweatpants.png",
+          fill: "#161618",
+          stroke: "#39ff48"
         },
         {
           slug: "hardjeanssanto",
           brand: "Hard Jeans Santo",
-          piecePt: "Denim Baggy Estruturado",
-          pieceEn: "Structured Raw Baggy Denim",
-          fill: "#091b0c",
-          stroke: "#39ff48",
-          path: "M94 218 L166 218 L184 386 L135 386 L130 278 L125 386 L76 386 Z"
+          piecePt: "Calça Elite Resined Waxed Black",
+          pieceEn: "Elite Resined Waxed Pants",
+          cutout: "assets/img/fitlab/bottom-hardjeans-resined-pants.png",
+          fill: "#151517",
+          stroke: "#19f028"
         },
         {
-          slug: "onyx",
-          brand: "Onyx Five",
-          piecePt: "Calça Sob Medida Avant-Garde",
-          pieceEn: "Bespoke Avant-Garde Trousers",
-          fill: "#040a05",
-          stroke: "#19f028",
-          path: "M95 218 L165 218 L176 386 L137 386 L130 268 L123 386 L84 386 Z"
+          slug: "hardjeanssanto",
+          brand: "Hard Jeans Santo",
+          piecePt: "Calça Long Flare Dirty Black Destroyed",
+          pieceEn: "Long Flare Dirty Black Jeans",
+          cutout: "assets/img/fitlab/bottom-hardjeans-flare-dirty.png",
+          fill: "#1b1c1e",
+          stroke: "#39ff48"
         },
         {
-          slug: "secta",
-          brand: "Secta",
-          piecePt: "Corte Reto Sob Medida Escuro",
-          pieceEn: "Dark Bespoke Straight Cut",
-          fill: "#071409",
-          stroke: "#29ff38",
-          path: "M96 218 L164 218 L172 386 L136 386 L130 270 L124 386 L88 386 Z"
+          slug: "hardjeanssanto",
+          brand: "Hard Jeans Santo",
+          piecePt: "Calça Conversível Samael Zipped Olive",
+          pieceEn: "Samael Zip-Off Cargo Pants Olive",
+          cutout: "assets/img/fitlab/bottom-hardjeans-samael-jorts.png",
+          fill: "#2d3228",
+          stroke: "#19f028"
+        },
+        {
+          slug: "kleos",
+          brand: "Kleos",
+          piecePt: "Calça Kleos Bootcut Black",
+          pieceEn: "Kleos Bootcut Black Trousers",
+          cutout: "assets/img/fitlab/bottom-kleos-bootcut-black.png",
+          fill: "#18191c",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "eto",
+          brand: "Eto Gallery",
+          piecePt: "Calça 1.0 Reworked Black",
+          pieceEn: "1.0 Reworked Wide Track Pants",
+          cutout: "assets/img/fitlab/bottom-eto-reworked-pants.png",
+          fill: "#18181a",
+          stroke: "#19f028"
+        },
+        {
+          slug: "egho",
+          brand: "Egho Studios",
+          piecePt: "Calça Work Flare Denim x WSG",
+          pieceEn: "Work Flare Distressed Denim x WSG",
+          cutout: "assets/img/fitlab/bottom-egho-work-flare.png",
+          fill: "#273445",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "gurte",
+          brand: "Gurte",
+          piecePt: "Calça Unissex Straight Raw Jeans",
+          pieceEn: "Unisex Straight Raw Indigo Jeans",
+          cutout: "assets/img/fitlab/bottom-gurte-straight-jeans.png",
+          fill: "#2a3542",
+          stroke: "#19f028"
+        },
+        {
+          slug: "kardigan",
+          brand: "Kardigan Studios",
+          piecePt: "Calça Bay Wide Vintage Wash Jeans",
+          pieceEn: "Bay Wide Vintage Wash Jeans",
+          cutout: "assets/img/fitlab/bottom-kardigan-bay-jeans.png",
+          fill: "#232b36",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "diptaller",
+          brand: "Diptaller",
+          piecePt: "Calça Baggy Âmbar Denim c/ Faixa Lateral",
+          pieceEn: "Âmbar Baggy Side-Stripe Denim",
+          cutout: "assets/img/fitlab/bottom-diptaller-ambar-denim.png",
+          fill: "#2b2623",
+          stroke: "#19f028"
+        },
+        {
+          slug: "noirdivison",
+          brand: "Noir Division",
+          piecePt: "Calça Denim Flare ND Dark",
+          pieceEn: "ND Dark Tailored Flare Denim",
+          cutout: "assets/img/fitlab/bottom-noir-flare-nd.png",
+          fill: "#161619",
+          stroke: "#39ff48"
         },
         {
           slug: "pace",
           brand: "Pace",
-          piecePt: "Calça Cargo Utilitária",
-          pieceEn: "Utilitarian Relaxed Cargo Pants",
-          fill: "#0b1f0e",
-          stroke: "#19f028",
-          path: "M94 218 L166 218 L182 386 L136 386 L130 276 L124 386 L78 386 Z"
+          piecePt: "Calça Hideki Black Baggy Denim",
+          pieceEn: "Hideki Black Baggy Denim Pants",
+          cutout: "assets/img/fitlab/bottom-pace-hideki-denim.png",
+          fill: "#18191c",
+          stroke: "#19f028"
         }
       ]
     },
@@ -270,25 +624,118 @@
         {
           slug: "vilela",
           brand: "Vilela Boots",
-          piecePt: "Bota Artesanal Solado Tratorado",
-          pieceEn: "Handcrafted Heavy Lug Boot",
+          piecePt: "Coturno Cano Alto Rock 2 Fivelas Couro",
+          pieceEn: "High Combat Boot w/ 2 Buckles",
+          cutout: "assets/img/fitlab/shoes-vilela-rock-2fivelas.png",
           fill: "#030704",
+          stroke: "#19f028"
+        },
+        {
+          slug: "vilela",
+          brand: "Vilela Boots",
+          piecePt: "Coturno Cano Médio Combate Couro Preto",
+          pieceEn: "Mid Leather Combat Lug Boot",
+          cutout: "assets/img/fitlab/shoes-vilela-combate-couro.png",
+          fill: "#141416",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "vilela",
+          brand: "Vilela Boots",
+          piecePt: "Bota Creeper Couro c/ Fivela e Zíper",
+          pieceEn: "Platform Creeper Buckle Boot",
+          cutout: "assets/img/fitlab/shoes-vilela-creeper-fivela.png",
+          fill: "#151518",
+          stroke: "#19f028"
+        },
+        {
+          slug: "vilela",
+          brand: "Vilela Boots",
+          piecePt: "Coturno Cano Baixo Costura Amarela",
+          pieceEn: "Low Yellow-Stitch Leather Boot",
+          cutout: "assets/img/fitlab/shoes-vilela-cano-baixo-amarelo.png",
+          fill: "#181715",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "viga",
+          brand: "Viga Shoes",
+          piecePt: "Framed Moc Toe Couro Black",
+          pieceEn: "Framed Moc Black Leather Shoe",
+          cutout: "assets/img/fitlab/shoes-viga-framed-moc.png",
+          fill: "#151517",
           stroke: "#19f028"
         },
         {
           slug: "viga",
           brand: "Viga Shoes",
-          piecePt: "Sapato / Derby Autoral em Couro",
-          pieceEn: "Artisanal Leather Derby",
-          fill: "#081409",
+          piecePt: "Hiking Boot Lo Black Floater",
+          pieceEn: "Hiking Boot Lo Black Floater",
+          cutout: "assets/img/fitlab/shoes-viga-hiking-boot.png",
+          fill: "#18181b",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "viga",
+          brand: "Viga Shoes",
+          piecePt: "Derby Cannadian Worker Black",
+          pieceEn: "Cannadian Worker Lug Derby Black",
+          cutout: "assets/img/fitlab/shoes-viga-cannadian-worker.png",
+          fill: "#161619",
+          stroke: "#19f028"
+        },
+        {
+          slug: "viga",
+          brand: "Viga Shoes",
+          piecePt: "Loafer Clown Classic Black",
+          pieceEn: "Clown Classic Black Leather Loafer",
+          cutout: "assets/img/fitlab/shoes-viga-loafer-clown.png",
+          fill: "#17171a",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "viga",
+          brand: "Viga Shoes",
+          piecePt: "Soccer Derby Camurça Sand Castor",
+          pieceEn: "Soccer Derby Sand Castor Suede",
+          cutout: "assets/img/fitlab/shoes-viga-soccer-derby.png",
+          fill: "#7d6b58",
+          stroke: "#19f028"
+        },
+        {
+          slug: "agui",
+          brand: "Agui",
+          piecePt: "Derby Tabi Autoral em Couro Preto",
+          pieceEn: "Split-Toe Tabi Leather Derby",
+          cutout: "assets/img/fitlab/shoes-agui-derby-tabi.png",
+          fill: "#151517",
           stroke: "#39ff48"
         },
         {
           slug: "agui",
           brand: "Agui",
-          piecePt: "Silhueta Street / Mule Autoral",
-          pieceEn: "Contemporary Street Footwear",
-          fill: "#0b1c0d",
+          piecePt: "Bota Noir Slouchy Preta",
+          pieceEn: "Noir Slouchy Black Leather Boot",
+          cutout: "assets/img/fitlab/shoes-agui-bota-noir.png",
+          fill: "#141416",
+          stroke: "#19f028"
+        },
+        {
+          slug: "agui",
+          brand: "Agui",
+          piecePt: "Bobota II Cano Alto Couro Preto",
+          pieceEn: "Bobota II Tall Leather Boot",
+          cutout: "assets/img/fitlab/shoes-agui-bobota-preta.png",
+          fill: "#18181b",
+          stroke: "#39ff48"
+        },
+        {
+          slug: "workingtitle",
+          brand: "Working Title",
+          piecePt: "TRKK Technical Slip-On Black",
+          pieceEn: "TRKK Technical Slip-On Shoe",
+          cutout: "assets/img/fitlab/shoes-wt-trkk-slipon.png",
+          fill: "#161618",
           stroke: "#19f028"
         }
       ]
@@ -508,6 +955,8 @@
     cards.forEach((el) => {
       const nameStr = el.getAttribute("data-name") || "";
       const catStr = el.getAttribute("data-categories") || "";
+      const garmentAttr = el.getAttribute("data-garments") || "";
+      const garmentTokens = garmentAttr ? garmentAttr.split(/\s+/).filter(Boolean) : [];
       const minRaw = el.getAttribute("data-min-price");
       const avgRaw = el.getAttribute("data-avg-price");
 
@@ -515,12 +964,15 @@
       const minPrice = hasPrice ? parseFloat(minRaw) : null;
       const avgPrice = hasPrice ? parseFloat(avgRaw) : null;
 
-      const matchSearch = !q || nameStr.includes(q) || catStr.includes(q);
+      const matchSearch =
+        !q || nameStr.includes(q) || catStr.includes(q) || garmentAttr.includes(q);
       const matchCat = activeFilter === "all" || catStr.includes(activeFilter);
+      const matchGarment =
+        activeGarment === "all" || garmentTokens.includes(activeGarment);
       const matchSlider = !isSliderActive || (hasPrice && minPrice <= sliderMaxPrice);
       const matchAvg = matchesAvgTier(avgPrice, hasPrice, activeAvgTier);
 
-      if (matchSearch && matchCat && matchSlider && matchAvg) {
+      if (matchSearch && matchCat && matchGarment && matchSlider && matchAvg) {
         el.style.display = "";
         visibleCount++;
         if (hasPrice && avgPrice !== null) {
@@ -531,6 +983,30 @@
         el.style.display = "none";
       }
     });
+
+    const garmentStatusEl = document.getElementById("garment-filter-status");
+    const garmentClearBtn = document.getElementById("garment-filter-clear-btn");
+    if (garmentStatusEl) {
+      const lang = window.EmorphosisI18n ? window.EmorphosisI18n.getLang() : "pt";
+      if (activeGarment === "all") {
+        garmentStatusEl.textContent =
+          lang === "en"
+            ? `${visible} brand(s) shown`
+            : `${visible} marca(s) exibida(s)`;
+      } else {
+        const activeBtn = document.querySelector(`.garment-pill[data-garment="${activeGarment}"]`);
+        const lbl = activeBtn
+          ? (activeBtn.querySelector(".garment-pill-name")?.textContent || activeGarment).trim()
+          : activeGarment.toUpperCase();
+        garmentStatusEl.textContent =
+          lang === "en"
+            ? `${visible} brand(s) with ${lbl}`
+            : `${visible} marca(s) com ${lbl}`;
+      }
+    }
+    if (garmentClearBtn) {
+      garmentClearBtn.hidden = activeGarment === "all";
+    }
 
     const countEl = document.getElementById("brand-count");
     if (countEl) countEl.textContent = String(visibleCount);
@@ -670,6 +1146,40 @@
         if (!panel.hidden && topWrap && !topWrap.contains(e.target)) {
           closeDrawerMenu();
         }
+      });
+    }
+
+    const resetGarmentState = () => {
+      activeGarment = "all";
+      document.querySelectorAll(".garment-pill").forEach((p) => {
+        const isAll = (p.getAttribute("data-garment") || "all") === "all";
+        p.classList.toggle("active", isAll);
+        p.setAttribute("aria-pressed", isAll ? "true" : "false");
+      });
+    };
+
+    document.querySelectorAll(".garment-pill").forEach((pill) => {
+      pill.addEventListener("click", () => {
+        const chosen = pill.getAttribute("data-garment") || "all";
+        if (chosen !== "all" && activeGarment === chosen) {
+          resetGarmentState();
+        } else {
+          activeGarment = chosen;
+          document.querySelectorAll(".garment-pill").forEach((p) => {
+            const isThis = (p.getAttribute("data-garment") || "all") === activeGarment;
+            p.classList.toggle("active", isThis);
+            p.setAttribute("aria-pressed", isThis ? "true" : "false");
+          });
+        }
+        applyCatalogFilter();
+      });
+    });
+
+    const garmentClearBtn = document.getElementById("garment-filter-clear-btn");
+    if (garmentClearBtn) {
+      garmentClearBtn.addEventListener("click", () => {
+        resetGarmentState();
+        applyCatalogFilter();
       });
     }
 
@@ -1075,6 +1585,18 @@
         shoesShape.setAttribute("stroke", shoes.stroke);
       }
     }
+
+    // Exporta o outfit atual do Manequim Fit Lab para uso em tempo real no Avatar Pixel Art do Criador de Jogos
+    try {
+      const snapshot = {
+        acc:    { cutout: acc.cutout || "", fill: acc.fill || "#1d1d1d", name: acc.piecePt || acc.name || "" },
+        top:    { cutout: top.cutout || "", fill: top.fill || "#181818", name: top.piecePt || top.name || "" },
+        bottom: { cutout: bottom.cutout || "", fill: bottom.fill || "#111111", name: bottom.piecePt || bottom.name || "" },
+        shoes:  { cutout: shoes.cutout || "", fill: shoes.fill || "#141414", name: shoes.piecePt || shoes.name || "" }
+      };
+      window.__EMORPHOSIS_CURRENT_FIT__ = snapshot;
+      localStorage.setItem("emorphosis_current_fit_outfit", JSON.stringify(snapshot));
+    } catch (e) {}
   }
 
   function renderFitLab() {
@@ -1333,8 +1855,11 @@
           });
           const json = await res.json();
           if (res.ok && json.ok) {
+            if (typeof window.emorphosisSyncUserBrands === "function") {
+              window.emorphosisSyncUserBrands(Array.from(subSelectedSlugs), subAllBrands);
+            }
             const countTxt = subAllBrands
-              ? brandsData.length || 133
+              ? brandsData.length || 151
               : subSelectedSlugs.size;
             feedback.textContent =
               lang === "en"
@@ -1713,12 +2238,48 @@
     cropCanvas.height = ch;
     const cropCtx = cropCanvas.getContext("2d");
     cropCtx.drawImage(canvas, minX, minY, cw, ch, 0, 0, cw, ch);
+
+    // Se a categoria selecionada for Calçado (shoes), compõe um par proporcional (Esquerdo + Direito)
+    // alinhado com as duas barras da calça no manequim (480x180) para nunca ficar desproporcional
+    const slotSelect = document.getElementById("custom-piece-slot");
+    const currentSlot = slotSelect ? slotSelect.value : "";
+    if (currentSlot === "shoes") {
+      const pairCanvas = document.createElement("canvas");
+      pairCanvas.width = 480;
+      pairCanvas.height = 180;
+      const pCtx = pairCanvas.getContext("2d");
+      const isBoot = ch / Math.max(1, cw) > 0.78;
+      const maxSw = isBoot ? 144 : 148;
+      const maxSh = isBoot ? 156 : 124;
+      const scale = Math.min(maxSw / cw, maxSh / ch);
+      const nw = Math.max(1, Math.round(cw * scale));
+      const nh = Math.max(1, Math.round(ch * scale));
+      let yPos = isBoot ? 12 : 36;
+      if (yPos + nh > 174) yPos = 174 - nh;
+      const leftX = Math.round(152 - nw / 2);
+      const rightX = Math.round(328 - nw / 2);
+
+      // Pé esquerdo
+      pCtx.drawImage(cropCanvas, 0, 0, cw, ch, leftX, yPos, nw, nh);
+      // Pé direito espelhado
+      pCtx.save();
+      pCtx.translate(rightX + nw, yPos);
+      pCtx.scale(-1, 1);
+      pCtx.drawImage(cropCanvas, 0, 0, cw, ch, 0, 0, nw, nh);
+      pCtx.restore();
+      return pairCanvas.toDataURL("image/png");
+    }
+
     return cropCanvas.toDataURL("image/png");
   }
 
   function renderPersonalWardrobeGallery() {
     const grid = document.getElementById("personal-wardrobe-grid");
     const countEl = document.getElementById("personal-wardrobe-count");
+    const kpiWardrobe = document.getElementById("kpi-wardrobe-count");
+    if (kpiWardrobe) {
+      kpiWardrobe.textContent = String(personalPieces.length);
+    }
     if (!grid) return;
 
     const lang = i18n().getLang();
@@ -1793,6 +2354,9 @@
         if (!id) return;
         personalPieces = personalPieces.filter((p) => p.id !== id);
         await deletePersonalPieceFromStorage(id);
+        if (typeof window.emorphosisSyncUserWardrobe === "function") {
+          window.emorphosisSyncUserWardrobe();
+        }
         syncPersonalPiecesIntoFitSlots();
         updateMannequinSVG();
         renderFitLab();
@@ -1800,6 +2364,15 @@
       });
     });
   }
+
+  async function reloadFitLabWardrobeFromStorage() {
+    personalPieces = await loadPersonalPiecesFromStorage();
+    syncPersonalPiecesIntoFitSlots();
+    updateMannequinSVG();
+    renderFitLab();
+    renderPersonalWardrobeGallery();
+  }
+  window.emorphosisReloadFitLabWardrobe = reloadFitLabWardrobeFromStorage;
 
   async function initPersonalWardrobe() {
     personalPieces = await loadPersonalPiecesFromStorage();
@@ -1944,6 +2517,9 @@
 
         personalPieces.unshift(newPiece);
         await savePersonalPieceToStorage(newPiece);
+        if (typeof window.emorphosisSyncUserWardrobe === "function") {
+          window.emorphosisSyncUserWardrobe();
+        }
         syncPersonalPiecesIntoFitSlots();
 
         fitState[slot] = 0;
@@ -1974,7 +2550,7 @@
   // ==========================================================================
   async function loadBrands() {
     try {
-      const res = await fetch("assets/data/marcas.json");
+      const res = await fetch("assets/data/marcas.json?v=20261205b");
       if (res.ok) {
         brandsData = await res.json();
       }
@@ -1986,8 +2562,8 @@
         if (!img) return;
         const url = link.getAttribute("href") || "";
         const handle = url.replace(/\/$/, "").split("/").pop() || "";
-        const imgFile = (img.getAttribute("src") || "").split("/").pop() || "";
-        const slug = imgFile.replace(/\.[^.]+$/, "").toLowerCase();
+        const imgFile = (img.getAttribute("src") || "").split("?")[0].split("/").pop() || "";
+        const slug = (link.getAttribute("data-slug") || imgFile.replace(/\.[^.]+$/, "")).toLowerCase();
         brandsData.push({
           slug: slug || handle,
           name: (link.getAttribute("title") || handle).split(" (@")[0],
@@ -1995,6 +2571,7 @@
           url,
           img: img.getAttribute("src") || "",
           categories: (link.getAttribute("data-categories") || "").split(/\s+/).filter(Boolean),
+          garments: (link.getAttribute("data-garments") || "").split(/\s+/).filter(Boolean),
           vibes: ["streetwear", "contemporary"]
         });
       });

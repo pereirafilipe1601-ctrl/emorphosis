@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>C:\EMORPHOSIS\JOGO\ — HISTÓRICO DE ADIÇÕES &amp; MUTAÇÕES</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Share+Tech+Mono&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --green: #39ff48;
+      --green-dim: rgba(57, 255, 72, 0.32);
+      --warn: #ffd23f;
+      --red: #ff5c72;
+      --bg: #020603;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background:
+        url("../assets/img/state-window-bg.jpg?v=20261118e") center center / cover fixed no-repeat,
+        #000000;
+      color: #e6ffe8;
+      font-family: "Share Tech Mono", monospace;
+      min-height: 100vh;
+      padding: 26px 14px 60px;
+    }
+    .dir-shell {
+      max-width: 1060px;
+      margin: 0 auto;
+      background: rgba(1, 8, 3, 0.95);
+      border: 2px solid var(--green);
+      border-radius: 8px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.95), 0 0 28px rgba(57, 255, 72, 0.24);
+      overflow: hidden;
+    }
+    .dir-titlebar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: linear-gradient(90deg, #06250b 0%, #021004 100%);
+      border-bottom: 1.5px solid var(--green);
+      padding: 11px 16px;
+    }
+    .dir-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.06em;
+    }
+    .dir-badge {
+      background: var(--green);
+      color: #000000;
+      padding: 2px 7px;
+      border-radius: 3px;
+      font-weight: 700;
+    }
+    .dir-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .dir-btn {
+      appearance: none;
+      cursor: pointer;
+      text-decoration: none;
+      background: rgba(5, 28, 9, 0.92);
+      border: 1px solid var(--green);
+      color: var(--green);
+      font-family: "Share Tech Mono", monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 6px 11px;
+      border-radius: 4px;
+      transition: all 0.14s ease;
+    }
+    .dir-btn:hover {
+      background: var(--green);
+      color: #000000;
+      box-shadow: 0 0 12px rgba(57, 255, 72, 0.55);
+    }
+    .stats-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 16px;
+      background: #020b03;
+      border-bottom: 1px solid var(--green-dim);
+    }
+    .stat-pill {
+      padding: 5px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--green-dim);
+      background: rgba(25, 240, 40, 0.08);
+      font-size: 12px;
+      color: #d6ffd9;
+    }
+    .stat-pill strong { color: var(--green); }
+    .stat-pill.is-warn {
+      border-color: rgba(255, 210, 63, 0.55);
+      background: rgba(255, 210, 63, 0.1);
+      color: #ffe68f;
+    }
+    .world-strip {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding: 10px 16px;
+      background: rgba(4, 18, 7, 0.85);
+      border-bottom: 1px solid var(--green-dim);
+      font-size: 11.5px;
+      color: #9dff9f;
+    }
+    .world-badge {
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(57, 255, 72, 0.45);
+      background: rgba(57, 255, 72, 0.12);
+      color: #ffffff;
+      font-size: 11px;
+    }
+    .dir-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 16px;
+      background: #020a03;
+      border-bottom: 1px solid var(--green-dim);
+    }
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .filter-btn {
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--green-dim);
+      background: rgba(4, 16, 6, 0.9);
+      color: rgba(210, 255, 214, 0.8);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .filter-btn.active {
+      border-color: var(--green);
+      background: rgba(57, 255, 72, 0.18);
+      color: var(--green);
+    }
+    .dir-search {
+      flex: 1 1 240px;
+      max-width: 360px;
+      background: #000000;
+      border: 1px solid var(--green);
+      border-radius: 4px;
+      color: #ffffff;
+      font-family: "Share Tech Mono", monospace;
+      font-size: 12.5px;
+      padding: 6px 10px;
+      outline: none;
+    }
+    .dir-list {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      min-height: 240px;
+    }
+    .hist-row {
+      padding: 13px 15px;
+      border-radius: 6px;
+      border: 1px solid var(--green-dim);
+      background: rgba(3, 14, 5, 0.9);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .hist-row.status-pending_review {
+      border-color: rgba(255, 210, 63, 0.65);
+      background: rgba(32, 24, 4, 0.88);
+    }
+    .hist-row.status-rejected,
+    .hist-row.status-deleted {
+      border-color: rgba(255, 92, 114, 0.42);
+      background: rgba(24, 6, 9, 0.82);
+      opacity: 0.82;
+    }
+    .hist-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: #96ff9d;
+    }
+    .hist-top-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .hist-num {
+      color: var(--green);
+      font-weight: 700;
+    }
+    .hist-author {
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .hist-eff {
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(57, 255, 72, 0.45);
+      background: rgba(57, 255, 72, 0.14);
+      color: #b7ffbc;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .hist-status {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 700;
+    }
+    .hist-status.st-approved {
+      background: rgba(57, 255, 72, 0.18);
+      border: 1px solid var(--green);
+      color: var(--green);
+    }
+    .hist-status.st-pending_review {
+      background: rgba(255, 210, 63, 0.2);
+      border: 1px solid var(--warn);
+      color: var(--warn);
+    }
+    .hist-status.st-rejected,
+    .hist-status.st-deleted {
+      background: rgba(255, 92, 114, 0.18);
+      border: 1px solid var(--red);
+      color: #ff9ba8;
+    }
+    .hist-text {
+      font-family: "Chakra Petch", sans-serif;
+      font-size: 14.5px;
+      line-height: 1.48;
+      color: #ffffff;
+    }
+    .hist-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 11.5px;
+      color: rgba(185, 245, 192, 0.72);
+    }
+    .hist-wall {
+      color: #7dff88;
+    }
+    .mod-btns {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+    .mod-ok {
+      cursor: pointer;
+      padding: 4px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--green);
+      background: rgba(57, 255, 72, 0.18);
+      color: var(--green);
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .mod-ok:hover { background: var(--green); color: #000; }
+    .mod-no {
+      cursor: pointer;
+      padding: 4px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--red);
+      background: rgba(255, 92, 114, 0.16);
+      color: #ff9ba8;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .mod-no:hover { background: var(--red); color: #fff; }
+    .empty-msg {
+      padding: 36px 16px;
+      text-align: center;
+      color: rgba(195, 255, 200, 0.72);
+      border: 1px dashed var(--green-dim);
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="dir-shell">
+    <header class="dir-titlebar">
+      <div class="dir-title">
+        <span class="dir-badge">🎮 JOGO</span>
+        <span>C:\EMORPHOSIS\JOGO\ — HISTÓRICO DE ADIÇÕES &amp; MUTAÇÕES</span>
+      </div>
+      <div class="dir-actions">
+        <button type="button" class="dir-btn" id="btn-refresh">↻ ATUALIZAR</button>
+        <button type="button" class="dir-btn" id="btn-export-txt">⬇ EXPORTAR TXT</button>
+        <a href="../sonhos/" class="dir-btn">SONHOS</a>
+        <a href="../usuarios/" class="dir-btn">USUÁRIOS</a>
+        <a href="../index.html" class="dir-btn">← SITE</a>
+      </div>
+    </header>
+
+    <section class="stats-strip" id="stats-strip">
+      <span class="stat-pill">Carregando histórico...</span>
+    </section>
+
+    <section class="world-strip" id="world-strip">
+      <span>🧬 ESTADO ATUAL DO MUNDO NO JOGO:</span>
+      <span id="world-badges">Carregando...</span>
+    </section>
+
+    <section class="dir-toolbar">
+      <div class="filter-tabs" role="tablist">
+        <button type="button" class="filter-btn active" data-st="all">TODOS</button>
+        <button type="button" class="filter-btn" data-st="approved">✓ ATIVAS NO JOGO</button>
+        <button type="button" class="filter-btn" data-st="pending_review">🛡️ EM VERIFICAÇÃO</button>
+        <button type="button" class="filter-btn" data-st="removed">✕ RECUSADAS / REMOVIDAS</button>
+      </div>
+      <input type="search" id="hist-search" class="dir-search" placeholder="Filtrar por usuário, efeito, texto ou data..." autocomplete="off" />
+    </section>
+
+    <section class="dir-list" id="hist-list" aria-live="polite"></section>
+  </main>
+
+  <script>
+    (function () {
+      const SESSION_KEY = "emorphosis_user_session_v1";
+      const ADMIN_KEY   = "emorphosis_admin_token_v1";
+
+      let allRows = [];
+      let isMod = false;
+      let activeFilter = "all";
+
+      const statsEl  = document.getElementById("stats-strip");
+      const worldEl  = document.getElementById("world-badges");
+      const listEl   = document.getElementById("hist-list");
+      const searchEl = document.getElementById("hist-search");
+
+      function esc(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function getSession() {
+        try {
+          const r = localStorage.getItem(SESSION_KEY);
+          return r ? JSON.parse(r) : null;
+        } catch (_) { return null; }
+      }
+
+      function getAdminToken() {
+        try { return localStorage.getItem(ADMIN_KEY) || ""; } catch (_) { return ""; }
+      }
+
+      function statusBadge(st) {
+        if (st === "approved") return '<span class="hist-status st-approved">✓ ATIVA NO JOGO</span>';
+        if (st === "pending_logical_review") return '<span class="hist-status st-pending_review">🧠 REVISÃO LÓGICA</span>';
+        if (st === "pending_review") return '<span class="hist-status st-pending_review">🛡️ EM VERIFICAÇÃO</span>';
+        if (st === "rejected") return '<span class="hist-status st-rejected">✕ RECUSADA</span>';
+        return '<span class="hist-status st-deleted">🗑️ REMOVIDA</span>';
+      }
+
+      function render() {
+        const q = (searchEl.value || "").trim().toLowerCase();
+        const filtered = allRows.filter((item) => {
+          const st = item.status || "approved";
+          if (activeFilter === "approved" && st !== "approved") return false;
+          if (activeFilter === "pending_review" && st !== "pending_review" && st !== "pending_logical_review") return false;
+          if (activeFilter === "removed" && st !== "rejected" && st !== "deleted") return false;
+          if (!q) return true;
+          return (
+            String(item.text || "").toLowerCase().includes(q) ||
+            String(item.author_name || "").toLowerCase().includes(q) ||
+            String(item.author_username || "").toLowerCase().includes(q) ||
+            String(item.effect_label || "").toLowerCase().includes(q) ||
+            String(item.created_br || "").toLowerCase().includes(q)
+          );
+        });
+
+        if (!filtered.length) {
+          listEl.innerHTML = `<div class="empty-msg">&gt; Nenhuma adição ou mutação encontrada neste filtro.</div>`;
+          return;
+        }
+
+        listEl.innerHTML = filtered.map((item) => {
+          const num = String(item.seq_num || 0).padStart(3, "0");
+          const st  = item.status || "approved";
+          const reasons = Array.isArray(item.flag_reasons) && item.flag_reasons.length
+            ? `<div style="color:#ff9e7d;font-size:11.5px;">Motivo do filtro: ${esc(item.flag_reasons.join(" · "))}</div>`
+            : "";
+
+          const dr = item.double_review || {};
+          const st1 = dr.stage_1_ethics ? Boolean(dr.stage_1_ethics.passed) : (st !== "pending_review");
+          const st2 = dr.stage_2_logic ? Boolean(dr.stage_2_logic.passed) : (st === "approved");
+          const drHtml = `<div style="font-size:11px;color:#9df7a4;opacity:0.9;">${st1 ? "✓" : "⏳"} 1ª Ética/Moral · ${st2 ? "✓" : "⏳"} 2ª Checagem Técnica</div>`;
+
+          const modActions = (isMod && (st === "pending_review" || st === "pending_logical_review"))
+            ? `<div class="mod-btns">
+                 ${!st1 ? `<button type="button" class="mod-ok" data-mod="stage1_ok" data-id="${esc(item.id)}">✓ 1ª ÉTICA OK</button>` : ""}
+                 <button type="button" class="mod-ok" data-mod="approve" data-id="${esc(item.id)}">✓ CONFIRMAR REVISÃO DUPLA &amp; APLICAR</button>
+                 <button type="button" class="mod-no" data-mod="reject" data-id="${esc(item.id)}">✕ RECUSAR</button>
+               </div>`
+            : (isMod && st === "approved" && item.id !== "mut_seed_01")
+              ? `<div class="mod-btns">
+                   <button type="button" class="mod-no" data-del="${esc(item.id)}">🗑️ REMOVER DO JOGO</button>
+                 </div>`
+              : "";
+
+          return `
+            <article class="hist-row status-${esc(st)}">
+              <div class="hist-top">
+                <div class="hist-top-left">
+                  <span class="hist-num">#${num}</span>
+                  <span class="hist-author">${esc(item.author_name || "Visitante")}${item.author_username ? " (@" + esc(item.author_username) + ")" : ""}</span>
+                  <span>• ${esc(item.created_br || "")}</span>
+                  <span class="hist-eff">${esc(item.effect_label || "🧱 MURO")}</span>
+                </div>
+                ${statusBadge(st)}
+              </div>
+              <p class="hist-text">&gt; "${esc(item.text)}"</p>
+              ${drHtml}
+              ${reasons}
+              <div class="hist-foot">
+                <span class="hist-wall">🧱 Muro: "${esc(item.wall_tag || "")}"${item.moderated_br ? " · Moderado em " + esc(item.moderated_br) : ""}</span>
+                ${modActions}
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        listEl.querySelectorAll("[data-mod]").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            btn.disabled = true;
+            const s = getSession();
+            await fetch("../api/official_game.php", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                action: "moderate",
+                mutation_id: btn.getAttribute("data-id"),
+                decision: btn.getAttribute("data-mod"),
+                author_email: s ? s.email : "",
+                author_token: s ? s.token : "",
+                admin_token: getAdminToken()
+              })
+            }).catch(() => {});
+            loadHistory();
+          });
+        });
+
+        listEl.querySelectorAll("[data-del]").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            if (!confirm("Remover esta mutação do mundo ativo do jogo? (Ela continuará registrada no histórico como removida)")) return;
+            btn.disabled = true;
+            const s = getSession();
+            await fetch("../api/official_game.php", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                action: "delete_chat",
+                mutation_id: btn.getAttribute("data-del"),
+                author_email: s ? s.email : "",
+                author_token: s ? s.token : "",
+                admin_token: getAdminToken()
+              })
+            }).catch(() => {});
+            loadHistory();
+          });
+        });
+      }
+
+      async function loadHistory() {
+        const s = getSession();
+        const params = new URLSearchParams({ action: "history", t: String(Date.now()) });
+        if (s && s.email && s.token) {
+          params.set("viewer_email", s.email);
+          params.set("viewer_token", s.token);
+        }
+        const adm = getAdminToken();
+        if (adm) params.set("admin_token", adm);
+
+        try {
+          const res = await fetch("../api/official_game.php?" + params.toString(), { cache: "no-store" });
+          const data = await res.json();
+          if (!data || !data.ok) throw new Error("fail");
+          allRows = Array.isArray(data.history) ? data.history : [];
+          isMod = Boolean(data.is_moderator);
+          const st = data.stats || {};
+          statsEl.innerHTML = `
+            <span class="stat-pill">TOTAL HISTÓRICO: <strong>${st.total || 0}</strong></span>
+            <span class="stat-pill">ATIVAS NO JOGO: <strong>${st.approved || 0}</strong></span>
+            <span class="stat-pill ${st.pending ? "is-warn" : ""}">EM VERIFICAÇÃO: <strong>${st.pending || 0}</strong></span>
+            <span class="stat-pill">HOJE (${esc(data.today_br || "")}): <strong>${st.today || 0}</strong></span>
+            <span class="stat-pill">CONTRIBUIDORES: <strong>${st.contributors || 0}</strong></span>
+            <span class="stat-pill">REGRA: <strong>1 COMENTÁRIO / DIA POR USUÁRIO</strong></span>
+          `;
+          const badges = (data.world && Array.isArray(data.world.active_badges)) ? data.world.active_badges : [];
+          worldEl.innerHTML = badges.map((b) => `<span class="world-badge">${esc(b)}</span>`).join(" ");
+          render();
+        } catch (_) {
+          listEl.innerHTML = `<div class="empty-msg">&gt; Erro ao carregar o histórico de adições do jogo.</div>`;
+        }
+      }
+
+      document.querySelectorAll(".filter-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          activeFilter = b.getAttribute("data-st") || "all";
+          document.querySelectorAll(".filter-btn").forEach((x) => x.classList.toggle("active", x === b));
+          render();
+        });
+      });
+
+      document.getElementById("btn-refresh").addEventListener("click", loadHistory);
+      searchEl.addEventListener("input", render);
+
+      document.getElementById("btn-export-txt").addEventListener("click", () => {
+        const lines = allRows.map((it) => {
+          const n = String(it.seq_num || 0).padStart(3, "0");
+          const who = it.author_username ? `${it.author_name} (@${it.author_username})` : (it.author_name || "Visitante");
+          return `#${n} [${it.created_br || ""}] [${(it.status || "approved").toUpperCase()}] ${who} -> ${it.effect_label || ""}\n    "${it.text}"\n`;
+        });
+        const blob = new Blob(["EMORPHOSIS — HISTÓRICO DE ADIÇÕES DO JOGO OFICIAL\n\n" + lines.join("\n")], { type: "text/plain;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "emorphosis-historico-jogo.txt";
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      });
+
+      loadHistory();
+    })();
+  </script>
+</body>
+</html>

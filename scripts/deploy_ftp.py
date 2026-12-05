@@ -25,7 +25,6 @@ EXCLUDE_NAMES = {
     "GEMINI.md",
     "README.md",
     "DEVLOG.md",
-    "docs",
     "scripts",
     "database",
     "__pycache__",
@@ -51,6 +50,11 @@ EXCLUDE_NAMES = {
     "ical_cache.ics",
     "gcal_webhook.txt",
     "dream_submissions.json",
+    "game_comments.json",
+    "official_game_state.json",
+    "users.json",
+    "brand_notifications.json",
+    "known_brands_snapshot.json",
     "respostas.json",
     "respostas.txt",
     "CONVERSATION_HANDOFF_ANTIGRAVITY.md",
@@ -148,7 +152,7 @@ def upload_directory(ftp: ftplib.FTP, local_dir: Path, force: bool = False) -> i
             if (
                 not force
                 and not force_marcas
-                and item.suffix.lower() in {".mp4", ".webm", ".mov", ".m4a", ".ttf", ".otf", ".jpg", ".jpeg", ".png", ".webp"}
+                and item.suffix.lower() in {".mp4", ".webm", ".mov", ".jpg", ".jpeg", ".png", ".webp", ".m4a", ".mp3"}
                 and remote_sizes.get(item.name) == item.stat().st_size
             ):
                 continue

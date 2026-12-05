@@ -136,7 +136,7 @@
     cols: null
   };
 
-  fetch("assets/data/brazil_map_bounds.json?v=20261126g")
+  fetch("assets/data/brazil_map_bounds.json?v=20261111c")
     .then((r) => (r.ok ? r.json() : null))
     .then((json) => {
       if (json && json.pixelBounds && json.rows && json.cols) {
@@ -428,7 +428,7 @@
   let mainStatesBeaconsEl = null;
   let osModalBackdropEl = null;
   let osWindowEl = null;
-  let showSpyTargets = true;
+  let showSpyTargets = false;
   let openStateUf = null;
   let lockedSpySlug = null;
   let stateSearchQuery = "";
@@ -469,7 +469,7 @@
   };
 
   function buildBrandCmdNarrative(b, isEn) {
-    const locStr = b.location || (b.city ? `${b.city} - ${b.state || "SP"}` : (b.state || "SP"));
+    const locStr = b.location || `${b.city || "São Paulo"} - ${b.state || "SP"}`;
     const dmsStr = formatDmsCoord(b.lat || -23.5505, b.lon || -46.6333);
     const rawCats = Array.isArray(b.categories) && b.categories.length ? b.categories : ["roupas"];
     const rawVibes = Array.isArray(b.vibes) && b.vibes.length ? b.vibes : ["streetwear", "contemporary"];
@@ -558,6 +558,7 @@
     if (!mainStatesBeaconsEl) {
       mainStatesBeaconsEl = document.createElement("div");
       mainStatesBeaconsEl.className = "main-states-beacons-layer";
+      mainStatesBeaconsEl.style.display = "none";
       radarContainer.appendChild(mainStatesBeaconsEl);
     }
 
@@ -624,6 +625,13 @@
     updateMainStatesPositions();
   }
 
+  const isPwaStandaloneMode =
+    window.matchMedia("(display-mode: standalone)").matches ||
+    window.navigator.standalone === true;
+  if (isPwaStandaloneMode) {
+    document.documentElement.classList.add("is-pwa-standalone");
+  }
+
   function updateMainStatesPositions() {
     if (!mainStatesBeaconsEl) return;
     const isMobileView = window.innerWidth <= 820;
@@ -631,15 +639,16 @@
     mainStatesBeaconsEl.style.display = showSpyTargets ? (isMobileView ? "flex" : "block") : "none";
 
     if (isMobileView) {
-      const imgBotPos = imagePixelToScreen(1280, 1440);
-      const controlsTop = Math.max(145, Math.min(window.innerHeight - 215, imgBotPos.y + 6));
+      // No celular (site mobile e PWA): botão de estados e pílulas logo abaixo da imagem central (y=1147 em home-bg.png)
+      const artBotPos = imagePixelToScreen(1280, 1147);
+      const btnTop = Math.max(220, Math.min(window.innerHeight - 210, artBotPos.y + 12));
       if (leftControlsEl) {
         leftControlsEl.style.left = "50%";
-        leftControlsEl.style.top = `${controlsTop.toFixed(1)}px`;
+        leftControlsEl.style.top = `${btnTop.toFixed(1)}px`;
+        leftControlsEl.style.setProperty("--pwa-states-btn-top", `${btnTop.toFixed(1)}px`);
       }
-      const controlsH = leftControlsEl ? (leftControlsEl.offsetHeight || 28) : 28;
-      const safeTop = controlsTop + controlsH + 8;
-      mainStatesBeaconsEl.style.top = `${safeTop.toFixed(1)}px`;
+      mainStatesBeaconsEl.style.top = `${(btnTop + 44).toFixed(1)}px`;
+      mainStatesBeaconsEl.style.setProperty("--pwa-states-row-top", `${(btnTop + 44).toFixed(1)}px`);
     } else {
       mainStatesBeaconsEl.style.top = "";
     }
@@ -661,11 +670,14 @@
     });
   }
 
+  let clickedPinSlug = null;
+
   function openStateOsWindow(uf) {
     if (!statesShapesData[uf]) return;
     openStateUf = uf;
     stateSearchQuery = "";
     isDossierCollapsed = false;
+    clickedPinSlug = null;
     const stateBrands = spyBrandsList.filter((b) => b.state === uf);
     if (stateBrands.length) {
       if (!lockedSpySlug || !stateBrands.some((b) => b.slug === lockedSpySlug)) {
@@ -683,6 +695,7 @@
 
   function closeStateOsWindow() {
     openStateUf = null;
+    clickedPinSlug = null;
     if (cmdTypewriterTimer) {
       clearInterval(cmdTypewriterTimer);
       cmdTypewriterTimer = null;
@@ -700,6 +713,7 @@
     const currIdx = pool.findIndex((b) => b.slug === lockedSpySlug);
     const nextIdx = currIdx < 0 ? 0 : (currIdx + delta + pool.length) % pool.length;
     lockedSpySlug = pool[nextIdx].slug;
+    clickedPinSlug = lockedSpySlug;
     isDossierCollapsed = false;
     updateStateWindowSelection();
   }
@@ -738,16 +752,7 @@
       })
       .join("");
 
-    const cityLabelsSvg = (st.cities || [])
-      .slice(0, 12)
-      .map(
-        (c) => `
-        <g class="os-city-ref" transform="translate(${c.x}, ${c.y})">
-          <circle r="3.4" class="os-city-ref-dot" />
-          <text x="8" y="4" class="os-city-ref-label">${c.city.toUpperCase()}</text>
-        </g>`
-      )
-      .join("");
+    const isDenseState = allStateBrands.length > 25;
 
     osWindowEl.innerHTML = `
       <!-- Barra de Título Estilo Aplicativo de Computador -->
@@ -785,63 +790,35 @@
       <!-- Palco Principal da Janela: Imagem de Grade enviada pelo usuário no fundo + Estado Traçado em Branco com Glow + Ícones de Missão + Prompt CMD no Canto Inferior Esquerdo -->
       <div class="os-win-stage" id="os-win-stage">
         <div class="os-map-canvas-frame" id="os-map-canvas-frame">
-          <!-- Contorno Branco Brilhante (Glow) do Estado (viewBox 1000x660) -->
-          <svg class="os-state-map-svg" id="os-state-map-svg" viewBox="0 0 1000 660" preserveAspectRatio="none">
-            <defs>
-              <filter id="stateWhiteGlow" x="-25%" y="-25%" width="150%" height="150%">
-                <feGaussianBlur stdDeviation="4.5" result="blur1" />
-                <feGaussianBlur stdDeviation="11" result="blur2" />
-                <feMerge>
-                  <feMergeNode in="blur2" />
-                  <feMergeNode in="blur1" />
-                  <feMergeNode in="SourceGraphic" />
-                </feMerge>
-              </filter>
-            </defs>
-
-            <!-- Estado Traçado em Branco com Efeito de Glow -->
-            <path d="${st.window_svg_path}" class="os-state-glow-outer" filter="url(#stateWhiteGlow)" />
+          <!-- Contorno Branco Brilhante do Estado (SVG estático leve sem Gaussian blur) -->
+          <svg class="os-state-map-svg" id="os-state-map-svg" viewBox="0 0 1000 660" preserveAspectRatio="none" aria-hidden="true">
+            <path d="${st.window_svg_path}" class="os-state-glow-soft" />
+            <path d="${st.window_svg_path}" class="os-state-glow-outer" />
             <path d="${st.window_svg_path}" class="os-state-fill-outline" />
-
-            <!-- Referências das Cidades Mapeadas -->
-            ${cityLabelsSvg}
-
-            <!-- Linha Vetorial Tracejada Conectando o Alvo Selecionado ao Prompt CMD no Canto Inferior Esquerdo -->
-            <line id="os-win-lock-glow" class="os-win-lock-glow" x1="0" y1="0" x2="0" y2="0" />
-            <line id="os-win-lock-line" class="os-win-lock-line" x1="0" y1="0" x2="0" y2="0" />
-            <circle id="os-win-lock-ring" class="os-win-lock-ring" cx="0" cy="0" r="14" />
           </svg>
 
-          <!-- Camada de Ícones de Missão de Espião de Cada Marca do Estado -->
-          <div class="os-state-targets-layer" id="os-state-targets-layer">
+          <!-- Camada SVG separada e leve apenas para a linha vetorial do alvo selecionado -->
+          <svg class="os-state-lock-svg" id="os-state-lock-svg" viewBox="0 0 1000 660" preserveAspectRatio="none" aria-hidden="true">
+            <line id="os-win-lock-glow" class="os-win-lock-glow" x1="0" y1="0" x2="0" y2="0" />
+            <line id="os-win-lock-line" class="os-win-lock-line" x1="0" y1="0" x2="0" y2="0" />
+            <circle id="os-win-lock-ring" class="os-win-lock-ring" cx="0" cy="0" r="18" />
+          </svg>
+
+          <!-- Camada de Pings com Imagem de Cada Marca do Estado (otimizada p/ 60fps mesmo com 94+ marcas) -->
+          <div class="os-state-targets-layer${isDenseState ? " is-dense" : ""}" id="os-state-targets-layer">
+            <span class="obt-active-scan" id="os-active-scan" aria-hidden="true"></span>
             ${allStateBrands
-              .map((b, idx) => {
+              .map((b) => {
                 const leftPct = ((Number(b.state_x) || 500) / 1000) * 100;
                 const topPct = ((Number(b.state_y) || 330) / 660) * 100;
-                const codeNum = String(idx + 1).padStart(2, "0");
-                const avgTxt = b.price_found && b.avg_price ? `MÉDIA ${formatBrlSpy(b.avg_price)}` : "DROP / SOB CONSULTA";
-                const targetLoc = b.location || (b.city ? `${b.city} - ${b.state}` : b.state);
-                return `
-                  <button
-                    type="button"
-                    class="os-brand-target${b.slug === lockedSpySlug ? " is-locked" : ""}"
-                    data-target-slug="${b.slug}"
-                    style="left:${leftPct.toFixed(2)}%; top:${topPct.toFixed(2)}%;"
-                    aria-label="Alvo ${b.name} (${targetLoc})"
-                  >
-                    <span class="obt-scan" style="animation-delay:${((idx * 0.21) % 2.8).toFixed(2)}s"></span>
-                    <span class="obt-reticle" aria-hidden="true"></span>
-                    <span class="obt-core" aria-hidden="true"></span>
-                    <span class="obt-tooltip" role="tooltip">
-                      <span class="obtt-kicker">⌖ ALVO #${codeNum}</span>
-                      <strong class="obtt-name">${b.name}</strong>
-                      <span class="obtt-city">📍 ${targetLoc.toUpperCase()}</span>
-                      <span class="obtt-meta">@${b.handle} • ${avgTxt}</span>
-                    </span>
-                  </button>
-                `;
+                const locStr = b.location || `${b.city || st.name} - ${b.state || st.uf}`;
+                const safeLoc = locStr.replace(/"/g, "&quot;");
+                const safeName = b.name.replace(/"/g, "&quot;");
+                return `<button type="button" class="os-brand-target${b.slug === lockedSpySlug ? " is-locked" : ""}${b.slug === clickedPinSlug ? " is-pin-active" : ""}" data-target-slug="${b.slug}" data-loc="${safeLoc.toUpperCase()}" data-left="${leftPct.toFixed(2)}" data-top="${topPct.toFixed(2)}" style="left:${leftPct.toFixed(2)}%;top:${topPct.toFixed(2)}%;" aria-label="${safeName} — ${safeLoc}"><span class="obt-pin-body" aria-hidden="true"><img src="${b.img}" alt="${safeName}" class="obt-avatar" width="32" height="32" loading="lazy" decoding="async" /></span><span class="obt-pin-tip" aria-hidden="true"></span></button>`;
               })
               .join("")}
+            <!-- Tooltip único compartilhado (exibe APENAS o endereço ao passar o mouse ou clicar) -->
+            <div class="obt-shared-tooltip" id="os-pin-tooltip" role="tooltip" aria-hidden="true"></div>
           </div>
         </div>
 
@@ -896,17 +873,80 @@
       });
     }
 
-    osWindowEl.querySelectorAll(".os-brand-target").forEach((tBtn) => {
-      tBtn.addEventListener("click", (e) => {
+    const targetsLayer = osWindowEl.querySelector("#os-state-targets-layer");
+    const sharedTooltip = osWindowEl.querySelector("#os-pin-tooltip");
+    let hoveredPinEl = null;
+
+    function syncSharedPinTooltip(targetBtn) {
+      if (!sharedTooltip) return;
+      const pinEl = targetBtn || (clickedPinSlug ? targetsLayer.querySelector(`.os-brand-target[data-target-slug="${clickedPinSlug}"]`) : null);
+      if (!pinEl || pinEl.classList.contains("is-dimmed")) {
+        sharedTooltip.classList.remove("is-visible");
+        sharedTooltip.setAttribute("aria-hidden", "true");
+        return;
+      }
+      const loc = pinEl.getAttribute("data-loc") || "";
+      const lp = pinEl.getAttribute("data-left") || "50";
+      const tp = pinEl.getAttribute("data-top") || "50";
+      sharedTooltip.textContent = `📍 ${loc}`;
+      sharedTooltip.style.left = `${lp}%`;
+      sharedTooltip.style.top = `${tp}%`;
+      sharedTooltip.classList.add("is-visible");
+      sharedTooltip.setAttribute("aria-hidden", "false");
+    }
+
+    osWindowEl._syncSharedPinTooltip = syncSharedPinTooltip;
+
+    if (targetsLayer) {
+      targetsLayer.addEventListener("pointerover", (e) => {
+        const tBtn = e.target.closest(".os-brand-target");
+        if (!tBtn || tBtn === hoveredPinEl) return;
+        hoveredPinEl = tBtn;
+        syncSharedPinTooltip(tBtn);
+      });
+
+      targetsLayer.addEventListener("pointerout", (e) => {
+        const tBtn = e.target.closest(".os-brand-target");
+        if (!tBtn) return;
+        if (e.relatedTarget && tBtn.contains(e.relatedTarget)) return;
+        if (hoveredPinEl === tBtn) hoveredPinEl = null;
+        syncSharedPinTooltip(null);
+      });
+
+      targetsLayer.addEventListener("focusin", (e) => {
+        const tBtn = e.target.closest(".os-brand-target");
+        if (tBtn) syncSharedPinTooltip(tBtn);
+      });
+
+      targetsLayer.addEventListener("focusout", () => {
+        syncSharedPinTooltip(null);
+      });
+
+      targetsLayer.addEventListener("click", (e) => {
+        const tBtn = e.target.closest(".os-brand-target");
+        if (!tBtn) return;
         e.stopPropagation();
         const slug = tBtn.getAttribute("data-target-slug");
         if (slug) {
           lockedSpySlug = slug;
+          clickedPinSlug = slug;
           isDossierCollapsed = false;
           updateStateWindowSelection();
         }
       });
-    });
+    }
+
+    const stageClickArea = osWindowEl.querySelector("#os-win-stage");
+    if (stageClickArea) {
+      stageClickArea.addEventListener("click", (e) => {
+        if (!e.target.closest(".os-brand-target") && !e.target.closest("#os-win-dossier")) {
+          if (clickedPinSlug !== null) {
+            clickedPinSlug = null;
+            updateStateWindowSelection();
+          }
+        }
+      });
+    }
 
     updateStateWindowSelection();
   }
@@ -915,9 +955,19 @@
     if (!osWindowEl || !openStateUf) return;
 
     const q = stateSearchQuery.trim().toLowerCase();
+    const brandMap = new Map();
+    for (let i = 0; i < spyBrandsList.length; i++) {
+      if (spyBrandsList[i].state === openStateUf) {
+        brandMap.set(spyBrandsList[i].slug, spyBrandsList[i]);
+      }
+    }
+
+    const activeScan = osWindowEl.querySelector("#os-active-scan");
+    let lockedEl = null;
+
     osWindowEl.querySelectorAll(".os-brand-target").forEach((tBtn) => {
       const slug = tBtn.getAttribute("data-target-slug");
-      const b = spyBrandsList.find((item) => item.slug === slug);
+      const b = brandMap.get(slug);
       const matches =
         !q ||
         (b &&
@@ -925,8 +975,25 @@
             b.handle.toLowerCase().includes(q) ||
             (b.city && b.city.toLowerCase().includes(q))));
       tBtn.classList.toggle("is-dimmed", !matches);
-      tBtn.classList.toggle("is-locked", slug === lockedSpySlug);
+      const isLocked = slug === lockedSpySlug;
+      tBtn.classList.toggle("is-locked", isLocked);
+      tBtn.classList.toggle("is-pin-active", slug === clickedPinSlug);
+      if (isLocked) lockedEl = tBtn;
     });
+
+    if (activeScan) {
+      if (lockedEl && !lockedEl.classList.contains("is-dimmed")) {
+        activeScan.style.left = `${lockedEl.getAttribute("data-left")}%`;
+        activeScan.style.top = `${lockedEl.getAttribute("data-top")}%`;
+        activeScan.classList.add("is-visible");
+      } else {
+        activeScan.classList.remove("is-visible");
+      }
+    }
+
+    if (typeof osWindowEl._syncSharedPinTooltip === "function") {
+      osWindowEl._syncSharedPinTooltip(null);
+    }
 
     renderStateWindowDossier();
     requestAnimationFrame(updateStateWinVectorLine);
@@ -950,7 +1017,7 @@
 
     const codeNum = String((currIdx >= 0 ? currIdx : 0) + 1).padStart(2, "0");
     const totalInState = String(stateBrands.length).padStart(2, "0");
-    const locStr = b.location || (b.city ? `${b.city} - ${b.state || "SP"}` : (b.state || "SP"));
+    const locStr = b.location || `${b.city || "São Paulo"} - ${b.state || "SP"}`;
 
     if (isDossierCollapsed) {
       if (cmdTypewriterTimer) {
@@ -975,7 +1042,7 @@
       return;
     }
 
-    const sameCityBrands = b.city ? stateBrands.filter((other) => other.city === b.city) : [];
+    const sameCityBrands = stateBrands.filter((other) => other.city === b.city);
     const switcherPool = sameCityBrands.length > 1 ? sameCityBrands : stateBrands;
     const switcherLabel =
       sameCityBrands.length > 1
@@ -1072,6 +1139,7 @@
         const s = chip.getAttribute("data-lock-slug");
         if (s) {
           lockedSpySlug = s;
+          clickedPinSlug = s;
           updateStateWindowSelection();
         }
       });
@@ -1365,8 +1433,8 @@
     initDreamCommandPrompt();
 
     Promise.all([
-      fetch("assets/data/marcas.json?v=20261126g").then((r) => (r.ok ? r.json() : [])),
-      fetch("assets/data/brazil_states_shapes.json?v=20261126g").then((r) => (r.ok ? r.json() : {}))
+      fetch("assets/data/marcas.json?v=20261205b").then((r) => (r.ok ? r.json() : [])),
+      fetch("assets/data/brazil_states_shapes.json?v=20261123a").then((r) => (r.ok ? r.json() : {}))
     ])
       .then(([brands, shapes]) => {
         if (Array.isArray(brands)) spyBrandsList = brands;
@@ -1382,7 +1450,14 @@
     if (!hudEl) {
       hudEl = document.createElement("div");
       hudEl.className = "map-radar-hud";
-      hudEl.innerHTML = `<span class="map-radar-hud-dot"></span><span class="map-radar-hud-text"></span>`;
+      hudEl.innerHTML = `
+        <div class="map-radar-hud-top">
+          <span class="map-radar-hud-dot"></span>
+          <span class="map-radar-hud-title"></span>
+        </div>
+        <span class="map-radar-hud-sep"> // </span>
+        <div class="map-radar-hud-users"></div>
+      `;
       radarContainer.appendChild(hudEl);
     }
 
@@ -1390,7 +1465,7 @@
       leftControlsEl = document.createElement("div");
       leftControlsEl.className = "map-left-controls";
       leftControlsEl.innerHTML = `
-        <button type="button" class="map-left-action-btn map-radar-spy-toggle-btn active" title="Mostrar/ocultar setores estaduais com marcas no mapa">⌖ 12 ESTADOS</button>
+        <button type="button" class="map-left-action-btn map-radar-spy-toggle-btn" title="Mostrar/ocultar setores estaduais com marcas no mapa">⌖ 13 ESTADOS</button>
         <button type="button" class="map-left-action-btn map-radar-gps-btn" title="Calibrar posição com permissão do navegador">📍 GPS</button>
       `;
       const spyToggleBtn = leftControlsEl.querySelector(".map-radar-spy-toggle-btn");
@@ -1416,23 +1491,39 @@
       radarContainer.appendChild(leftControlsEl);
     }
 
-    const hudPos = imagePixelToScreen(534, 326);
-    hudEl.style.left = `${hudPos.x.toFixed(1)}px`;
-    hudEl.style.top = `${hudPos.y.toFixed(1)}px`;
-
     const isMobileView = window.innerWidth <= 820;
+    hudEl.classList.toggle("is-desktop-above-states", !isMobileView);
     leftControlsEl.classList.toggle("is-mobile-above-hud", isMobileView);
+
     if (isMobileView) {
-      // No telefone: posiciona o botão de estados levemente abaixo da imagem central e acima dos botões dos estados
-      const imgBotPos = imagePixelToScreen(1280, 1440);
-      const controlsTop = Math.max(145, Math.min(window.innerHeight - 215, imgBotPos.y + 6));
+      if (hudEl.parentNode !== radarContainer) {
+        radarContainer.appendChild(hudEl);
+      }
+      // No celular (site mobile e PWA): Radar Ativo logo acima da arte central (y=322) e botão de estados logo abaixo (y=1147)
+      const artTopPos = imagePixelToScreen(1280, 322);
+      const artBotPos = imagePixelToScreen(1280, 1147);
+      hudEl.style.left = "50%";
+      hudEl.style.top = `${Math.max(150, artTopPos.y - 10).toFixed(1)}px`;
+
+      const btnTop = Math.max(220, Math.min(window.innerHeight - 210, artBotPos.y + 12));
       leftControlsEl.style.left = "50%";
-      leftControlsEl.style.top = `${controlsTop.toFixed(1)}px`;
+      leftControlsEl.style.top = `${btnTop.toFixed(1)}px`;
+      leftControlsEl.style.setProperty("--pwa-states-btn-top", `${btnTop.toFixed(1)}px`);
+      if (mainStatesBeaconsEl) {
+        mainStatesBeaconsEl.style.top = `${(btnTop + 44).toFixed(1)}px`;
+        mainStatesBeaconsEl.style.setProperty("--pwa-states-row-top", `${(btnTop + 44).toFixed(1)}px`);
+      }
     } else {
-      // No desktop: posiciona os 2 botões levemente maiores à esquerda do mapa do Brasil
+      // No computador: coloca o Radar Ativo (em cima) e o número de usuários (em baixo) diretamente em cima do botão de estados
+      if (hudEl.parentNode !== leftControlsEl) {
+        leftControlsEl.insertBefore(hudEl, leftControlsEl.firstChild);
+      }
+      hudEl.style.left = "";
+      hudEl.style.top = "";
+
       const leftMapPos = imagePixelToScreen(465, 515);
-      const clampedLeftX = Math.max(16, Math.min(window.innerWidth - 170, leftMapPos.x - 135));
-      const clampedLeftY = Math.max(110, Math.min(window.innerHeight - 160, leftMapPos.y));
+      const clampedLeftX = Math.max(16, Math.min(window.innerWidth - 190, leftMapPos.x - 135));
+      const clampedLeftY = Math.max(96, Math.min(window.innerHeight - 230, leftMapPos.y - 68));
       leftControlsEl.style.left = `${clampedLeftX.toFixed(1)}px`;
       leftControlsEl.style.top = `${clampedLeftY.toFixed(1)}px`;
     }
@@ -1447,18 +1538,21 @@
     const uniqueTotal = Math.max(1, totalUniqueVisitors || 0);
     const lang = (document.documentElement.getAttribute("lang") || "pt").toLowerCase();
     const isEn = lang.startsWith("en");
-    const hudTextEl = hudEl.querySelector(".map-radar-hud-text");
-    if (hudTextEl) {
-      if (isEn) {
-        hudTextEl.textContent = `LIVE RADAR // ${count} ACTIVE ${count === 1 ? "USER" : "USERS"}`;
-      } else {
-        hudTextEl.textContent = `RADAR ATIVO // ${count} ${count === 1 ? "USUÁRIO ONLINE" : "USUÁRIOS ONLINE"}`;
-      }
+    const hudTitleEl = hudEl.querySelector(".map-radar-hud-title");
+    const hudUsersEl = hudEl.querySelector(".map-radar-hud-users");
+    if (hudTitleEl) {
+      hudTitleEl.textContent = isEn ? "LIVE RADAR" : "RADAR ATIVO";
+    }
+    if (hudUsersEl) {
+      hudUsersEl.textContent = isEn
+        ? `${count} ACTIVE ${count === 1 ? "USER" : "USERS"}`
+        : `${count} ${count === 1 ? "USUÁRIO ONLINE" : "USUÁRIOS ONLINE"}`;
     }
 
     const spyToggleBtn = leftControlsEl.querySelector(".map-radar-spy-toggle-btn");
     if (spyToggleBtn) {
-      spyToggleBtn.textContent = isEn ? "⌖ 12 STATES" : "⌖ 12 ESTADOS";
+      const statesCnt = Object.keys(statesShapesData).length || 13;
+      spyToggleBtn.textContent = isEn ? `⌖ ${statesCnt} STATES` : `⌖ ${statesCnt} ESTADOS`;
       spyToggleBtn.classList.toggle("active", showSpyTargets);
     }
 
@@ -1600,6 +1694,15 @@
     }
   }
 
+  // Carrega automaticamente o controlador global de Login Google, Perfil & Notificações de Novas Marcas
+  if (!window.__EMORPHOSIS_AUTH_LOADED__ && !document.querySelector('script[src*="auth-user.js"]')) {
+    const authScript = document.createElement("script");
+    const isSubdir = (window.location.pathname || "").includes("/sonhos/") || (window.location.pathname || "").includes("/usuarios/");
+    authScript.src = (isSubdir ? "../" : "") + "assets/js/auth-user.js?v=20261203t";
+    authScript.defer = true;
+    document.head.appendChild(authScript);
+  }
+
   // ==========================================================================
   // 4. Canvas fallback (#bg-matrix-waves)
   // ==========================================================================
@@ -1622,6 +1725,11 @@
   }
 
   function render() {
+    if (document.hidden || document.body.classList.contains("emr-og-open")) {
+      animId = null;
+      return;
+    }
+
     ctx.fillStyle = "#010401";
     ctx.fillRect(0, 0, width, height);
 
@@ -1661,14 +1769,30 @@
     animId = requestAnimationFrame(render);
   }
 
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function syncBgLoop() {
+    if (prefersReduced || document.hidden || document.body.classList.contains("emr-og-open")) {
+      if (animId) {
+        cancelAnimationFrame(animId);
+        animId = null;
+      }
+      return;
+    }
+    if (!animId) {
+      animId = requestAnimationFrame(render);
+    }
+  }
+
   window.addEventListener("resize", resize);
+  document.addEventListener("visibilitychange", syncBgLoop);
+  window.addEventListener("emr:og-state", syncBgLoop);
   resize();
 
-  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (prefersReduced) {
     render();
-    cancelAnimationFrame(animId);
+    if (animId) cancelAnimationFrame(animId);
+    animId = null;
   } else {
-    render();
+    syncBgLoop();
   }
 })();

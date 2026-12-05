@@ -112,6 +112,28 @@ Mantido separado do [GEMINI.md](./GEMINI.md) para respeitar o limite de `24.000`
 
 ### Contexto / Porquê
 - Centralizar o controle de tarefas dos desenvolvedores e o repositório multimídia de ideias (áudios, vídeos, fotos e links) no Notion integrado ao Google Antigravity, eliminando setup manual propenso a erro e mantendo sincronia direta com o `DEVLOG.md`.
+## [2026-12-05] — Auditoria de Marcas/Comunidade, Adição Direta no Calendário & Chat Mutante v2 (Revisão Dupla)
+**Responsável:** Arquivobrasileiro / Filipe (+ Antigravity)
+**Arquivos principais:** `database/marcas.txt`, `database/brand_prices.json`, `database/brand_locations.json`, `scripts/build_marcas.py`, `m4rcas.html`, `assets/data/marcas.json`, `c0mun1dad3.html`, `c4l3ndar10.html`, `assets/js/calendar-owner.js`, `api/drops_submit.php`, `api/official_game.php`, `assets/js/official-game.js`, `jogo/index.html`, `assets/js/main.js`, `assets/js/marcas-app.js`, `assets/js/marca-profile.js`, `assets/js/auth-user.js`
+
+### O que mudou
+- **C0MUN1DAD3 (`c0mun1dad3.html`)**: validada a integração completa da integrante `#016 // MILE BOTTEGA` (`@mile.bot_`), miniatura WebP, CSS da grade e ausência de regressões.
+- **M4RCAS (`scripts/build_marcas.py`, `database/*`, `m4rcas.html`, `assets/data/marcas.json`)**:
+  - Realizada varredura completa das 151 marcas (perfis do Instagram, miniaturas visuais e URLs de loja).
+  - Confirmada a presença de `@scorpy__________`, `@sv.archive_____________` e `@halfoz.com.br` com logos, preços e localizações.
+  - Removidas as marcas `@b_____________eeer` (Beer) e `@rapha___________` (Rapha), cujos perfis no Instagram estão indisponíveis/removidos e lojas inativas (`beer.jpg` e `rapha.jpg` arquivadas em `database/imagens_sem_link/`), além de removida nota solta em `database/marcas.txt`, consolidando o catálogo em **149 marcas**.
+  - Corrigidos links de loja desatualizados em `database/brand_prices.json` (`ewcruel` → `https://cruelty.com.br`, `ukio_____` → `https://ukio.com.br/`), preenchidas lojas ativas encontradas nas bios (`ateliebyeller`, `dope__studios`, `dothproject`, `mldyy444`, `sarcophvgus`, `sobersince2009`) e limpos domínios expirados/offline (`bootllegal`, `disorder.com.br`, `exodus.index`, `nimbo_creations`, `santapeste`, `trecostudio`, `unnmww`, `kg__studios`) com notas explicativas.
+- **C4L3NDAR10 (`c4l3ndar10.html`, `assets/js/calendar-owner.js`, `api/drops_submit.php`)**:
+  - Unificados os tokens admin (`emorphosis_cal_admin_token_v1` e `emorphosis_admin_token_v1`) entre calendário e site.
+  - Adicionados botões visíveis **`+ ADICIONAR EVENTO`** no cabeçalho e **`+ EVENTO NESTE DIA`** na barra de dia filtrado para abrir diretamente o formulário de criação (`openAddForm`), além de permitir que o envio pelo formulário inferior (`#drops-radar-form`) publique diretamente via `api/calendar_admin.php` quando o dono/admin estiver autenticado.
+  - Corrigido o seletor de clique no calendário mensal (`data-cal-iso`) em `installCalendarDayPicker()` e movido o e-mail de notificação em `api/drops_submit.php` para `ADMIN_NOTIFY_EMAIL`.
+- **Chat Mutante & Jogo Oficial (`api/official_game.php`, `assets/js/official-game.js`, `jogo/index.html`)**:
+  - Implementado sistema de **Revisão Dupla** (`double_review`: 1ª Revisão Ética/Moral/Segurança + 2ª Checagem Técnica/Lógica com pré-visualização obrigatória no cliente via `preview_parse` antes da gravação e suporte a moderação em 2 etapas `stage1_ok` / `approve` / `reject` no jogo e em `/jogo/`).
+  - Expandido o parser e o motor Canvas (`update`/`draw`) para aceitar comandos éticos gerais e executar ao vivo: **inimigos mais fortes** (`enemies_stronger`), **Boss Especial** (`boss_on`), **novos poderes** (`power_wave`, `power_shield`, `power_dash`, `power_magnet`), **pedaços removidos / fendas na estrada** (`road_gaps_on`), **mais/menos prédios no fundo** (`buildings_more` / `buildings_less`) e **regras customizadas** (`custom_rule`).
+  - Atualizado `ASSET_VER` para `20261205b` para `marcas.json`, `calendar-owner.js` e `official-game.js`.
+
+### Contexto / Porquê
+- Resolver o fato de alterações recentes locais estarem à frente da `main` remota sem sincronização de marcas/comunidade, eliminar links quebrados no catálogo de marcas, destravar a criação direta de novos eventos no calendário pelo dono e transformar o Chat Mutante em um sistema criativo amplo com checagem dupla antes da aplicação oficial.
 
 ---
 

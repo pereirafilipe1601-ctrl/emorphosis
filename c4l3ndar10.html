@@ -8,11 +8,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261126g" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261203t" />
+  <link rel="manifest" href="manifest.webmanifest?v=20261203i" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="EMORPHOSIS" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/pwa/apple-touch-icon.png?v=20261203i" />
 </head>
 <body>
   <div class="bg-layer" aria-hidden="true">
-    <img src="assets/img/calendar-bg.png?v=20261126g" alt="" />
+    <img src="assets/img/calendar-bg.png?v=20261109g" alt="" />
   </div>
 
   <!-- Cabeçalho Padrão Emorphosis -->
@@ -24,7 +31,7 @@
     </div>
 
     <div class="brand-wrap">
-      <a href="/?v=20261126g" class="brand-link" aria-label="EMORPHOSIS - Página Inicial">
+      <a href="/?v=20261109e" class="brand-link" aria-label="EMORPHOSIS - Página Inicial">
         <img src="assets/img/logo.png" alt="EMORPHOSIS" class="brand-logo" />
       </a>
       <div class="brand-divider" role="presentation"></div>
@@ -32,47 +39,161 @@
 
     <nav class="site-nav" aria-label="Menu principal">
       <ul class="nav-list">
-        <li><a href="/?v=20261126g" class="nav-link">H0M3</a></li>
+        <li><a href="/?v=20261109e" class="nav-link">H0M3</a></li>
         <li><a href="m4rcas.html" class="nav-link">M4RCAS</a></li>
         <li><a href="c4l3ndar10.html" class="nav-link active" aria-current="page">C4L3NDAR10</a></li>
         <li><a href="c0mun1dad3.html" class="nav-link">C0MUN1DAD3</a></li>
+        <li><a href="newcultdestroy.html" class="nav-link nav-link-wtf">&quot;WTF 1S&quot;</a></li>
         <li><a href="s0br3.html" class="nav-link">S0BR3</a></li>
       </ul>
     </nav>
   </header>
 
-  <!-- Conteúdo Principal: Calendário Oficial "Próximos drops" + Radar de Sugestão/Alertas -->
+  <!-- Conteúdo Principal: Calendário Mensal Nativo Integrado + Próximos Drops + Radar -->
   <main class="page-stage">
     <div class="stage-content">
       <section class="calendar-card" aria-label="Calendário de Próximos Drops">
-        <iframe
-          id="google-calendar-iframe"
-          class="calendar-iframe"
-          title="Próximos drops - Emorphosis"
-          src="https://calendar.google.com/calendar/embed?src=e279d9d10a587ca926785f28efb4fc3cda446fc8b7a4adecec5a111bf316dd01%40group.calendar.google.com&ctz=America%2FSao_Paulo"
-          style="border: 0"
-          width="800"
-          height="600"
-          frameborder="0"
-          scrolling="no"
-        ></iframe>
+        <!-- Grade Mensal Interativa Integrada em Tempo Real -->
+        <div class="emorph-cal-shell" id="emorph-calendar-app">
+          <div class="emorph-cal-toolbar">
+            <div class="emorph-cal-nav">
+              <button type="button" class="emorph-cal-btn" id="cal-prev-month" aria-label="Mês anterior">◀</button>
+              <button type="button" class="emorph-cal-btn" id="cal-today-btn">HOJE</button>
+              <button type="button" class="emorph-cal-btn" id="cal-next-month" aria-label="Próximo mês">▶</button>
+            </div>
 
-        <!-- Agenda Sincronizada em Tempo Real (Google Calendar + Drops Sugeridos Automaticamente) -->
+            <h2 class="emorph-cal-month-title" id="cal-month-label">CARREGANDO...</h2>
+
+            <div class="emorph-cal-meta">
+              <span class="sub-selected-counter" id="cal-month-count">0 evento(s)</span>
+            </div>
+          </div>
+
+          <div class="emorph-cal-weekdays" id="cal-weekdays-row" aria-hidden="true">
+            <div class="emorph-cal-weekday">DOM</div>
+            <div class="emorph-cal-weekday">SEG</div>
+            <div class="emorph-cal-weekday">TER</div>
+            <div class="emorph-cal-weekday">QUA</div>
+            <div class="emorph-cal-weekday">QUI</div>
+            <div class="emorph-cal-weekday">SEX</div>
+            <div class="emorph-cal-weekday">SÁB</div>
+          </div>
+
+          <div class="emorph-cal-grid" id="cal-month-grid"></div>
+        </div>
+
+        <!-- Agenda Sincronizada em Tempo Real (Drops, Sales, Pop-Ups & Eventos) -->
         <div class="live-calendar-feed-wrap" id="live-calendar-feed-wrap">
+          <div id="cal-selected-day-bar" class="emorph-cal-filter-bar" style="display: none;">
+            <span id="cal-selected-day-text"></span>
+            <div style="display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+              <button type="button" class="emorph-cal-btn" id="cal-add-day-btn" hidden>+ EVENTO NESTE DIA</button>
+              <button type="button" class="emorph-cal-btn" id="cal-clear-day-btn">MOSTRAR TODOS</button>
+            </div>
+          </div>
+
           <div class="quiz-results-header">
-            <h3 class="quiz-step-title">Drops Agendados no Calendário</h3>
-            <div style="display: inline-flex; align-items: center; gap: 8px;">
+            <h3 class="quiz-step-title" id="live-calendar-heading">Drops Agendados no Calendário</h3>
+            <div style="display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap;">
               <span class="sub-selected-counter" id="live-calendar-count">Carregando...</span>
+              <button
+                type="button"
+                id="owner-add-event-btn"
+                class="admin-mode-toggle-btn is-unlocked"
+                title="Adicionar novo drop ou evento diretamente ao calendário"
+                hidden
+              >+ ADICIONAR EVENTO</button>
               <button
                 type="button"
                 id="admin-calendar-btn"
                 class="admin-mode-toggle-btn"
-                title="Acesso Admin para gerenciar drops"
-                aria-label="Modo Administrador"
+                title="Gerenciar Calendário (Exclusivo do Dono)"
+                aria-label="Gerenciador de Calendário do Dono"
               >🔒</button>
             </div>
           </div>
+
+          <div id="owner-cal-panel" class="owner-cal-panel" hidden>
+            <div class="owner-cal-topbar">
+              <span id="owner-cal-badge" class="owner-cal-badge">🔒 ACESSO RESTRITO AO DONO</span>
+              <div class="owner-cal-top-actions">
+                <button type="button" id="owner-cal-lockout-btn" class="owner-cal-mini-btn" title="Sair do modo admin com chave">🔒 TRAVAR</button>
+                <button type="button" id="owner-cal-close-btn" class="owner-cal-mini-btn">[ ✕ FECHAR ]</button>
+              </div>
+            </div>
+
+            <div id="owner-cal-auth-view" class="owner-cal-auth-view">
+              <p class="owner-cal-note">
+                Somente o dono do site (<strong>@shdxwwww</strong>) pode adicionar, editar ou remover datas deste calendário.
+                Se já estiver logado na sua conta Emorphosis no site principal, recarregue; caso contrário, insira sua chave Admin:
+              </p>
+              <div class="owner-cal-auth-row">
+                <input type="password" id="owner-cal-key-input" placeholder="Chave Admin (ADMIN_DROP_TOKEN)..." autocomplete="off" />
+                <button type="button" id="owner-cal-unlock-btn" class="cyber-btn">[ DESBLOQUEAR ]</button>
+              </div>
+              <div id="owner-cal-auth-err" class="owner-cal-auth-err"></div>
+            </div>
+
+            <div id="owner-cal-manager-view" class="owner-cal-manager-view" hidden>
+              <h4 id="owner-cal-form-heading" class="owner-cal-form-heading">+ ADICIONAR EVENTO AO CALENDÁRIO</h4>
+              <p class="owner-cal-hint">Dica: clique em qualquer dia do calendário mensal acima para preencher a data automaticamente.</p>
+              <div id="owner-cal-status" class="owner-cal-status" hidden></div>
+
+              <form id="owner-cal-form" class="owner-cal-form" autocomplete="off">
+                <div class="owner-cal-cats" role="group" aria-label="Tipo do Evento">
+                  <button type="button" class="owner-cal-cat-pill is-active" data-cat="Drop" aria-pressed="true">DROP</button>
+                  <button type="button" class="owner-cal-cat-pill" data-cat="Pop-Up" aria-pressed="false">POP-UP</button>
+                  <button type="button" class="owner-cal-cat-pill" data-cat="Coleção" aria-pressed="false">COLEÇÃO</button>
+                  <button type="button" class="owner-cal-cat-pill" data-cat="Evento" aria-pressed="false">EVENTO</button>
+                  <button type="button" class="owner-cal-cat-pill" data-cat="Sale" aria-pressed="false">SALE</button>
+                </div>
+
+                <div class="owner-cal-fields">
+                  <label class="owner-cal-field">
+                    <span>Marca / Nome Curto</span>
+                    <input type="text" id="owner-cal-brand" list="owner-cal-brands-list" placeholder="Ex: Egho Studios, Apill, Outro..." required />
+                    <datalist id="owner-cal-brands-list"></datalist>
+                  </label>
+
+                  <label class="owner-cal-field">
+                    <span>Título no Calendário</span>
+                    <input type="text" id="owner-cal-title" placeholder="Ex: Coleção Egho Studios" required />
+                  </label>
+
+                  <label class="owner-cal-field">
+                    <span>Data</span>
+                    <input type="date" id="owner-cal-date" required />
+                  </label>
+
+                  <div class="owner-cal-field owner-cal-time-group">
+                    <span>Horário</span>
+                    <div class="owner-cal-time-row">
+                      <label class="owner-cal-allday-lbl">
+                        <input type="checkbox" id="owner-cal-allday" checked />
+                        <span>Dia inteiro</span>
+                      </label>
+                      <input type="time" id="owner-cal-time" disabled />
+                    </div>
+                  </div>
+
+                  <label class="owner-cal-field owner-cal-field-wide">
+                    <span>Link do Post / Instagram (opcional)</span>
+                    <input type="url" id="owner-cal-link" placeholder="https://www.instagram.com/..." />
+                  </label>
+                </div>
+
+                <div class="owner-cal-submit-row">
+                  <button type="submit" id="owner-cal-submit-btn" class="cyber-btn">[ ✓ PUBLICAR NO CALENDÁRIO ]</button>
+                  <button type="button" id="owner-cal-cancel-btn" class="owner-cal-mini-btn" hidden>CANCELAR EDIÇÃO</button>
+                </div>
+              </form>
+
+              <div id="owner-cal-suggestions" class="owner-cal-suggestions" hidden></div>
+            </div>
+          </div>
+
           <div class="live-calendar-grid" id="live-calendar-grid"></div>
+          <script defer src="assets/js/calendar-owner.js?v=20261205b"></script>
         </div>
       </section>
 
@@ -135,23 +256,21 @@
     </div>
   </main>
 
-  <script src="assets/js/i18n.js?v=20261126g"></script>
-  <script src="assets/js/main.js?v=20261126g"></script>
+  <script src="assets/js/i18n.js?v=20261123a"></script>
+  <script src="assets/js/main.js?v=20261203t"></script>
   <script>
     (function () {
       fetch("api/cron_dispatch_drops.php?mode=ping").catch(() => {});
 
       const dateInput = document.getElementById("drop-date-input");
+      const nowLocal = new Date();
+      const todayIso = `${nowLocal.getFullYear()}-${String(nowLocal.getMonth() + 1).padStart(2, "0")}-${String(nowLocal.getDate()).padStart(2, "0")}`;
       if (dateInput && !dateInput.value) {
-        const now = new Date();
-        const yyyy = now.getFullYear();
-        const mm = String(now.getMonth() + 1).padStart(2, "0");
-        const dd = String(now.getDate()).padStart(2, "0");
-        dateInput.value = `${yyyy}-${mm}-${dd}`;
+        dateInput.value = todayIso;
       }
 
       // Popula autocomplete das marcas do catálogo
-      fetch("assets/data/marcas.json")
+      fetch("assets/data/marcas.json?v=20261205b")
         .then((r) => (r.ok ? r.json() : []))
         .then((list) => {
           const dl = document.getElementById("calendar-brands-datalist");
@@ -208,7 +327,7 @@
             if (confirm("Deseja desativar o Modo Admin neste navegador?")) {
               localStorage.removeItem(ADMIN_STORAGE_KEY);
               syncAdminButtonUI();
-              loadLiveCalendarEvents();
+              renderAll();
             }
             return;
           }
@@ -223,102 +342,334 @@
 
       syncAdminButtonUI();
 
-      async function loadLiveCalendarEvents() {
+      // Estado do Calendário Mensal Nativo
+      let allCalendarEvents = [];
+      let viewYear = nowLocal.getFullYear();
+      let viewMonth = nowLocal.getMonth(); // 0..11
+      let selectedIsoDate = null;
+
+      const MONTHS_PT = [
+        "JANEIRO", "FEVEREIRO", "MARÇO", "ABRIL", "MAIO", "JUNHO",
+        "JULHO", "AGOSTO", "SETEMBRO", "OUTUBRO", "NOVEMBRO", "DEZEMBRO"
+      ];
+      const MONTHS_EN = [
+        "JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE",
+        "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"
+      ];
+      const WEEKDAYS_PT = ["DOM", "SEG", "TER", "QUA", "QUI", "SEX", "SÁB"];
+      const WEEKDAYS_EN = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+
+      function escHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function formatIsoToBr(iso) {
+        const parts = String(iso || "").split("-");
+        return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : iso;
+      }
+
+      function renderMonthCalendar() {
+        const grid = document.getElementById("cal-month-grid");
+        const label = document.getElementById("cal-month-label");
+        const monthCountEl = document.getElementById("cal-month-count");
+        const weekdaysRow = document.getElementById("cal-weekdays-row");
+        const todayBtn = document.getElementById("cal-today-btn");
+        if (!grid || !label) return;
+
+        const lang = window.EmorphosisI18n ? window.EmorphosisI18n.getLang() : "pt";
+        const months = lang === "en" ? MONTHS_EN : MONTHS_PT;
+        const weekdays = lang === "en" ? WEEKDAYS_EN : WEEKDAYS_PT;
+
+        label.textContent = `${months[viewMonth]} ${viewYear}`;
+        if (todayBtn) todayBtn.textContent = lang === "en" ? "TODAY" : "HOJE";
+        if (weekdaysRow) {
+          weekdaysRow.innerHTML = weekdays.map((d) => `<div class="emorph-cal-weekday">${d}</div>`).join("");
+        }
+
+        // Agrupa eventos por iso_date
+        const eventsByDate = {};
+        let monthEventsCount = 0;
+        const monthPrefix = `${viewYear}-${String(viewMonth + 1).padStart(2, "0")}-`;
+
+        allCalendarEvents.forEach((ev) => {
+          const iso = ev.iso_date || "";
+          if (!iso) return;
+          if (!eventsByDate[iso]) eventsByDate[iso] = [];
+          eventsByDate[iso].push(ev);
+          if (iso.startsWith(monthPrefix)) monthEventsCount++;
+        });
+
+        if (monthCountEl) {
+          monthCountEl.textContent = lang === "en"
+            ? `${monthEventsCount} event(s) this month`
+            : `${monthEventsCount} evento(s) no mês`;
+        }
+
+        const firstDay = new Date(viewYear, viewMonth, 1);
+        const startWeekday = firstDay.getDay(); // 0 = Dom
+        const daysInMonth = new Date(viewYear, viewMonth + 1, 0).getDate();
+        const totalCells = Math.ceil((startWeekday + daysInMonth) / 7) * 7;
+
+        const cellsHtml = [];
+        for (let i = 0; i < totalCells; i++) {
+          const cellDate = new Date(viewYear, viewMonth, 1 - startWeekday + i);
+          const cy = cellDate.getFullYear();
+          const cm = cellDate.getMonth();
+          const cd = cellDate.getDate();
+          const iso = `${cy}-${String(cm + 1).padStart(2, "0")}-${String(cd).padStart(2, "0")}`;
+          const isOutside = cm !== viewMonth;
+          const isToday = iso === todayIso;
+          const isSelected = iso === selectedIsoDate;
+          const dayEvents = eventsByDate[iso] || [];
+
+          const classes = ["emorph-cal-day"];
+          if (isOutside) classes.push("is-outside");
+          if (isToday) classes.push("is-today");
+          if (dayEvents.length > 0) classes.push("has-events");
+          if (isSelected) classes.push("is-selected");
+
+          const visibleEvents = dayEvents.slice(0, 3);
+          const extraCount = dayEvents.length - visibleEvents.length;
+
+          const pillsHtml = visibleEvents.map((ev) => {
+            const timeShort = ev.time_br && ev.time_br !== "Dia todo" ? ev.time_br : "";
+            const pastCls = ev.is_past ? " is-past" : "";
+            const pillTitle = escHtml(`${ev.date_br} · ${ev.time_br} — ${ev.title}`);
+            return `
+              <a
+                href="${escHtml(ev.url || "#live-calendar-feed-wrap")}"
+                ${ev.url ? 'target="_blank" rel="noopener noreferrer"' : ""}
+                class="emorph-cal-pill${pastCls}"
+                title="${pillTitle}"
+                data-pill-iso="${iso}"
+              >
+                <img src="${escHtml(ev.img || "assets/img/favicon.png")}" alt="" loading="lazy" />
+                <span class="emorph-cal-pill-text">
+                  ${timeShort ? `<span class="emorph-cal-pill-time">${escHtml(timeShort)}</span>` : ""}${escHtml(ev.marca || ev.title)}
+                </span>
+              </a>
+            `;
+          }).join("");
+
+          const moreHtml = extraCount > 0
+            ? `<span class="emorph-cal-more">+${extraCount} mais</span>`
+            : "";
+
+          const countBadge = dayEvents.length > 0
+            ? `<span class="emorph-cal-day-count">${dayEvents.length}</span>`
+            : "";
+
+          cellsHtml.push(`
+            <div class="${classes.join(" ")}" data-cal-iso="${iso}" role="button" tabindex="0" aria-label="${formatIsoToBr(iso)} (${dayEvents.length} eventos)">
+              <div class="emorph-cal-day-head">
+                <span class="emorph-cal-day-num">${cd}</span>
+                ${countBadge}
+              </div>
+              <div class="emorph-cal-events">
+                ${pillsHtml}
+                ${moreHtml}
+              </div>
+            </div>
+          `);
+        }
+
+        grid.innerHTML = cellsHtml.join("");
+
+        grid.querySelectorAll(".emorph-cal-day").forEach((cell) => {
+          const selectDay = (e) => {
+            if (e.target && e.target.closest("a.emorph-cal-pill")) return;
+            const iso = cell.getAttribute("data-cal-iso");
+            if (!iso) return;
+            selectedIsoDate = selectedIsoDate === iso ? null : iso;
+            if (dateInput && selectedIsoDate) {
+              dateInput.value = selectedIsoDate;
+            }
+            renderAll();
+            if (selectedIsoDate) {
+              const feed = document.getElementById("live-calendar-feed-wrap");
+              if (feed) feed.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            }
+          };
+          cell.addEventListener("click", selectDay);
+          cell.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              selectDay(e);
+            }
+          });
+        });
+      }
+
+      function renderCardsList() {
         const grid = document.getElementById("live-calendar-grid");
         const countEl = document.getElementById("live-calendar-count");
+        const filterBar = document.getElementById("cal-selected-day-bar");
+        const filterText = document.getElementById("cal-selected-day-text");
         if (!grid) return;
 
-        try {
-          const res = await fetch("api/get_calendar_drops.php?t=" + Date.now());
-          const json = await res.json();
-          if (!res.ok || !json.ok || !Array.isArray(json.events)) return;
+        const nowSec = Math.floor(Date.now() / 1000);
+        let listToShow = [];
 
-          const nowSec = Math.floor(Date.now() / 1000);
-          const futureEvents = json.events.filter((ev) => Number(ev.timestamp || 0) >= nowSec);
-
-          if (countEl) {
-            countEl.textContent = `${futureEvents.length} drop(s)`;
+        if (selectedIsoDate) {
+          listToShow = allCalendarEvents.filter((ev) => ev.iso_date === selectedIsoDate);
+          if (filterBar && filterText) {
+            filterBar.style.display = "flex";
+            filterText.textContent = `Filtrando dia ${formatIsoToBr(selectedIsoDate)} (${listToShow.length} evento(s))`;
           }
+          const dayAddBtnEl = document.getElementById("cal-add-day-btn");
+          if (dayAddBtnEl) dayAddBtnEl.setAttribute("data-selected-iso", selectedIsoDate);
+        } else {
+          listToShow = allCalendarEvents.filter((ev) => Number(ev.timestamp || 0) >= nowSec);
+          if (filterBar) filterBar.style.display = "none";
+        }
 
-          if (futureEvents.length === 0) {
-            grid.innerHTML = `<p style="grid-column: 1 / -1; opacity: 0.8; font-size: 13px; margin: 0;">Nenhum drop futuro agendado no momento. Use o formulário abaixo para adicionar um novo drop!</p>`;
-            return;
-          }
+        if (countEl) {
+          countEl.textContent = `${listToShow.length} drop(s)`;
+        }
 
-          const isAdmin = Boolean(getAdminToken());
+        if (listToShow.length === 0) {
+          grid.innerHTML = selectedIsoDate
+            ? `<p style="grid-column: 1 / -1; opacity: 0.8; font-size: 13px; margin: 0;">Nenhum drop agendado para ${formatIsoToBr(selectedIsoDate)}. Clique em "MOSTRAR TODOS" ou sugira um drop para esta data abaixo!</p>`
+            : `<p style="grid-column: 1 / -1; opacity: 0.8; font-size: 13px; margin: 0;">Nenhum drop futuro agendado no momento. Use o formulário abaixo para adicionar um novo drop!</p>`;
+          return;
+        }
 
-          grid.innerHTML = futureEvents
-            .slice(0, 24)
-            .map((ev) => {
-              const badge = ev.source === "radar" ? "ADICIONADO PELO RADAR" : "AGENDA OFICIAL";
-              const linkBtn = ev.url
-                ? `<a href="${ev.url}" target="_blank" rel="noopener noreferrer" class="btn-solid-sm">VER DROP / INSTAGRAM ↗</a>`
-                : "";
-              const delBtn = isAdmin
-                ? `<button type="button" class="drop-admin-del-btn" data-del-uid="${(ev.uid || "").replace(/"/g, "&quot;")}" data-del-dedup="${(ev.dedup_key || "").replace(/"/g, "&quot;")}" data-del-title="${(ev.title || "").replace(/"/g, "&quot;")}" data-del-ts="${ev.timestamp || 0}" title="Excluir este drop (Admin)" aria-label="Excluir drop">✕</button>`
-                : "";
-              return `
-                <article class="live-drop-card">
-                  ${delBtn}
-                  <div class="live-drop-head">
-                    <img src="${ev.img || "assets/img/favicon.png"}" alt="${ev.marca}" width="44" height="44" loading="lazy" />
-                    <div style="${isAdmin ? "padding-right: 22px;" : ""}">
-                      <span class="collection-tag">${ev.date_br} · ${ev.time_br} · ${badge}</span>
-                      <h4>${ev.title}</h4>
-                    </div>
+        const isAdmin = Boolean(getAdminToken());
+
+        grid.innerHTML = listToShow
+          .slice(0, 48)
+          .map((ev) => {
+            const badge = ev.source === "radar" ? "RADAR EMORPHOSIS" : "AGENDA OFICIAL";
+            const linkBtn = ev.url
+              ? `<a href="${escHtml(ev.url)}" target="_blank" rel="noopener noreferrer" class="btn-solid-sm">VER DROP / INSTAGRAM ↗</a>`
+              : "";
+            const delBtn = isAdmin
+              ? `<button type="button" class="drop-admin-del-btn" data-del-uid="${escHtml(ev.uid || "")}" data-del-dedup="${escHtml(ev.dedup_key || "")}" data-del-title="${escHtml(ev.title || "")}" data-del-ts="${ev.timestamp || 0}" title="Excluir este drop (Admin)" aria-label="Excluir drop">✕</button>`
+              : "";
+            return `
+              <article class="live-drop-card">
+                ${delBtn}
+                <div class="live-drop-head">
+                  <img src="${escHtml(ev.img || "assets/img/favicon.png")}" alt="${escHtml(ev.marca)}" width="44" height="44" loading="lazy" />
+                  <div style="${isAdmin ? "padding-right: 22px;" : ""}">
+                    <span class="collection-tag">${escHtml(ev.date_br)} · ${escHtml(ev.time_br)} · ${badge}</span>
+                    <h4>${escHtml(ev.title)}</h4>
                   </div>
-                  ${linkBtn ? `<div class="quiz-card-actions">${linkBtn}</div>` : ""}
-                </article>
-              `;
-            })
-            .join("");
+                </div>
+                ${linkBtn ? `<div class="quiz-card-actions">${linkBtn}</div>` : ""}
+              </article>
+            `;
+          })
+          .join("");
 
-          if (isAdmin) {
-            grid.querySelectorAll(".drop-admin-del-btn").forEach((btn) => {
-              btn.addEventListener("click", async () => {
-                const uid = btn.getAttribute("data-del-uid") || "";
-                const dedupKey = btn.getAttribute("data-del-dedup") || "";
-                const title = btn.getAttribute("data-del-title") || "";
-                const ts = Number(btn.getAttribute("data-del-ts") || 0);
-                const card = btn.closest(".live-drop-card");
-                if (card) {
-                  card.style.opacity = "0.35";
-                  card.style.pointerEvents = "none";
-                }
-                try {
-                  const delRes = await fetch("api/delete_calendar_drop.php", {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify({
-                      admin_token: getAdminToken(),
-                      uid,
-                      dedup_key: dedupKey,
-                      title,
-                      timestamp: ts
-                    })
-                  });
-                  const delJson = await delRes.json();
-                  if (delRes.ok && delJson && delJson.ok) {
-                    if (card) card.remove();
-                    await loadLiveCalendarEvents();
-                  } else {
-                    if (card) {
-                      card.style.opacity = "1";
-                      card.style.pointerEvents = "auto";
-                    }
-                    alert(delJson.error || "Não foi possível excluir o drop.");
-                  }
-                } catch (_) {
+        if (isAdmin) {
+          grid.querySelectorAll(".drop-admin-del-btn").forEach((btn) => {
+            btn.addEventListener("click", async () => {
+              const uid = btn.getAttribute("data-del-uid") || "";
+              const dedupKey = btn.getAttribute("data-del-dedup") || "";
+              const title = btn.getAttribute("data-del-title") || "";
+              const ts = Number(btn.getAttribute("data-del-ts") || 0);
+              const card = btn.closest(".live-drop-card");
+              if (card) {
+                card.style.opacity = "0.35";
+                card.style.pointerEvents = "none";
+              }
+              try {
+                const delRes = await fetch("api/delete_calendar_drop.php", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    admin_token: getAdminToken(),
+                    uid,
+                    dedup_key: dedupKey,
+                    title,
+                    timestamp: ts
+                  })
+                });
+                const delJson = await delRes.json();
+                if (delRes.ok && delJson && delJson.ok) {
+                  if (card) card.remove();
+                  await loadLiveCalendarEvents();
+                } else {
                   if (card) {
                     card.style.opacity = "1";
                     card.style.pointerEvents = "auto";
                   }
+                  alert(delJson.error || "Não foi possível excluir o drop.");
                 }
-              });
+              } catch (_) {
+                if (card) {
+                  card.style.opacity = "1";
+                  card.style.pointerEvents = "auto";
+                }
+              }
             });
-          }
+          });
+        }
+      }
+
+      function renderAll() {
+        renderMonthCalendar();
+        renderCardsList();
+      }
+
+      async function loadLiveCalendarEvents() {
+        try {
+          const res = await fetch("api/get_calendar_drops.php?include_past=1&t=" + Date.now());
+          const json = await res.json();
+          if (!res.ok || !json.ok || !Array.isArray(json.events)) return;
+          allCalendarEvents = json.events;
+          renderAll();
         } catch (_) {}
       }
+
+      const prevBtn = document.getElementById("cal-prev-month");
+      const nextBtn = document.getElementById("cal-next-month");
+      const todayBtn = document.getElementById("cal-today-btn");
+      const clearDayBtn = document.getElementById("cal-clear-day-btn");
+
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+          viewMonth--;
+          if (viewMonth < 0) {
+            viewMonth = 11;
+            viewYear--;
+          }
+          renderMonthCalendar();
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          viewMonth++;
+          if (viewMonth > 11) {
+            viewMonth = 0;
+            viewYear++;
+          }
+          renderMonthCalendar();
+        });
+      }
+      if (todayBtn) {
+        todayBtn.addEventListener("click", () => {
+          viewYear = nowLocal.getFullYear();
+          viewMonth = nowLocal.getMonth();
+          selectedIsoDate = null;
+          renderAll();
+        });
+      }
+      if (clearDayBtn) {
+        clearDayBtn.addEventListener("click", () => {
+          selectedIsoDate = null;
+          renderAll();
+        });
+      }
+
+      document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+        btn.addEventListener("click", () => setTimeout(renderAll, 30));
+      });
 
       loadLiveCalendarEvents();
 
@@ -334,36 +685,53 @@
         msg.className = "form-feedback";
 
         try {
-          const res = await fetch("api/drops_submit.php", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(data)
-          });
-          const json = await res.json();
+          const isOwner = Boolean(window.EmorphosisOwnerCal && window.EmorphosisOwnerCal.isOwner && window.EmorphosisOwnerCal.isOwner());
+          let res;
+          let json;
+          if (isOwner) {
+            const auth = window.EmorphosisOwnerCal.buildAuthPayload ? window.EmorphosisOwnerCal.buildAuthPayload() : {};
+            const marcaVal = String(data.marca || "").trim();
+            const hasTime = Boolean(String(data.drop_time || "").trim());
+            res = await fetch("api/calendar_admin.php", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(Object.assign({
+                action: "add",
+                category: "Drop",
+                marca: marcaVal,
+                title: marcaVal ? `Drop ${marcaVal}` : "Drop",
+                drop_date: String(data.drop_date || "").trim(),
+                has_time: hasTime,
+                drop_time: hasTime ? String(data.drop_time || "").trim() : "",
+                link_post: String(data.link_post || "").trim()
+              }, auth))
+            });
+            json = await res.json();
+          } else {
+            res = await fetch("api/drops_submit.php", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(data)
+            });
+            json = await res.json();
+          }
           if (res.ok && json.ok) {
-            msg.textContent =
-              lang === "en"
-                ? "Drop automatically added to the Emorphosis Calendar & 1h Alert Radar!"
-                : "Drop adicionado automaticamente ao Calendário da Emorphosis e à fila de alertas de 1 hora!";
+            msg.textContent = isOwner
+              ? (lang === "en"
+                ? "Drop published directly to the Emorphosis Calendar!"
+                : "Drop publicado diretamente no Calendário oficial da Emorphosis!")
+              : (lang === "en"
+                ? "Drop submitted for owner review!"
+                : "Sugestão enviada! Somente o dono da Emorphosis aprova e publica no calendário oficial.");
             msg.className = "form-feedback ok";
             form.reset();
-            if (dateInput) {
-              const now = new Date();
-              dateInput.value = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
-            }
+            if (dateInput) dateInput.value = todayIso;
             const timeInput = document.getElementById("drop-time-input");
             if (timeInput) timeInput.value = "19:00";
 
             await loadLiveCalendarEvents();
+            window.dispatchEvent(new Event("emorphosis:calendar-reloaded"));
             fetch("api/cron_dispatch_drops.php?mode=ping").catch(() => {});
-
-            if (json.gcal_synced) {
-              const iframe = document.getElementById("google-calendar-iframe");
-              if (iframe) {
-                const baseSrc = iframe.getAttribute("src").split("&refresh=")[0];
-                iframe.setAttribute("src", baseSrc + "&refresh=" + Date.now());
-              }
-            }
           } else {
             throw new Error(json.error || "Failed");
           }
@@ -377,5 +745,6 @@
       });
     })();
   </script>
+  <script src="assets/js/pwa.js?v=20261203i" defer></script>
 </body>
 </html>
