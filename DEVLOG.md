@@ -7,6 +7,26 @@ Mantido separado do [GEMINI.md](./GEMINI.md) para respeitar o limite de `24.000`
 
 ---
 
+## [2026-12-05] — Busca por Peças Integrada em M4RCAS + Auditoria Ao Vivo de `garments_catalog.json`
+**Responsável:** Equipe Emorphosis (+ Antigravity)
+**Arquivos principais:** `database/garments_catalog.json`, `scripts/build_marcas.py`, `assets/js/marcas-app.js`, `assets/js/i18n.js`, `assets/css/style.css`, `m4rcas.html`, `assets/data/marcas.json`, `database/marcas.json`, `sw.js`
+
+### O que mudou
+- **Removida a barra separada de botões de filtro por peça (`#garment-filter-wrap` / `.garment-pill`)** de `m4rcas.html`, deixando a página mais limpa e integrando a busca por peça diretamente na barra principal (`#brand-search`).
+- **Busca inteligente por marca, `@instagram` ou peça específica (`assets/js/marcas-app.js` + `scripts/build_marcas.py`):**
+  - Normalização de acentos e plurais PT/EN (ex.: `calça`, `calca`, `calças`, `saia`, `saias`, `boné`, `bone`, `bota`, `corset`, `calça cargo`, `jaqueta`, `moletom`, `bolsa`, `anel`, `colar`, `cinto`, `jorts`).
+  - Substituídos aliases genéricos por expansão 1-para-1 de peças verificadas (`PIECE_SYNONYMS` + campo `garment_pieces` no JSON), evitando vazamentos (ex.: buscar `corset` retorna apenas marcas com corset real; buscar `anel` não retorna marcas que só têm chaveiro).
+  - Adicionado feedback discreto `#search-match-hint` abaixo da barra de busca com contagem em tempo real e botão `Limpar` (PT/EN via `assets/js/i18n.js`).
+- **Auditoria ao vivo de estoque em `database/garments_catalog.json`:**
+  - Re-escaneamento de todas as 149 marcas com verificação de disponibilidade real em loja (`36` Shopify `/products.json` com `available: true`, `5` WooCommerce `/wp-json/wc/store/v1/products` com `is_in_stock`, `50` lojas HTML/Nuvemshop filtrando cards `esgotado`/`sold out`, e `24` marcas com amostras concretas estritamente reclassificadas; zeradas suposições sem amostra).
+  - Corrigidos falsos positivos de classificação por nome de estampa/modelo (ex.: `"PUFFER" RING` → acessório; `CAMISETA REGULAR "VEST"` → camiseta; `BONÉ TRUCKER "DOUBLE CHAIN"` → boné; `TRUCKER TYP0 JACKET` / `TOE CAP` na Pace; `boxy tee bone love` na Down; `Camiseta Full metal jacket` na SV Archive; `Tnis Hi Top` na Vilela; `CAMISETA MOCHILA OBAMA` na Madenlatados) e removidos itens esgotados/inexistentes (como `borra`, `cetti`, `hardjeanssanto`, `stacci` de `saia`).
+- Incrementado `ASSET_VER` para `20261205d` e Service Worker (`sw.js`) para `emorphosis-pwa-v17`.
+
+### Contexto / Porquê
+- Melhorar a usabilidade e precisão da aba `M4RCAS` permitindo pesquisar diretamente qualquer peça específica na barra de busca principal sem poluição visual e com base em estoque auditado.
+
+---
+
 ## [2026-11-26] — Merge 3-Way Hostinger + Local (144 Marcas, 12 Estados, C0MUN1DAD3 & Colab New Cult Destroy)
 **Responsável:** Filipe (+ Antigravity)
 **Arquivos principais:** `c0mun1dad3.html`, `newcultdestroy.html`, `api/mailer.php`, `assets/css/style.css`, `assets/js/main.js`, `assets/js/i18n.js`, `assets/data/brazil_states_shapes.json`, `assets/audio/`, `assets/fonts/`, `assets/img/colab/`, `assets/img/comunidade/`, `assets/img/marcas/`, `database/marcas.txt`, `database/brand_prices.json`, `database/brand_locations.json`, `scripts/build_marcas.py`, `scripts/deploy_ftp.py`, `m4rcas.html`, `index.html`, `c4l3ndar10.html`, `s0br3.html`, `marca.html`

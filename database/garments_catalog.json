@@ -8,104 +8,126 @@
       "moletom",
       "shorts"
     ],
+    "pieces": [
+      "bone",
+      "calca",
+      "camisa",
+      "camiseta",
+      "hoodie",
+      "jaqueta",
+      "jersey",
+      "moletom",
+      "shorts"
+    ],
     "samples": {
       "bone": [
         "Boné \"Ash Leather Uniform\"",
-        "Boné \"Ash Leather Uniform\"",
         "Boné \"Ghost Leather Uniform\""
-      ],
-      "moletom": [
-        "Hoodie Zip Off White Rhinestone \"EDH 1OF1 FOREVER\" Ed Hardy & 1OF1 Exclusivist",
-        "1OF1 Hoodrich Gray Hoodie",
-        "1OF1 Hoodrich Black Zip Hoodie"
-      ],
-      "camiseta": [
-        "1OF1 Hoodrich Black Tee",
-        "1OF1 Hoodrich White Tee",
-        "1OF1 Welcome Black Tee"
       ],
       "calca": [
         "1OF1 Hoodrich Gray Pants",
         "1OF1 Hoodrich Black Pants",
-        "1of1 Kappa Heritage Wide Cut Grey Sweat pants"
+        "1of1 Kappa Heritage Wide Cut Black Sweat pants"
+      ],
+      "camiseta": [
+        "1OF1 Hoodrich Black Tee",
+        "1OF1 Hoodrich White Tee",
+        "1OF1 Welcome Black Tee",
+        "1OF1 Hoodrich SP Black Tee"
+      ],
+      "jaqueta": [
+        "1of1 Kappa Black Track Jacket"
+      ],
+      "moletom": [
+        "1OF1 Hoodrich Gray Hoodie",
+        "1OF1 Hoodrich Black Zip Hoodie"
       ],
       "shorts": [
         "1OF1 Hoodrich Men's Long Shorts Grey",
         "1OF1 Hoodrich Men's Long Shorts Black",
-        "1OF1 Hoodrich Women's Mini Shorts Grey"
-      ],
-      "jaqueta": [
-        "1of1 Kappa Black Track Jacket",
-        "1of1 Kappa Black & Blue Track Jacket"
+        "1OF1 Hoodrich Women's Mini Shorts Grey",
+        "1OF1 Hoodrich Women's Mini Shorts Black"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "ablaze": {
     "garments": [
       "acessorio"
     ],
+    "pieces": [
+      "acessorio",
+      "gravata"
+    ],
     "samples": {
       "acessorio": [
         "G. 1 (Gravata)"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "aboveavarage": {
     "garments": [
+      "acessorio"
+    ],
+    "pieces": [
       "acessorio",
-      "bolsa"
+      "anel",
+      "carteira",
+      "colar"
     ],
     "samples": {
       "acessorio": [
-        "ANEL MBDTF",
         "COLAR WASTELAND DOURADO",
-        "COLAR THE DIVINE FEMININE DOURADO"
-      ],
-      "bolsa": [
-        "PORTA CARTÃO YEEZUS",
-        "PORTA CARTÃO YEEZUS"
+        "COLAR THE DIVINE FEMININE DOURADO",
+        "COLAR SWIMMING DOURADO",
+        "COLAR SOS DOURADO"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "aevus": {
     "garments": [
-      "acessorio",
       "calca",
       "camiseta",
       "jaqueta",
       "moletom",
       "shorts"
     ],
+    "pieces": [
+      "bermuda",
+      "bomber",
+      "calca",
+      "camisa",
+      "camiseta",
+      "jaqueta",
+      "jorts",
+      "moletom",
+      "shorts"
+    ],
     "samples": {
+      "calca": [
+        "\"ILLCUM\" - CALÇA RETA DE REBITES"
+      ],
       "camiseta": [
         "\"CAMISETA CAIXA\" [2023]",
-        "&quot;CAMISETA CAIXA&quot; [2023]",
-        "&quot;EVISCERA&quot; - MANGA LONGA HENLEY [preto + silício]"
+        "\"EVISCERA\" - MANGA LONGA HENLEY [preto + silício]"
       ],
       "jaqueta": [
-        "&quot;SENTINAM&quot; - BOMBER DO ANDARILHO",
-        "&quot;REPUX&quot; - JAQUETA MANGA ELÁSTICO [PROTÓTIPO]",
-        "&quot;SENTINAM&quot; [PRETO] - BOMBER DO ANDARILHO [PROTÓTIPO]"
+        "\"SENTINAM\" - BOMBER DO ANDARILHO",
+        "\"GETHSEMANE\" - JAQUETA ANTROPOFÁGICA"
       ],
       "moletom": [
         "“MONOLITH” - MOLETOM DE PILARES",
-        "&quot;MOLETOM ARQUIVOS&quot; [2023]",
-        "&quot;SLLIM&quot; MOLETOM [PROTÓTIPO]"
-      ],
-      "calca": [
-        "&quot;BELLATOR&quot; - CALÇA DO ARTESÃO SEM PAINÉIS",
-        "&quot;MOTOmax&quot; - CALÇA MOTO [PROTÓTIPO]",
-        "CALÇA DE CARGA [2024]"
+        "\"SLLIM\" MOLETOM [PROTÓTIPO]",
+        "“ANTRO” - MOLETOM REVERSÍVEL [TAR]"
       ],
       "shorts": [
-        "&quot;EXPOSI&quot; - JORTS CAIXA TORÁCICA",
         "“SOLACIUM” - BERMUDA MOLETOM [TAR]",
-        "&quot;CONK3R JORTS&quot; - 000 [PRETO]"
-      ],
-      "acessorio": [
-        "&quot;AFLIGIO&quot; - CORRENTE DE PUNIÇÃO"
+        "\"CONK3R JORTS\" - 000 [PRETO]"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "agui": {
     "garments": [
@@ -113,23 +135,34 @@
       "bolsa",
       "calcado"
     ],
+    "pieces": [
+      "acessorio",
+      "bolsa",
+      "calcado",
+      "cinto",
+      "sandalia"
+    ],
     "samples": {
       "acessorio": [
-        "MEIA TABI OFF WHITE",
         "CINTO XOTE GUA",
-        "CINTO VENENOSA ROYAL"
+        "CINTO VENENOSA ROYAL",
+        "CINTO MADÁ ROUGE",
+        "CINTO MADÁ AVOCADO"
       ],
       "bolsa": [
-        "Bolsas",
         "BOLSA DOIS ROYAL",
-        "BOLSA DOIS BRONZE"
+        "BOLSA DOIS BRONZE",
+        "BOLSA DOIS DUTCH",
+        "BOLSA DOIS CROCO VERDE"
       ],
       "calcado": [
         "SANDÁLIA TOTEM MARGIE",
         "SANDÁLIA PIDA ZEBRA",
-        "SANDÁLIA BEBEL AQUA"
+        "SANDÁLIA BEBEL AQUA",
+        "SANDÁLIA BEBEL DENIM"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "alexandre": {
     "garments": [
@@ -138,27 +171,38 @@
       "bone",
       "camiseta"
     ],
+    "pieces": [
+      "acessorio",
+      "bolsa",
+      "bone",
+      "camiseta",
+      "chaveiro",
+      "cinto",
+      "tote"
+    ],
     "samples": {
-      "bone": [
-        "Boné Alpv x TINDER - Preto",
-        "George Bucket Hat - Vermelho",
-        "George Bucket Hat - Preto"
-      ],
-      "bolsa": [
-        "Smash XXL Bag - Multi Stripes",
-        "Jelly Bag Tote Alpv x TINDER - Branco",
-        "Jelly Bag Tote Alpv x TINDER - Azul"
-      ],
       "acessorio": [
         "Belt Alpv x TINDER - Vermelho",
-        "Belt Alpv x TINDER - Preto"
+        "Belt Alpv x TINDER - Preto",
+        "Den Beaded Keychain  - Vermelho",
+        "Den Beaded Keychain - Marrom"
+      ],
+      "bolsa": [
+        "Shirley Pocket Tote Bag Alpv x TINDER - Preto",
+        "Paris Crystal Bag Alpv x TINDER - Preto",
+        "Nylon Bag Alpv x TINDER - Vermelho",
+        "Nylon Bag Alpv x TINDER - Preto"
+      ],
+      "bone": [
+        "Boné Alpv x TINDER - Vermelho",
+        "Boné Alpv x TINDER - Preto"
       ],
       "camiseta": [
-        "Belt Alpv x TINDER - Vermelho",
-        "Belt Alpv x TINDER - Preto",
-        "Camiseta Alpv x TINDER - Super Like"
+        "Camiseta Alpv x TINDER - Super Like",
+        "Camiseta Alpv x TINDER  - You're So Hot"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "amni": {
     "garments": [
@@ -167,28 +211,37 @@
       "jaqueta",
       "moletom"
     ],
+    "pieces": [
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom"
+    ],
     "samples": {
+      "calca": [
+        "BOOTCULT 0226-06 — CESÁRIO",
+        "BOOTCULT 0226-05 — CINZA",
+        "CALÇA D.26F/W &#8211; MARROM OXIDADO",
+        "CALÇA D.26F/W &#8211; AZUL ABISSAL"
+      ],
       "camiseta": [
-        "CAMISETA R.26F/W — RESÍDUO - AMNI",
+        "CAMISETA SOBREPOSIÇÃO 0226-04 — MEMBRANA",
         "CAMISETA 0226-02 — NASCI",
-        "CAMISETA SOBREPOSIÇÃO 0226-04 — MEMBRANA"
+        "CAMISETA COPA SALDANHA",
+        "CAMISETA R.26F/W &#8211; PRETO REATIVO"
       ],
       "jaqueta": [
         "JAQUETA 0226-07 — ELBA",
-        "MOLETOM 0226-01 — COLETE",
         "JAQUETA BIKER 0226-03 — MARGEM"
       ],
       "moletom": [
         "MOLETOM 0226-01 — COLETE",
-        "MOLETOM B.26F/W &#8211; PRETO LIMIAR",
-        "MOLETOM B.26F/W – VERDE REATIVO"
-      ],
-      "calca": [
-        "CALÇA D.26F/W &#8211; AZUL ABISSAL",
-        "CALÇA D.26F/W &#8211; ÍNDIGO SUJO",
-        "CALÇA D.26F/W &#8211; MARROM OXIDADO"
+        "MOLETOM BOXY MARROM",
+        "MOLETOM BOXY GRANITO",
+        "MOLETOM BOXY PRETO"
       ]
-    }
+    },
+    "verified_source": "woocommerce_json"
   },
   "anciestanger": {
     "garments": [
@@ -196,47 +249,60 @@
       "camiseta",
       "moletom"
     ],
+    "pieces": [
+      "bone",
+      "camisa",
+      "camiseta",
+      "hoodie",
+      "moletom",
+      "polo",
+      "touca"
+    ],
     "samples": {
       "bone": [
-        "TOUCA A’s DE COBRE",
+        "DUPLA DE TOUCAS",
         "TOUCA TRIBAL PRATEADA",
         "TOUCA A’s DE COBRE"
-      ],
-      "moletom": [
-        "NOVO MUSGO HOODIE LIMITED",
-        "2 AANKHY ZIPPED HOODIE PRATA",
-        "NOVO MUSGO HOODIE LIMITED"
       ],
       "camiseta": [
         "CAMISETA SUFFERING 2 SHINE OFFWHITE",
         "CAMISETA SUFFERING 2 SHINE PRETA",
-        "BLAAK ANGER CLASSIC BBY TEE/ SLIM FIT"
+        "BLAAK ANGER CLASSIC BBY TEE/ SLIM FIT",
+        "Polo preta double ankh"
+      ],
+      "moletom": [
+        "2 AANKHY ZIPPED HOODIE PRATA"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "anny": {
     "garments": [
       "acessorio",
       "calca",
       "camiseta",
-      "jaqueta",
       "moletom",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "baggy",
+      "calca",
+      "camiseta",
+      "cargo",
+      "cinto",
+      "hoodie",
+      "moletom",
+      "pulseira",
+      "regata",
+      "top"
+    ],
     "samples": {
-      "top": [
-        "Any tank top",
-        "Any tank top",
-        "Any tank top"
-      ],
-      "jaqueta": [
-        "Any cross jacket",
-        "Any cross jacket",
-        "Any cross jacket"
-      ],
-      "moletom": [
-        "Any Hoodie (999 Merch)",
-        "Any Hoodie (999 Merch)"
+      "acessorio": [
+        "Any Leather Bracelet (Red)",
+        "Any Leather Bracelet (Black)",
+        "Any leather belt"
       ],
       "calca": [
         "Any sweatpants (Preta)",
@@ -246,177 +312,204 @@
       "camiseta": [
         "Any Raglan Waffle tee (Black)",
         "Any Raglan Waffle tee (White)",
+        "Any tee (Keep her)",
         "Any Baby tee goddess"
       ],
-      "acessorio": [
-        "Any Leather Bracelet (Red)",
-        "Any Leather Bracelet (Black)",
-        "Any leather belt"
+      "moletom": [
+        "Any Hoodie (999 Merch)"
+      ],
+      "top": [
+        "Any tank top"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "anty": {
     "garments": [
-      "bone",
       "calca",
       "camiseta",
-      "jaqueta",
-      "moletom",
-      "shorts",
-      "top"
+      "shorts"
+    ],
+    "pieces": [
+      "calca",
+      "camiseta",
+      "cueca",
+      "shorts"
     ],
     "samples": {
-      "camiseta": [
-        "CAMISETA ANTY LAYERED BLACK",
-        "CAMISETA ANTY SIGNATURE V2 WHITE",
-        "CAMISETA ANTY SIGNATURE V2 BLACK"
-      ],
       "calca": [
-        "CALÇA ANTY TRANSFORM FOREST BROWN",
-        "CALÇA ANTY TRANSFORM FOREST CREAM",
-        "CALÇA ANTY TRANSFORM FOREST PINK"
+        "CALÇA ANTY TRANSFORM DRAGON",
+        "CALÇA ANTY TRANSFORM SNAKE",
+        "CALÇA ANTY TRANSFORM COW",
+        "CALÇA ANTY TRANSFORM SOIL"
       ],
-      "moletom": [
-        "MOLETOM SIGNATURE V2 MINT",
-        "MOLETOM SIGNATURE V2 PINK",
-        "MOLETOM SIGNATURE V2 RED"
-      ],
-      "jaqueta": [
-        "JAQUETA CARGO TRANSPORT DRAGON",
-        "JAQUETA CARGO TRANSPORT PYTHON",
-        "JAQUETA CARGO TRANSPORT COW"
-      ],
-      "top": [
-        "REGATA BLOCK ANTY WHITE",
-        "REGATA BLOCK ANTY BLACK"
+      "camiseta": [
+        "CAMISETA ANTY MOTION BLACK",
+        "CAMISETA ANTY LAYERED BLACK"
       ],
       "shorts": [
+        "🎁 PACK BOXER ANTY (100% off)",
+        "PACK BOXER ANTY",
         "SHORT ANTY GLEAM SOIL",
-        "SHORT ANTY GLEAM ARMY",
-        "SHORT ANTY GLEAM CACTUS"
-      ],
-      "bone": [
-        "BONÉ ANTY ARMY YELLOW",
-        "BONÉ ANTY ARMY PINK",
-        "BONÉ ANTY ARMY"
+        "SHORT ANTY GLEAM ARMY"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "apelostudios": {
     "garments": [
       "camiseta"
     ],
+    "pieces": [
+      "babylook",
+      "camiseta",
+      "top"
+    ],
     "samples": {
       "camiseta": [
-        "Baby Tee Apelo Studios",
         "Camiseta Boxy Apelo Assinatura",
-        "baby tee apelo branca"
+        "Camiseta Boxy Apelo Star Fade",
+        "Camiseta Boxy Apelo Estrelada Preta",
+        "Camiseta Boxy Apelo Estrelada Off White"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "apill": {
     "garments": [
       "acessorio",
-      "bolsa",
       "bone",
+      "calca",
       "camiseta",
       "shorts",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "bone",
+      "calca",
+      "camiseta",
+      "carteira",
+      "cinto",
+      "corrente",
+      "jeans",
+      "regata",
+      "shorts",
+      "top",
+      "touca"
+    ],
     "samples": {
-      "bolsa": [
-        "PENTAGRAM METAL WALLET CHAIN",
-        "PENTAGRAM METAL WALLET CHAIN",
-        "PENTAGRAM METAL WALLET CHAIN"
-      ],
       "acessorio": [
         "PENTAGRAM METAL WALLET CHAIN",
-        "PENTAGRAM METAL WALLET CHAIN",
-        "CROSS BUCKLE LEATHER BELT (RED)"
+        "CROSS BUCKLE LEATHER BELT (RED)",
+        "CROSS BUCKLE LEATHER BELT (BLACK)"
+      ],
+      "bone": [
+        "APILLBOYZ BLACK CAP",
+        "CROWN & ARMS CREAM BEANIE"
+      ],
+      "calca": [
+        "APILL™ WASHED BLACK BOOTCUT DENIM"
       ],
       "camiseta": [
         "APILL™ FAMILY ARMS BLACK TEE",
         "APILL™ HEAVEN TOUR BLACK TEE",
-        "UNWRITTEN PAGES RUST WASHED TEE"
-      ],
-      "bone": [
-        "CROWN &amp; ARMS CREAM BEANIE",
-        "APILLBOYZ BLACK CAP",
-        "APILL™BOYZ BLOOD CAP"
+        "UNWRITTEN PAGES RUST WASHED TEE",
+        "DARK RIDER WAFFLE RAW LONGSLEEVE"
       ],
       "shorts": [
         "AP LOGO WINE SHORTS"
       ],
       "top": [
-        "REVERSE SKULLS TANK-TEE [DOUBLE FACE]"
+        "APILL™BOYZ CHOPPER BLACK TANKTOP",
+        "APILL™BOYZ CHOPPER OFFWHITE TANKTOP"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "arch": {
     "garments": [
       "camiseta",
       "moletom"
     ],
+    "pieces": [
+      "camiseta",
+      "hoodie",
+      "moletom"
+    ],
     "samples": {
       "camiseta": [
         "Label T-shirt Black",
-        "Label T-shirt Black",
-        "Label T-shirt Off White"
+        "Label T-shirt Off White",
+        "Label T-shirt 2x Pack"
       ],
       "moletom": [
-        "Barcelona Zip hoodie",
-        "Barcelona Zip hoodie",
         "Barcelona Zip hoodie"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "armura": {
     "garments": [
       "jaqueta",
       "saia"
     ],
+    "pieces": [
+      "jaqueta",
+      "saia"
+    ],
     "samples": {
-      "saia": [
-        "saia de luz tempestuosa"
-      ],
       "jaqueta": [
         "jaqueta asa rubra"
+      ],
+      "saia": [
+        "saia de luz tempestuosa"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "bly": {
     "garments": [
+      "acessorio"
+    ],
+    "pieces": [
       "acessorio",
-      "top"
+      "corrente"
     ],
     "samples": {
       "acessorio": [
-        "Corrente Android 18 | Dragon Ball",
-        "Corrente Luffy Gear 5 | One Piece",
-        "Corrente Batman Que Ri"
-      ],
-      "top": [
+        "Corrente Batman Que Ri",
+        "Corrente Coringa",
         "Corrente Batman",
-        "Corrente Arlequina",
-        "Corrente Scarface"
+        "Corrente Flash"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "bobe": {
     "garments": [
       "camiseta"
     ],
+    "pieces": [
+      "camiseta"
+    ],
     "samples": {
       "camiseta": [
         "Camiseta Regular “Basic Black”",
-        "Camiseta Regular “Basic Black”",
-        "Camiseta Regular “Basic White”"
+        "Camiseta Regular “Basic White”",
+        "Camiseta Regular “Basic Blue”"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "boot": {
     "garments": [
       "jaqueta",
+      "shorts"
+    ],
+    "pieces": [
+      "jaqueta",
+      "jorts",
       "shorts"
     ],
     "samples": {
@@ -426,92 +519,142 @@
       "shorts": [
         "Jorts \"Latin EYE\" 1/1"
       ]
-    }
-  },
-  "borra": {
-    "garments": [
-      "acessorio",
-      "bone",
-      "calca",
-      "jaqueta",
-      "moletom",
-      "saia"
-    ],
-    "samples": {}
+    },
+    "verified_source": "reclassified_samples"
   },
   "bosy": {
     "garments": [
       "bone",
-      "calca",
       "camiseta",
+      "moletom"
+    ],
+    "pieces": [
+      "babylook",
+      "bone",
+      "camisa",
+      "camiseta",
+      "jersey",
       "moletom",
-      "shorts"
+      "top"
     ],
     "samples": {
       "bone": [
-        "TRIPPY RACE - DAD HAT PRETO",
         "TRIPPY RACE - DAD HAT PRETO"
       ],
       "camiseta": [
         "EAU DE PARFUM - CAMISETA PRETA",
         "NOT A KEEPER - CAMISETA PRETA",
-        "TRIPPY RACE - CAMISETA MARINHO"
+        "TRIPPY RACE - CAMISETA MARINHO",
+        "DANCIN - CAMISETA OFF WHITE"
       ],
       "moletom": [
         "NOT A KEEPER - MOLETOM PRETO",
         "TRIPPY RACE - MOLETOM PRETO",
-        "SMART - MOLETOM MARINHO"
-      ],
-      "calca": [
-        "CLASSIC NEW JEANS - BERMUDA"
-      ],
-      "shorts": [
-        "CLASSIC NEW JEANS - BERMUDA"
+        "SMART - MOLETOM MARINHO",
+        "WUTTT - MOLETOM MARINHO"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "bouji": {
     "garments": [
       "acessorio",
       "calcado"
     ],
+    "pieces": [
+      "acessorio",
+      "bota",
+      "calcado",
+      "meia",
+      "sandalia",
+      "sapato"
+    ],
     "samples": {
       "acessorio": [
-        "Meia",
         "Meia Algodão",
         "Meia"
       ],
       "calcado": [
         "Wallabee Velour 9",
         "Wallabee Velour 8",
-        "Wallabee Velour 7"
+        "Wallabee Velour 7",
+        "Wallabee Velour 5"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "bugi": {
     "garments": [
       "bolsa"
     ],
+    "pieces": [
+      "bolsa"
+    ],
     "samples": {
       "bolsa": [
-        "Bolsa Íris",
         "Bolsa Íris"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "bussfly": {
     "garments": [
       "bone",
-      "moletom"
+      "calca",
+      "camiseta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "pieces": [
+      "balaclava",
+      "bone",
+      "calca",
+      "camiseta",
+      "cueca",
+      "jorts",
+      "moletom",
+      "regata",
+      "shorts",
+      "top",
+      "tricot"
     ],
     "samples": {
       "bone": [
-        "BALACLAVA AZUL MARINHO"
+        "BALACLAVA PRETO",
+        "BALACLAVA PRETA COM OFF",
+        "BALACLAVA PRETA COM CHUMBO",
+        "BALACLAVA OFF WHITE"
+      ],
+      "calca": [
+        "CALÇA MOLETOM AZUL PACIFIC",
+        "CALÇA MOLETOM PRETO"
+      ],
+      "camiseta": [
+        "CAMISETA OFF WHITE SELEÇÃO 2002",
+        "CAMISETA SELEÇÃO PRETO E AMARELO",
+        "CAMISETA CH OFF",
+        "CAMISETA PRETA SELEÇÃO 2002"
       ],
       "moletom": [
-        "MOLETOM AZUL MARINHO"
+        "MOLETOM PANTERA - ASFALTO",
+        "SUÉTER FLEECE BUSSFLY - VERDE ÁGUA",
+        "MOLETOM PANTERA COR DE ROSA",
+        "MOLETOM ONÇA - MOCHA"
+      ],
+      "shorts": [
+        "CUECA NEYMAR PRETO",
+        "JORTS MOLETOM - PRETO COM AZUL",
+        "JORTS MOLETOM - AZUL"
+      ],
+      "top": [
+        "REGATA SEM RISCO SEM HISTÓRIA PRETA",
+        "REGATA SEM RISCO SEM HISTÓRIA OFF",
+        "REGATA BUSSFLY STRASS FEMININA - ROSA",
+        "REGATA OFF"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "carnan": {
     "garments": [
@@ -527,100 +670,151 @@
       "top",
       "vestido"
     ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "bermuda",
+      "blazer",
+      "bolsa",
+      "bone",
+      "cachecol",
+      "calca",
+      "camisa",
+      "camiseta",
+      "chapeu",
+      "chaveiro",
+      "cinto",
+      "cropped",
+      "cueca",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "meia",
+      "moletom",
+      "polo",
+      "regata",
+      "saia",
+      "shorts",
+      "top",
+      "tote",
+      "tricot",
+      "vestido"
+    ],
     "samples": {
-      "bolsa": [
-        "Apoteose Bag - Black",
-        "Concave Leather Bag - Brown",
-        "Concave Leather Bag - Black"
-      ],
       "acessorio": [
-        "Tie Shirt",
-        "Carnan x Asics Tie Dye Half Zip",
-        "Classic Belt 30mm - Brown"
+        "Copan Pinstripe Scarf - Beige",
+        "Copan Pinstripe Scarf - Red",
+        "Classic Belt 30mm - Brown",
+        "Classic Belt 30mm - Black"
       ],
-      "camiseta": [
-        "Tie Shirt",
-        "Timeless T-Shirt - Off",
-        "Maturity T-Shirt - Washed Black"
-      ],
-      "top": [
-        "Tie Shirt",
-        "Timeless T-Shirt - Off",
-        "Lacing Smock Top"
-      ],
-      "calca": [
-        "String Tailored Pants",
-        "Triple Stitch Pants",
-        "Light Blue Denim Pants"
-      ],
-      "vestido": [
-        "Wavy Dress - Off",
-        "Wavy Dress - Black",
-        "Sketches Slip Dress"
+      "bolsa": [
+        "Concave Leather Bag - Brown",
+        "Concave Leather Bag - Black",
+        "Suede Tote Bag",
+        "Messenger Leather Bag"
       ],
       "bone": [
         "Fine Sketch Hat - Pink",
         "Arabesque Hat",
-        "Fine Sketch Hat - Black"
+        "Fine Sketch Hat - Black",
+        "Striped Five-Pannel"
       ],
-      "shorts": [
-        "Offset Twill Shorts",
-        "Plaid Volley Shorts",
-        "Panel Boardshort"
+      "calca": [
+        "String Tailored Pants",
+        "Triple Stitch Pants",
+        "Light Blue Denim Pants",
+        "Distressed Denim Pants"
+      ],
+      "camiseta": [
+        "Tie Shirt",
+        "Timeless T-Shirt - Off",
+        "Maturity T-Shirt - Washed Black",
+        "Fine Sketch T-Shirt - Washed Blue"
       ],
       "jaqueta": [
         "Collarless Textured Jacket",
         "Light Cotton Jacket",
-        "Double Layer Blazer"
+        "Double Layer Blazer",
+        "Standard Twill Jacket - Navy"
       ],
       "moletom": [
         "Standard Hoodie - Black",
         "Standard Sweatshirt - Black",
-        "Signature Crewneck - Red"
+        "Standard Sweater - Riviera",
+        "Fleece Plaid Jacket"
       ],
       "saia": [
         "Cathedral Skirt"
+      ],
+      "shorts": [
+        "Offset Twill Shorts",
+        "Plaid Volley Shorts",
+        "Panel Boardshort",
+        "Piping Shorts"
+      ],
+      "top": [
+        "Lacing Smock Top",
+        "Textured Tank",
+        "Asymmetrical Tank",
+        "Alvorada Tank"
+      ],
+      "vestido": [
+        "Wavy Dress - Off",
+        "Wavy Dress - Black",
+        "Sketches Slip Dress",
+        "Memorial Dress"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "cetti": {
     "garments": [
       "calca",
       "camiseta",
       "jaqueta",
-      "saia",
+      "top"
+    ],
+    "pieces": [
+      "calca",
+      "camisa",
+      "camiseta",
+      "colete",
+      "jaqueta",
+      "polo",
+      "regata",
       "top"
     ],
     "samples": {
-      "top": [
-        "Regata Canelada “Brasão“ Preta",
-        "Regata Canelada ”Brasão“ Off",
-        "Regata Canelada “Brasão“ Preta"
-      ],
-      "jaqueta": [
-        "Jaqueta “Oiticica” Preto/Off",
-        "Jaqueta “Oiticica” Preto/Off",
-        "Jaqueta “Yara”"
-      ],
       "calca": [
         "Calça “Tim”",
-        "Calça “Yara”",
-        "Calça “Tim”"
+        "Calça “Yara”"
       ],
       "camiseta": [
-        "Camiseta Henley ”Logo” Preta",
-        "Camiseta Henley “Logo” Cinza",
-        "Polo “Nostra”"
+        "Camiseta “Fábula”",
+        "Camiseta “Astrum”",
+        "Camiseta “Assinatura”",
+        "Camiseta “F.A.S.D.C Desgastada”"
       ],
-      "saia": [
-        "Saia “Artemisia”",
-        "Saia “Artemisia”"
+      "jaqueta": [
+        "Colete “Artemisia”",
+        "Jaqueta “Yara”",
+        "Jaqueta “Oiticica” Preto/Off"
+      ],
+      "top": [
+        "Regata Canelada ”Brasão“ Off",
+        "Regata Canelada “Brasão“ Preta"
       ]
-    }
+    },
+    "verified_source": "woocommerce_json"
   },
   "cie": {
     "garments": [
       "acessorio",
+      "jaqueta"
+    ],
+    "pieces": [
+      "acessorio",
+      "cinto",
       "jaqueta"
     ],
     "samples": {
@@ -630,10 +824,15 @@
       "jaqueta": [
         "Field Jacket"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "ciena": {
     "garments": [
+      "camiseta",
+      "jaqueta"
+    ],
+    "pieces": [
       "camiseta",
       "jaqueta"
     ],
@@ -644,7 +843,8 @@
       "jaqueta": [
         "Jaqueta ExP Branca"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "cipher": {
     "garments": [
@@ -656,89 +856,185 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "babylook",
+      "baggy",
+      "bermuda",
+      "bone",
+      "calca",
+      "camiseta",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "regata",
+      "shorts",
+      "top"
+    ],
     "samples": {
-      "top": [
-        "CIPHER BLACK TANK TOP",
-        "CIPHER4GIRLS OFF-WHITE TANK TOP",
-        "CIPHER4GIRLS GREY TANK TOP"
-      ],
-      "calca": [
-        "CIPHER JEANS BLACK CRYSTAL PANTS",
-        "CIPHER GREEN CAMO PANTS",
-        "CIPHER \"CAMO\" SMOKE GREY BAGGY PANTS"
-      ],
       "bone": [
         "CIPHER CAMO CAP",
         "CIPHER BLUE CAP",
-        "CIPHER BLACK CAP"
+        "CIPHER BLACK CAP",
+        "CIPHER BROWN CAP"
       ],
-      "shorts": [
-        "CIPHER GREEN CAMO BERMUDA",
-        "CIPHER CAMO BERMUDA",
-        "CIPHER BLACK BERMUDA"
+      "calca": [
+        "CIPHER GREEN CAMO PANTS",
+        "CIPHER \"CAMO\" SMOKE GREY BAGGY PANTS",
+        "CIPHER \"SHADOW\" OFF-WHITE PANTS",
+        "CIPHER \"SHADOW\" NAVY BLUE PANTS"
       ],
       "camiseta": [
         "CIPHER \"AMBICIOSO\" BLACK TEE",
         "CIPHER \"AMBICIOSO\" OFF-WHITE TEE",
-        "CIPHER \"SPREADING\" BLACK TEE"
+        "CIPHER \"SPREADING\" BLACK TEE",
+        "CIPHER \"SPREADING\" OFF-WHITE TEE"
+      ],
+      "jaqueta": [
+        "CIPHER JEANS BLACK CRYSTAL JACKET"
       ],
       "moletom": [
         "CIPHER \"FLAG\" GREY HOODIE",
         "CIPHER \"EXTINCTION\" GREY HOODIE",
-        "CIPHER \"EXTINCTION\" BLACK HOODIE"
+        "CIPHER \"EXTINCTION\" BLACK HOODIE",
+        "CIPHER \"FLAG\" BLACK HOODIE"
       ],
-      "jaqueta": [
-        "CIPHER JEANS BLACK CRYSTAL JACKET"
+      "shorts": [
+        "CIPHER GREEN CAMO BERMUDA",
+        "CIPHER CAMO BERMUDA",
+        "CIPHER BLACK BERMUDA",
+        "CIPHER GREY BERMUDA"
+      ],
+      "top": [
+        "CIPHER4GIRLS OFF-WHITE TANK TOP",
+        "CIPHER4GIRLS GREY TANK TOP",
+        "CIPHER4GIRLS BLACK TANK TOP",
+        "CIPHER OFF-WHITE TANK TOP"
       ]
-    }
-  },
-  "clemente": {
-    "garments": [
-      "acessorio"
-    ],
-    "samples": {}
+    },
+    "verified_source": "shopify_json"
   },
   "core": {
     "garments": [
       "camiseta"
     ],
+    "pieces": [
+      "camiseta"
+    ],
     "samples": {
       "camiseta": [
-        "BOXY TEE - CORE OC BLACK",
         "BOXY TEE - CORE OC BLACK"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
+  },
+  "cruel": {
+    "garments": [
+      "acessorio",
+      "jaqueta",
+      "shorts"
+    ],
+    "pieces": [
+      "acessorio",
+      "blazer",
+      "jaqueta",
+      "pulseira",
+      "shorts"
+    ],
+    "samples": {
+      "acessorio": [
+        "Striped Leather Bracelet Off White"
+      ],
+      "jaqueta": [
+        "CRLTY X UKIO Hog Leather Blazer"
+      ],
+      "shorts": [
+        "CRLTY X UKIO Charcoal Distressed Shorts"
+      ]
+    },
+    "verified_source": "html_cards_retry"
   },
   "delafoe": {
     "garments": [
+      "acessorio",
+      "calca",
+      "camiseta",
       "jaqueta"
     ],
+    "pieces": [
+      "acessorio",
+      "baggy",
+      "calca",
+      "camiseta",
+      "cinto",
+      "jaqueta",
+      "jeans"
+    ],
     "samples": {
+      "acessorio": [
+        "Cobalt Blue Belt",
+        "Siena Belt"
+      ],
+      "calca": [
+        "Indigo No.14 Loose Bootcut Raw Denim",
+        "Grey Residue Baggy x Wide Leg",
+        "Blackout Baggy x Wide Leg Raw Denim",
+        "Carbon Black Loose Bootcut Raw Denim"
+      ],
+      "camiseta": [
+        "Twin Panthers Tee",
+        "Exile Foe 01 Tee",
+        "Glacier Blue Essential Tee",
+        "Blue Ignition Tee"
+      ],
       "jaqueta": [
-        "Night Shift Jacket"
+        "Ruin Denim Jacket"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "desgosto": {
     "garments": [
       "acessorio",
       "bone",
       "camiseta",
-      "jaqueta",
-      "moletom"
+      "moletom",
+      "saia"
+    ],
+    "pieces": [
+      "acessorio",
+      "bone",
+      "camiseta",
+      "meia",
+      "moletom",
+      "saia"
     ],
     "samples": {
       "acessorio": [
-        "MEIA ART AZUL"
+        "MEIA DESGOSTO X AUTOPS PRETA",
+        "MEIA DESGOSTO X AUTOPS BRANCA"
       ],
-      "jaqueta": [
-        "JAQUETA BRASIL"
+      "bone": [
+        "BONÉ DESGOSTO X AUTOPS",
+        "BONÉ LOONEY TUNES™"
+      ],
+      "camiseta": [
+        "CAMISETA MANGA LONGA DESGOSTO X AUTOPS",
+        "CAMISETA REGULAR ONDE ESTÁ O DOLLY?",
+        "CAMISETA REGULAR LETREIROS",
+        "CAMISETA OVERSIZED ACME PRETA"
+      ],
+      "moletom": [
+        "MOLETOM DESGOSTO X AUTOPS"
+      ],
+      "saia": [
+        "SAIA MIDI PIU-PIU"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "desprezo": {
     "garments": [
-      "bolsa",
       "bone",
       "calca",
       "camiseta",
@@ -746,39 +1042,50 @@
       "moletom",
       "top"
     ],
+    "pieces": [
+      "bone",
+      "calca",
+      "camisa",
+      "camiseta",
+      "cardigan",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "polo",
+      "regata",
+      "top"
+    ],
     "samples": {
-      "camiseta": [
-        "Desprezo Oversized Tee",
-        "HATE MACHINE LONGSLEEVE",
-        "VIRTUAL LIFE VINTAGE TEE"
-      ],
-      "calca": [
-        "P.U.N.K. Tracksuit Pants (regular R$ 779,90)",
-        "KULTURE BOOTCUT JEANS",
-        "P.U.N.K TRACKSUIT PANTS"
-      ],
-      "moletom": [
-        "DR3AM CREWNECK",
-        "ESSENTIAL STONED CREWNECK",
-        "ANTI POLO SOCIETY THERMAL HOODIE"
-      ],
       "bone": [
         "KULTURAL PIRACY CAP",
         "P.U.N.K CAP",
         "ANTI POLO SOCIETY CAP"
       ],
-      "top": [
-        "DES PREZO TANK TOP"
+      "calca": [
+        "KULTURE BOOTCUT JEANS",
+        "P.U.N.K TRACKSUIT PANTS",
+        "‘96 TAILORED PANTS",
+        "WORN OUT BLACK PANTS"
+      ],
+      "camiseta": [
+        "HATE MACHINE LONGSLEEVE",
+        "P.U.N.K WORLD TOUR VINTAGE TEE",
+        "MECHANIC RAVER TEE",
+        "PUNK VINTAGE TEE"
       ],
       "jaqueta": [
-        "DES.P SEKURIT LAB BOMBER",
         "ESSENTIAL GRANDPA CARDIGAN",
         "P.U.N.K TRACKSUIT JACKET"
       ],
-      "bolsa": [
-        "UGLY KIDS. DEAD DREAMS. LEATHER TOTE BAG"
+      "moletom": [
+        "DR3AM CREWNECK",
+        "ESSENTIAL STONED CREWNECK"
+      ],
+      "top": [
+        "DES PREZO TANK TOP"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "diptaller": {
     "garments": [
@@ -787,58 +1094,161 @@
       "calca",
       "camiseta",
       "jaqueta",
-      "moletom",
+      "shorts"
+    ],
+    "pieces": [
+      "baggy",
+      "bermuda",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "jeans",
+      "jorts",
       "shorts"
     ],
     "samples": {
-      "camiseta": [
-        "Camiseta boxy FORMA (branca)"
+      "bolsa": [
+        "Messenger Bag DIP TALLER"
+      ],
+      "bone": [
+        "BONÉ PILLBOX \"CARdipÊ\" LÃ BRANCA"
       ],
       "calca": [
+        "Calça nylon COLUNA (branca)",
+        "Calça nylon COLUNA (preta)",
+        "Calça ÂMBAR MARROM",
         "Calça baggy ÂMBAR DENIM"
+      ],
+      "camiseta": [
+        "Camiseta raglan ÂMBAR",
+        "Camiseta VCCNSG (azul)"
+      ],
+      "jaqueta": [
+        "Jaqueta BIERAL 2 (verde)"
+      ],
+      "shorts": [
+        "Bermuda brim PÓRTICO",
+        "Bermuda PIED POULE",
+        "Jorts baggy Âmbar"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "dirty": {
     "garments": [
       "acessorio",
       "camiseta"
     ],
-    "samples": {}
+    "pieces": [
+      "acessorio",
+      "camiseta",
+      "luva"
+    ],
+    "samples": {
+      "acessorio": [
+        "RE003 (LUVA DUPLA i)"
+      ],
+      "camiseta": [
+        "BR004 (CAMISETA DUPLA I)"
+      ]
+    },
+    "verified_source": "woocommerce_json"
   },
   "dismorfia": {
     "garments": [
       "camiseta"
     ],
+    "pieces": [
+      "babylook",
+      "camiseta",
+      "top"
+    ],
     "samples": {
       "camiseta": [
         "Baby Tee Erotic Underground"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "dod-alfaiataria": {
     "garments": [
+      "acessorio",
       "bone",
       "calca",
       "camiseta",
-      "jaqueta",
+      "shorts",
+      "top"
+    ],
+    "pieces": [
+      "acessorio",
+      "bandana",
+      "bone",
+      "calca",
+      "camisa",
+      "camiseta",
+      "chapeu",
+      "regata",
       "shorts",
       "top"
     ],
     "samples": {
-      "bone": [
-        "CLASSIC HAT"
+      "acessorio": [
+        "LENÇO DOD GALLERY DG"
       ],
-      "jaqueta": [
-        "JAQUETA SOUL TENCEL™️"
+      "bone": [
+        "CLASSIC HAT",
+        "CLASSIC HAT THE GLENLIVET"
+      ],
+      "calca": [
+        "CALÇA CLASSIC"
+      ],
+      "camiseta": [
+        "CAMISA MIT THE GLENLIVET",
+        "CAMISETA DOD GALLERY"
+      ],
+      "shorts": [
+        "CLASSIC SHORTS"
+      ],
+      "top": [
+        "REGATA SAM"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
-  "dope": {
+  "doth": {
     "garments": [
-      "camiseta"
+      "bone",
+      "calca",
+      "shorts"
     ],
-    "samples": {}
+    "pieces": [
+      "bermuda",
+      "bone",
+      "calca",
+      "jeans",
+      "shorts"
+    ],
+    "samples": {
+      "bone": [
+        "BLOCK CAP camuflado",
+        "BLOCK CAP xadrez",
+        "BLOCK CAP oncinha marrom",
+        "BLOCK CAP oncinha p&b"
+      ],
+      "calca": [
+        "White Pants",
+        "Denim Pants"
+      ],
+      "shorts": [
+        "BERMUDA > CAMISA",
+        "BERMUDA > CAMISA RENDA",
+        "JARDINEIRA/BERMUDA > CAMISA",
+        "BERMUDA > VESTIDO"
+      ]
+    },
+    "verified_source": "html_cards_retry"
   },
   "down": {
     "garments": [
@@ -853,54 +1263,72 @@
       "shorts",
       "vestido"
     ],
+    "pieces": [
+      "acessorio",
+      "baggy",
+      "blazer",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "cinto",
+      "gravata",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "saia",
+      "shorts",
+      "vestido"
+    ],
     "samples": {
-      "jaqueta": [
-        "BLAZER LUXURY GARMENT JACQUARD.DJ1",
-        "blazer luxury garment jacquard dj1",
-        "blazer luxury garment jacquard dj2"
-      ],
       "acessorio": [
         "nhoque belt arabescos special edition",
         "nhoque belt silver snake special edition",
         "tie jacquard dj1 special edition"
+      ],
+      "bolsa": [
+        "bag pourmour ii jacquard dj3 cxkrr",
+        "nhoque bag jacquard dj4 1v8hi"
+      ],
+      "bone": [
+        "sport jacquard 13 cap special edition"
       ],
       "calca": [
         "baggy jeans luxury garment jacquard 11 special edition",
         "washed baggy jeans jacquard dj1 special edition",
         "tailored pants luxury garment jacquard dj1"
       ],
-      "bone": [
-        "sport jacquard 13 cap special edition",
-        "boxy tee bone love off white jacquard 1wkaq",
-        "boxy tee bone love black jacquard 28qg3"
-      ],
       "camiseta": [
+        "boxy tee bone love off white jacquard 1wkaq",
+        "boxy tee bone love black jacquard 28qg3",
         "boxy t shirt down x lepre jacquard 22 black special edition",
-        "boxy t shirt down x lepre jacquard 22 off white special edition",
-        "t shirt luxury garment jacquard dj1"
+        "boxy t shirt down x lepre jacquard 22 off white special edition"
       ],
-      "shorts": [
-        "swimming shorts down x lepre versalhes palace",
-        "denim shorts queimaduras jacquard 34 luxury garment",
-        "xvi swimming shorts black 9ijzx"
+      "jaqueta": [
+        "BLAZER LUXURY GARMENT JACQUARD.DJ1",
+        "blazer luxury garment jacquard dj1",
+        "blazer luxury garment jacquard dj2"
       ],
       "moletom": [
         "hoodie her moon off white jacquard 1xlja",
         "hoodie her moon black jacquard 1cbq1",
         "raglan hoodie nhoque off white jacquard 62 1s8s4"
       ],
-      "vestido": [
-        "consonant dress jacquard 48 1bcwx",
-        "consonant dress jacquard dj3 special edition dwknx"
-      ],
       "saia": [
         "brunel skirt pqudh"
       ],
-      "bolsa": [
-        "bag pourmour ii jacquard dj3 cxkrr",
-        "nhoque bag jacquard dj4 1v8hi"
+      "shorts": [
+        "swimming shorts down x lepre versalhes palace",
+        "denim shorts queimaduras jacquard 34 luxury garment",
+        "xvi swimming shorts black 9ijzx"
+      ],
+      "vestido": [
+        "consonant dress jacquard 48 1bcwx",
+        "consonant dress jacquard dj3 special edition dwknx"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "duck": {
     "garments": [
@@ -909,128 +1337,164 @@
       "moletom",
       "top"
     ],
+    "pieces": [
+      "calca",
+      "camiseta",
+      "moletom",
+      "regata",
+      "top"
+    ],
     "samples": {
       "calca": [
-        "Calça flared \"julgamentos\"",
-        "Calça flared &quot;julgamentos&quot;"
+        "Calça flared \"julgamentos\""
       ],
       "camiseta": [
-        "Longsleeve destroly &quot;cicatrizes&quot;",
+        "Longsleeve destroly \"cicatrizes\"",
         "Kit compre 1 longsleeve leve 1 camiseta",
-        "Kit compre 1 moletom com moicano leve 1 camiseta"
+        "Longsleeve \"angústia\"",
+        "Camiseta \"curativos\""
       ],
       "moletom": [
         "Kit compre 1 moletom com moicano leve 1 camiseta",
         "Kit compre 1 moletom careca leve 1 camiseta",
-        "Kit compre 1 moletom leve 1 camiseta"
+        "Kit compre 1 moletom leve 1 camiseta",
+        "Moletom c/ pelo \"renascimento\""
       ],
       "top": [
-        "Regata &quot;curativos&quot;"
+        "Regata \"curativos\""
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "dust": {
     "garments": [
-      "acessorio",
       "bolsa",
       "bone",
       "calca",
       "camiseta",
       "jaqueta",
       "moletom",
-      "shorts",
-      "top"
+      "shorts"
+    ],
+    "pieces": [
+      "baggy",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "shorts"
     ],
     "samples": {
       "bolsa": [
-        "Tote Bag Signature (Pix / R$ 299,90 cheio)",
-        "large bag nomad cinza",
-        "hip bag elipse preta"
-      ],
-      "jaqueta": [
-        "Jaqueta Coach Smart Casual Azul",
-        "jaquetas",
-        "jaqueta coach smart casual"
-      ],
-      "camiseta": [
-        "camiseta boxy 70s club preta",
-        "camiseta over party bullshit marrom",
-        "camiseta boxy college"
+        "Large Bag Nomad Chumbo",
+        "Hip Bag Elipse Preta",
+        "Large Bag Nomad Preta"
       ],
       "bone": [
-        "bone dad hat london preto",
-        "bone 5 panel performance airtech marrom",
-        "bone trucker epi preto"
+        "Boné 5-Panel Performance AirTech Preto",
+        "Boné Trucker Performance Stone Chumbo",
+        "Boné 5-Panel Performance Signature Preto",
+        "Boné 5-Panel Performance AirTech Bordô"
       ],
       "calca": [
-        "calca wide jeans rock",
-        "calca daily jeans regular",
-        "calca flare jeans 70s preta"
+        "Calça Daily Jeans Regular Blue",
+        "Calça Flare Jeans 70’s Dusty Brown",
+        "Calça Wide Jeans Dark",
+        "Calça Baggy Jeans Dark"
       ],
-      "shorts": [
-        "dad shorts jeans preto",
-        "jorts wide jeans preto",
-        "shorts street preto"
+      "camiseta": [
+        "Camiseta Oriente Azul",
+        "Camiseta Signature Off White",
+        "Camiseta Better World Verde",
+        "Camiseta Oriente Preta"
+      ],
+      "jaqueta": [
+        "Jaqueta Coach Smart Casual Preta",
+        "Jaqueta Grandpa Soft Touch Preta",
+        "Jaqueta Coach Smart Casual Azul",
+        "Jaqueta Grandpa Soft Touch Marrom"
       ],
       "moletom": [
-        "moletom lab double zip body",
-        "moletom shadow hidden body",
-        "calca moletom latitude hidden body"
+        "Moletom Signature Preto",
+        "Moletom Italic Preto",
+        "Moletom Originals Marrom",
+        "Moletom Elipse Navy"
       ],
-      "top": [
-        "regata monaco off white"
-      ],
-      "acessorio": [
-        "cinto daily strap marrom"
+      "shorts": [
+        "Shorts Cotelê Marrom",
+        "Dad Shorts Jeans Blue",
+        "Shorts Cotelê Cáqui",
+        "Shorts Cotelê Preto"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "dyingbrains": {
     "garments": [
       "moletom"
     ],
+    "pieces": [
+      "hoodie",
+      "moletom"
+    ],
     "samples": {
       "moletom": [
+        "\"EXTASE\" HOODIE WHT (DESTROYED)",
         "\"EXTASE\" HOODIE BLACK (DESTROYED)"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "each": {
     "garments": [
       "acessorio",
       "calca",
       "camiseta",
-      "jaqueta",
       "shorts"
     ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "baggy",
+      "bermuda",
+      "calca",
+      "camiseta",
+      "cinto",
+      "jorts",
+      "shorts",
+      "top"
+    ],
     "samples": {
-      "camiseta": [
-        "Baby Tee ESSENCE — Off White",
-        "Camiseta each cromo black",
-        "Camiseta cromo off white"
-      ],
-      "jaqueta": [
-        "Jaqueta Flannel Black"
+      "acessorio": [
+        "Cinto each cromo red"
       ],
       "calca": [
         "Baggy pants capuccino",
         "Baggy pants all black",
-        "baggy pants marinho"
+        "baggy pants marinho",
+        "Baggy pants off white"
+      ],
+      "camiseta": [
+        "Camiseta each cromo black",
+        "Camiseta cromo off white",
+        "Camiseta baby cromo",
+        "Camiseta each one preta"
       ],
       "shorts": [
         "Bermuda black yellow",
         "Bermuda black contraste",
-        "Bermuda Carpenter Black"
-      ],
-      "acessorio": [
-        "Cinto each cromo red"
+        "Bermuda Carpenter Black",
+        "Bermuda Jorts Line Black"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "egho": {
     "garments": [
       "acessorio",
-      "bolsa",
       "bone",
       "calca",
       "calcado",
@@ -1039,46 +1503,63 @@
       "moletom",
       "shorts"
     ],
+    "pieces": [
+      "acessorio",
+      "blazer",
+      "bone",
+      "bota",
+      "calca",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "cinto",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "shorts",
+      "touca"
+    ],
     "samples": {
-      "camiseta": [
-        "POST VIVA BAND REGULAR TEE - CHARCOAL",
-        "INDUSTRY REGULAR TEE GRAY",
-        "GRID POLO x WSG"
+      "acessorio": [
+        "SIGNATURE BELT - RED x WSG"
       ],
       "bone": [
-        "BANDITO GOATSKIN JACKET - BONE (pre-order)",
         "SNAPBACK SUNNY CAP x WSG",
-        "HUNTER CAP ARMY PATCH x WSG"
+        "HUNTER CAP ARMY PATCH x WSG",
+        "SIGNATURE BELT - BONE x WSG",
+        "HUNTER CAP SIGNATURE BLUE x WSG"
       ],
-      "jaqueta": [
-        "BANDITO GOATSKIN JACKET - BONE (pre-order)",
-        "MIDNIGHT LEATHER BLAZER x WSG",
-        "BANDITO LEATHER JACKET - BLOOD (pre-order)"
+      "calca": [
+        "RED PANTS x WSG",
+        "WORK FLARE DENIM x WSG",
+        "BOOTCUT DENIM PATCH STITCH"
       ],
       "calcado": [
         "GUERRILLA BOOT - AGED BLACK"
+      ],
+      "camiseta": [
+        "SIGNATURE REGULAR TEE x WSG",
+        "RED EMBLEM REGULAR TEE x WSG",
+        "SKELETON REGULAR TEE x WSG",
+        "JAZZ NIGHT TEE - OW"
+      ],
+      "jaqueta": [
+        "MIDNIGHT LEATHER BLAZER x WSG",
+        "BANDITO LEATHER JACKET - BLOOD (pre-order)",
+        "BANDITO LEATHER JACKET - BLACK (pre-order)",
+        "RED WORK JACKET x WSG"
+      ],
+      "moletom": [
+        "FAITH ZIP HOODIE - PURPLE"
       ],
       "shorts": [
         "BOARD SHORTS - VULTURE CAMO",
         "ENDLESS SUMMER LINEN SHORTS x WSG",
         "GRID SHORTS x WSG"
-      ],
-      "acessorio": [
-        "SIGNATURE BELT - RED x WSG",
-        "SIGNATURE BELT - BONE x WSG"
-      ],
-      "calca": [
-        "RED PANTS x WSG",
-        "BONE PANTS x WSG",
-        "WORK FLARE DENIM x WSG"
-      ],
-      "moletom": [
-        "FAITH ZIP HOODIE - PURPLE"
-      ],
-      "bolsa": [
-        "L'OBSCUR LEATHER BAG - TOBACCO"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "elo": {
     "garments": [
@@ -1093,75 +1574,134 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "baggy",
+      "bandana",
+      "blusa",
+      "bolsa",
+      "bone",
+      "calca",
+      "camisa",
+      "camiseta",
+      "chaveiro",
+      "colar",
+      "colete",
+      "cropped",
+      "jaqueta",
+      "jeans",
+      "jorts",
+      "moletom",
+      "pulseira",
+      "regata",
+      "saia",
+      "shorts",
+      "top",
+      "tote",
+      "touca",
+      "tricot"
+    ],
     "samples": {
-      "camiseta": [
-        "CAMISETA OVERSIZED “DUST”",
-        "CAMISETA REGULAR \"ARCHIVE\"",
-        "CAMISETA REGULAR \"MOSH-PIT\""
-      ],
-      "jaqueta": [
-        "JAQUETA DE COURO \"PIXEL\"",
-        "\"PUFFER\" RING",
-        "JAQUETA \"BOOMERANG\""
-      ],
       "acessorio": [
         "CHAVEIRO \"BOOMRAP\"",
-        "\"PUFFER\" RING",
-        "MANTIS \"RING\""
-      ],
-      "top": [
-        "REGATA \"BOOM\"",
-        "REGATA \"RIDER\"",
-        "REGATA REGULAR  \"FERRUGEM\""
-      ],
-      "bone": [
-        "DAD HAT DESTROYED \"12.12\"",
-        "BONÉ TRUCKER \"DOUBLE CHAIN\"",
-        "TOUCA TRICOT \"VENUS\""
+        "LENÇO \"BOOMRAP\"",
+        "CHAVEIRO \"LEATHER\"",
+        "BRACELETE \"PAIN\""
       ],
       "bolsa": [
         "TOTE BAG \"BOOMRAP\"",
         "BOLSA \"YUMI\"",
-        "BOLSA \"YUMI\""
+        "SHOULDER BAG  \"URA\""
       ],
-      "shorts": [
-        "JORTS CAMURÇA \"POCKET\"",
-        "SAIA JEANS \"OZZY\"",
-        "JORTS JEANS \"OZZY\""
+      "bone": [
+        "DAD HAT DESTROYED \"12.12\"",
+        "BONÉ TRUCKER \"DOUBLE CHAIN\"",
+        "TOUCA TRICOT \"VENUS\"",
+        "DAD HAT DESTROYED  \"HARLEY\""
       ],
       "calca": [
-        "SAIA JEANS \"OZZY\"",
-        "JORTS JEANS \"OZZY\"",
-        "CALÇA JEANS BAGGY \"FADE\""
+        "CALÇA JEANS BAGGY \"FADE\"",
+        "CALÇA SARJA \"OVERLAP\"",
+        "CALÇA MOLETOM  \"CATHOLIC\""
+      ],
+      "camiseta": [
+        "CAMISETA REGULAR \"ARCHIVE\"",
+        "CAMISETA REGULAR \"MOSH-PIT\"",
+        "CAMISETA REGULAR \"FILTER\"",
+        "LONGSLEEVE \"HENLEY CORPORATION\""
+      ],
+      "jaqueta": [
+        "JAQUETA \"BOOMERANG\"",
+        "JAQUETA DE COURO \"PIXEL\"",
+        "COLETE PUFF “CLOUD”"
+      ],
+      "moletom": [
+        "MOLETOM WAFFLE \"TERÇO\"",
+        "SWEATER GOLF \"YOKE\""
       ],
       "saia": [
         "SAIA JEANS \"OZZY\""
       ],
-      "moletom": [
-        "MOLETOM WAFFLE \"TERÇO\"",
-        "CALÇA MOLETOM  \"CATHOLIC\"",
-        "BLUSA MOLETOM  \"CATHOLIC\""
+      "shorts": [
+        "JORTS CAMURÇA \"POCKET\"",
+        "JORTS JEANS \"OZZY\"",
+        "SHORT SARJA \"SURPLUS STENCIL\"",
+        "SHORT \"CAMPUS"
+      ],
+      "top": [
+        "REGATA \"BOOM\"",
+        "REGATA \"RIDER\"",
+        "REGATA REGULAR  \"FERRUGEM\"",
+        "CROPPED \"3DOT\""
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "eto": {
     "garments": [
       "calca",
       "camiseta",
-      "moletom"
+      "moletom",
+      "shorts"
+    ],
+    "pieces": [
+      "calca",
+      "camiseta",
+      "hoodie",
+      "moletom",
+      "shorts"
     ],
     "samples": {
-      "camiseta": [
-        "Perfect Tee Black"
-      ],
       "calca": [
-        "Calça Tailored ‘Mescla’"
+        "Calça 1.0 Reworked ‘Black’",
+        "Calça 1.0 Reworked ‘Mescla’",
+        "Calça Fusion \"Black\""
+      ],
+      "camiseta": [
+        "Waffle Sliced Longsleeve “Off White”",
+        "Waffle Sliced Longsleeve “Black”"
+      ],
+      "moletom": [
+        "Canguru hoodie \"Mescla”",
+        "Canguru hoodie \"Black\"",
+        "Zip Hoodie Fusion \"Black\""
+      ],
+      "shorts": [
+        "Shorts Fusion \"Black\""
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "exodus": {
     "garments": [
       "camiseta",
+      "moletom"
+    ],
+    "pieces": [
+      "camisa",
+      "camiseta",
+      "jersey",
       "moletom"
     ],
     "samples": {
@@ -1171,124 +1711,110 @@
       "moletom": [
         "Moletom \"Rhyzome\" (EXO:DUS + AUN)"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "fantasiaceleste": {
     "garments": [
       "acessorio"
     ],
+    "pieces": [
+      "acessorio",
+      "colar"
+    ],
     "samples": {
       "acessorio": [
         "Colar Silver Heart"
       ]
-    }
-  },
-  "fantasma": {
-    "garments": [
-      "camiseta",
-      "jaqueta"
-    ],
-    "samples": {}
+    },
+    "verified_source": "reclassified_samples"
   },
   "femzor": {
     "garments": [
       "bone",
-      "calca",
       "camiseta",
-      "jaqueta",
-      "moletom",
+      "shorts"
+    ],
+    "pieces": [
+      "balaclava",
+      "bone",
+      "camisa",
+      "camiseta",
+      "jorts",
+      "polo",
       "shorts",
-      "top",
-      "vestido"
+      "touca"
     ],
     "samples": {
       "bone": [
-        "gorro 4 eyes",
-        "bone crybaby",
-        "bone spider"
+        "GORRO DEATH x FUG",
+        "GORRO MR. SIPPER x FUG",
+        "GORRO PINK CAMO",
+        "GORRO TARTAN"
       ],
       "camiseta": [
-        "polo monstruosa",
-        "camisa homework",
-        "polo manga longa monstruosa"
-      ],
-      "jaqueta": [
-        "sueter kitty",
-        "sueter homework",
-        "sueter ruptura 5w1x3"
-      ],
-      "moletom": [
-        "moletom dalmata",
-        "moletom roblox",
-        "moletom poodle"
-      ],
-      "calca": [
-        "calca chucks",
-        "calca i 3 music",
-        "calca death"
-      ],
-      "vestido": [
-        "vestido troll",
-        "vestido death",
-        "vestido monstruoso"
-      ],
-      "top": [
-        "regata alien",
-        "regata vape",
-        "regata mustache"
+        "POLO CHE"
       ],
       "shorts": [
-        "bermuda babies",
-        "jorts fantasma 1jkdx",
-        "jorts chiclete ghsr3"
+        "JORTS CHICLETE",
+        "JORTS FANTASMA"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "fly": {
     "garments": [
       "bone",
-      "calca",
       "camiseta",
       "shorts"
+    ],
+    "pieces": [
+      "bone",
+      "camisa",
+      "camiseta",
+      "jorts",
+      "polo",
+      "shorts",
+      "touca"
     ],
     "samples": {
       "bone": [
         "TOUCA SPORT CINZA",
-        "cap fly bege v2 h9pv2",
-        "cap fly bege v2 h9pv2"
-      ],
-      "calca": [
-        "CALÇA DOUBLE WAIST",
-        "calca double waist 5kxjj",
-        "calca double waist 5kxjj"
+        "CAP TRUCKER \"FLYBAY\""
       ],
       "camiseta": [
-        "polo marrocos preta pre veda",
-        "polo marrocos preta",
-        "polo marrocos preta pre veda"
+        "POLO \"FRANÇA\"",
+        "POLO \"BRASIL\" PRETA",
+        "POLO \"ARGENTINA\" PRETA",
+        "POLO \"ARGENTINA\" MARINHO"
       ],
       "shorts": [
-        "jorts mesh g76jd",
-        "jorts mesh g76jd",
-        "mesh jorts 1uym7"
+        "JORTS MESH"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "fruto": {
     "garments": [
       "camiseta"
     ],
+    "pieces": [
+      "babylook",
+      "camiseta",
+      "top"
+    ],
     "samples": {
       "camiseta": [
-        "Camiseta Legalize",
-        "Camiseta Blumenau Girls Love My Swag / Anti-War"
+        "ANTI-WAR (BABY TEE)",
+        "GARRO (baby tee)",
+        "SONHOS (baby tee)",
+        "WONDER SHOWZEN (baby tee)"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "grama": {
     "garments": [
-      "acessorio",
-      "bone",
       "calca",
       "calcado",
       "camiseta",
@@ -1299,61 +1825,86 @@
       "top",
       "vestido"
     ],
+    "pieces": [
+      "bermuda",
+      "blazer",
+      "blusa",
+      "body",
+      "bomber",
+      "calca",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "casaco",
+      "colete",
+      "corset",
+      "jaqueta",
+      "jeans",
+      "jersey",
+      "macacao",
+      "moletom",
+      "polo",
+      "saia",
+      "sapato",
+      "shorts",
+      "top",
+      "tricot",
+      "vestido"
+    ],
     "samples": {
       "calca": [
-        "Calça Disco Marrom",
-        "Calça Nalu Sarja Areia",
-        "CALÇA SUNNY LINHO LISTRAS"
-      ],
-      "vestido": [
-        "Vestido Toranja",
-        "VESTIDO SOLANGE LINHO LISTRA",
-        "VESTIDO SUNNY MELLOW"
-      ],
-      "top": [
-        "BLUSA SAFIRA ELEMENTOS OFF",
-        "BLUSA SAFIRA AZUL",
-        "BLUSA SOLANGE LINHO MARINHO"
-      ],
-      "camiseta": [
-        "CAMISETA LISTRAS SOBREPOSIÇÃO",
-        "BLUSA POLO MELLOW",
-        "CAMISA NORI ELEMENTOS OFF"
-      ],
-      "shorts": [
-        "SHORTS MELLOW MIX",
-        "SHORTS LIS MARINHO",
-        "SHORTS DENIM"
-      ],
-      "saia": [
-        "SAIA NORI LISTRAS",
-        "Saia Crepe Megan",
-        "Calça Saia Miranda"
-      ],
-      "acessorio": [
-        "CAMISETA TIE DYE",
-        "Vestido Cher Bandana",
-        "Meia Xadrez"
-      ],
-      "jaqueta": [
-        "COLETE MELINA DEEP BROWN",
-        "TRENCH COAT CETIM FLORAL",
-        "JAQUETA CORINE DENIM"
-      ],
-      "moletom": [
-        "MOLETOM OLIVIA MILITAR",
-        "Calça Moletom Corine",
-        "Moletom Corine"
+        "CALÇA SKI CORINE PRETA E BRANCA",
+        "Calça Ski Corine Oceano - PRÉ-VENDA ENVIO 18/12",
+        "CALCA SKI CORINE LARANJA E PINK",
+        "CALÇA MOLETOM CORINE PRETO E BRANCO"
       ],
       "calcado": [
         "Sapatilha Grama Listras",
         "Sapatilha Grama Xadrez"
       ],
-      "bone": [
-        "Boné Sunny Amarelo",
-        "Boné Solange Marrom"
+      "camiseta": [
+        "CAMISETA CORINE OFF WHITE E PINK",
+        "CAMISETA CORINE PRETA E BRANCA",
+        "BLUSA TÉRMICA ZÍPER CORINE BRANCO",
+        "BLUSA TÉRMICA CORINE PRETO"
+      ],
+      "jaqueta": [
+        "JAQUETA CORINE AZUL OCEANO - PRÉ-VENDA ENVIO 18/12",
+        "JAQUETA CORINE SKI LARANJA E PINK - PRÉ VENDA ENVIO 15/12",
+        "JAQUETA CORINE SKI  PRETA E BRANCA - PRÉ VENDA ENVIO 15/12",
+        "COLETE MELINA DEEP BROWN"
+      ],
+      "moletom": [
+        "MOLETOM CORINE RELEVO",
+        "MOLETOM CORINE LARANJA E PINK",
+        "MOLETOM CORINE PRETO E BRANCO",
+        "MOLETOM OLIVIA MILITAR"
+      ],
+      "saia": [
+        "SAIA NORI LISTRAS",
+        "Saia Charlote",
+        "Saia Marnie Organza",
+        "Saia Helena Estampada"
+      ],
+      "shorts": [
+        "SHORTS MELLOW MIX",
+        "SHORTS LIS MARINHO",
+        "SHORTS DENIM",
+        "SHORTS RELAXED MIÇANGAS"
+      ],
+      "top": [
+        "BODY TULE VERDE TAUPE",
+        "Corset Nori Xadrez",
+        "Top Moana Algodão Listras"
+      ],
+      "vestido": [
+        "Vestido Toranja",
+        "VESTIDO SOLANGE LINHO LISTRA",
+        "VESTIDO SUNNY MELLOW",
+        "VESTIDO SAFIRA TULE AURA"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "gurte": {
     "garments": [
@@ -1364,63 +1915,79 @@
       "moletom",
       "saia",
       "shorts",
+      "top"
+    ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "blusa",
+      "bolsa",
+      "brinco",
+      "calca",
+      "camiseta",
+      "chaveiro",
+      "colar",
+      "jeans",
+      "meia",
+      "moletom",
+      "regata",
+      "saia",
+      "shorts",
       "top",
-      "vestido"
+      "tote"
     ],
     "samples": {
       "acessorio": [
-        "CHAVEIRO PELÚCIA GURTÍ",
         "BRINCO CENTOPEIA",
-        "BRINCO SR GATO"
+        "BRINCO SR GATO",
+        "MEIA GURTE II",
+        "CHAVEIRO PELÚCIA GURTÍ"
+      ],
+      "bolsa": [
+        "TOTE ANA"
+      ],
+      "calca": [
+        "UNISSEX STRAIGHT JEANS GURTE",
+        "CALÇA CINTURA BAIXA CINZA NIQUEL"
       ],
       "camiseta": [
         "XYK BABY TEE",
         "CACHORRO REGULAR TEE - VERMELHA",
-        "CACHORRO REGULAR TEE - ROXA"
-      ],
-      "shorts": [
-        "SHORTS GURTE"
-      ],
-      "bolsa": [
-        "ANA OFF SHOULDER",
-        "TOTE ANA"
-      ],
-      "top": [
-        "REGATA LISTRADA PRETA",
-        "REGATA LISTRADA ROSA",
-        "REGATA LISTRADA AZUL"
-      ],
-      "calca": [
-        "UNISSEX STRAIGHT JEANS GURTE",
-        "MEIA CALÇA CYA",
-        "CALÇA CINTURA BAIXA CINZA NIQUEL"
+        "CACHORRO REGULAR TEE - ROXA",
+        "BLUSA DONKEYSOO ROSA"
       ],
       "moletom": [
         "MOLETOM POLO"
       ],
-      "vestido": [
-        "VESTIDO PONY",
-        "VESTIDO ASSIMÉTRICO VERDE E GRAFITE",
-        "VESTIDO ASSIMÉTRICO MARROM"
-      ],
       "saia": [
         "MINI SAIA GATO",
         "SAIA TULE"
+      ],
+      "shorts": [
+        "SHORTS GURTE"
+      ],
+      "top": [
+        "REGATA LISTRADA PRETA",
+        "REGATA LISTRADA ROSA",
+        "REGATA LISTRADA AZUL",
+        "XYK HALTER TOP"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "halfoz": {
     "garments": [
-      "bolsa",
-      "bone",
-      "camiseta",
-      "moletom"
+      "bolsa"
+    ],
+    "pieces": [
+      "bolsa"
     ],
     "samples": {
       "bolsa": [
         "Bolsa 16 Toneladas"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "halt": {
     "garments": [
@@ -1433,89 +2000,102 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "baggy",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "casaco",
+      "cinto",
+      "cueca",
+      "jaqueta",
+      "jeans",
+      "regata",
+      "shorts",
+      "top"
+    ],
     "samples": {
-      "jaqueta": [
-        "Drape Heavy Brushed Hooded Parka 600GSM — Red",
-        "Anabaptism Oversized Washed Twill Parka — Military Green",
-        "Drape Heavy Brushed Hooded Parka 600GSM — Red"
-      ],
-      "shorts": [
-        "Pine Frayed Twill Shorts — Oil Camo"
-      ],
-      "calca": [
-        "Dirge Heavy Brushed Baggy Sweatpants 600GSM — Red",
-        "Dirge Heavy Brushed Baggy Sweatpants 600GSM — Black",
-        "Pall Holster Pocket Denim Pants — Washed Black"
-      ],
-      "camiseta": [
-        "Shift Raglan Longline T-Shirt — Grey",
-        "Envoy Boxy T-Shirt — Washed Off-White",
-        "Shrapnel Boxy T-Shirt — Washed Red"
-      ],
-      "top": [
-        "Scrawl Ribbed Tank Top — White",
-        "Scrawl Ribbed Tank Top — Red"
+      "acessorio": [
+        "Signal Leather Belt — Red"
       ],
       "bolsa": [
         "Giant Nomad 3-in-1 Leather Carry Bag — Black",
-        "Giant Nomad 3-in-1 Leather Carry Bag — Red",
-        "Nomad 2-in-1 Denim Carry Bag — Faded Black"
-      ],
-      "acessorio": [
-        "Signal Leather Belt — Red"
+        "Giant Nomad 3-in-1 Leather Carry Bag — Red"
       ],
       "bone": [
         "Thorns Cap — Washed",
         "Thorns Cap — Washed Grey (Gold Embroidery)",
-        "Thorns Cap — Washed Grey (Red Embroidery)"
+        "Thorns Cap — Washed Grey (Red Embroidery)",
+        "Thorns Cap — Washed Grey (Black Embroidery)"
+      ],
+      "calca": [
+        "Dirge Heavy Brushed Baggy Sweatpants 600GSM — Red",
+        "Dirge Heavy Brushed Baggy Sweatpants 600GSM — Black",
+        "Pall Holster Pocket Denim Pants — Washed Black",
+        "Swell Expandable Pleated Denim Pants — Bleached Blue"
+      ],
+      "camiseta": [
+        "Shift Raglan Longline T-Shirt — Grey",
+        "Envoy Boxy T-Shirt — Washed Off-White",
+        "Shrapnel Boxy T-Shirt — Washed Red",
+        "Deadletter Zip-Off Layered Longsleeve — Faded Black"
+      ],
+      "jaqueta": [
+        "Anabaptism Oversized Washed Twill Parka — Military Green",
+        "Drape Heavy Brushed Hooded Parka 600GSM — Red",
+        "Drape Heavy Brushed Hooded Parka 600GSM — Black"
+      ],
+      "shorts": [
+        "Pine Frayed Twill Shorts — Oil Camo",
+        "Long Boxer 3-Pack — Mixed",
+        "Long Boxer 3-Pack — White",
+        "Long Boxer 3-Pack — Black"
+      ],
+      "top": [
+        "Scrawl Ribbed Tank Top — White",
+        "Scrawl Ribbed Tank Top — Red"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "hardjeanssanto": {
     "garments": [
-      "acessorio",
       "calca",
       "camiseta",
-      "jaqueta",
       "moletom",
-      "saia",
+      "shorts"
+    ],
+    "pieces": [
+      "calca",
+      "camiseta",
+      "jeans",
+      "jorts",
+      "moletom",
       "shorts"
     ],
     "samples": {
+      "calca": [
+        "Elite Resined Pants",
+        "Becker Straight Jeans Black",
+        "Long Flare Dirty Black",
+        "Vigarista Pants Black"
+      ],
       "camiseta": [
-        "BabyTee PartyClub",
-        "babytee partyclub",
-        "vicious mx longsleeve"
+        "Regular Tee Inferno",
+        "Regular Tee HARD",
+        "Large Tee SMOKEdaPOPE",
+        "Regular Tee Malta Flames"
       ],
       "moletom": [
-        "Inferno Thrashed Hoodie",
-        "spiked hoodie smacking bitches",
-        "morto dead country hoodie black"
-      ],
-      "calca": [
-        "elite jeans",
-        "elite jeans resinado",
-        "elite jeans raw"
-      ],
-      "saia": [
-        "mini skirt destroy",
-        "mini skirt partyclub",
-        "mini skirt xxx sports team"
-      ],
-      "acessorio": [
-        "cross leather belt black",
-        "cross leather belt brown",
-        "western leather belt black"
+        "Crewneck Double Sleeve Prisoner"
       ],
       "shorts": [
-        "copia de jorts jeans distressed dark camo",
-        "samael pants raw ocre jeans zipped jorts",
-        "samael pants olive green zipped jorts"
-      ],
-      "jaqueta": [
-        "west jeans jacket copia kxzsm"
+        "Basketball Jorts Hard"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "hasag": {
     "garments": [
@@ -1523,50 +2103,82 @@
       "calca",
       "calcado"
     ],
+    "pieces": [
+      "acessorio",
+      "brinco",
+      "calca",
+      "calcado",
+      "chaveiro",
+      "cinto",
+      "colar",
+      "pulseira",
+      "tenis"
+    ],
     "samples": {
       "acessorio": [
-        "Brinco Prisma",
-        "PULSEIRA MATRIARCA",
-        "PULSEIRA CUMARI"
+        "CN.01-02 / 2 COLARES POR R$222,00",
+        "SACAC x RCAC 2 colares por R$150,00",
+        "RCAC",
+        "ZCAC x LCAC 2 colares por R$100,00"
+      ],
+      "calca": [
+        "Acessório de Calça Glacia"
       ],
       "calcado": [
         "ACESSÓRIO DE TENIS CUMARI",
         "Acessório de Tênis Aurora",
         "Acessório de Tênis 1K2Q"
-      ],
-      "calca": [
-        "Acessório de Calça Glacia"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "heiko": {
     "garments": [
-      "calca",
-      "camiseta"
+      "camiseta",
+      "moletom"
+    ],
+    "pieces": [
+      "camiseta",
+      "moletom"
     ],
     "samples": {
       "camiseta": [
+        "Camiseta Oversized Koi",
+        "Camiseta Oversized Sagi",
+        "Camiseta Regular Kanagawa",
         "Camiseta Regular Oda Clan"
       ],
-      "calca": [
-        "Calça Jeans Balloon Asakusa"
+      "moletom": [
+        "Moletom Boxy Aero Cut™ Global - Wine Red"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "helloneartx": {
     "garments": [
       "bone"
     ],
+    "pieces": [
+      "bone",
+      "touca"
+    ],
     "samples": {
       "bone": [
-        "TOUCA ONÇA PINTADA"
+        "TOUCA LEOPARDO",
+        "TOUCA POLAR",
+        "TOUCA URSO PARDO"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "hextermina": {
     "garments": [
-      "calca",
       "camiseta",
+      "moletom"
+    ],
+    "pieces": [
+      "camiseta",
+      "hoodie",
       "moletom"
     ],
     "samples": {
@@ -1576,7 +2188,8 @@
       "moletom": [
         "Witch Hoodie / Mercy Hoodie (US$ 135)"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "hist": {
     "garments": [
@@ -1584,7 +2197,6 @@
       "bolsa",
       "bone",
       "calca",
-      "calcado",
       "camiseta",
       "jaqueta",
       "moletom",
@@ -1593,64 +2205,96 @@
       "top",
       "vestido"
     ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "bermuda",
+      "blusa",
+      "bolsa",
+      "bone",
+      "calca",
+      "camisa",
+      "camiseta",
+      "cardigan",
+      "carteira",
+      "chaveiro",
+      "cinto",
+      "jaqueta",
+      "jeans",
+      "meia",
+      "moletom",
+      "oculos",
+      "polo",
+      "regata",
+      "saia",
+      "shorts",
+      "top",
+      "tote",
+      "vestido"
+    ],
     "samples": {
       "acessorio": [
-        "MEIA CANO MÉDIO MONOGRAMA H | PRETA",
         "CINTO FÍVELA H MINI | VERMELHO",
-        "CINTO FÍVELA H MINI | AZUL"
+        "CINTO FÍVELA H MINI | AZUL",
+        "CINTO FÍVELA H MINI | ROSA",
+        "CHAVEIRO BOLSA TOTE | VERDE"
       ],
       "bolsa": [
-        "BOLSA TOTE POCKET \"H\" GRANDE | CAMU",
+        "BOLSA TOTE POCKET \"H\" GRANDE | CAMURÇA AZUL",
         "BOLSA SHOULDER EM COURO EAST-WEST | CARAMELO",
-        "BOLSA SHOULDER EM COURO EAST-WEST | PRETO"
-      ],
-      "shorts": [
-        "BERMUDA LOOSE FIT GANCHO BAIXO ALFAIATARIA| CINZA",
-        "BERMUDA LOOSE FIT GANCHO BAIXO ACETINADA| PRETA",
-        "BERMUDA CÓS ELÁSTICO | ESTAMPA MONOGRAMA"
-      ],
-      "camiseta": [
-        "CAMISETA LOOSE FIT EST. 97 | OFF WHITE",
-        "CAMISETA LOOSE FIT IRONICALLY HOT | AZUL CLARO",
-        "CAMISA MANGA LONGA VISCOSE | ESTAMPA MONOGRAMA"
-      ],
-      "calca": [
-        "CALÇA OVAL TECH | MARROM",
-        "SHORT SAIA ALFAIATARIA | VERMELHO",
-        "SAIA ASSIMÉTRICA ACETINADA | CINZA CHUMBO"
-      ],
-      "saia": [
-        "SHORT SAIA ALFAIATARIA| CINZA CHUMBO",
-        "SHORT SAIA ALFAIATARIA | VERMELHO",
-        "SAIA ASSIMÉTRICA ACETINADA | CINZA CHUMBO"
-      ],
-      "top": [
-        "REGATA WAFFLE | OFF WHITE",
-        "REGATA WAFFLE | PRETO",
-        "REGATA DUPLA | PRETO"
+        "BOLSA SHOULDER EM COURO EAST-WEST | PRETO",
+        "BOLSA TOTE GRANDE ABA RECORTE H | CINZA CHUMBO"
       ],
       "bone": [
         "BONÉ HIST PRETO | LOGO BRANCO",
         "BONÉ HIST MARROM | LOGO MARROM"
       ],
+      "calca": [
+        "CALÇA OVAL TECH | MARROM",
+        "CALÇA CÓS INVISÍVEL ALFAIATARIA | OFF WHITE",
+        "CALÇA WIDE LEG DE SARJA | ESTAMPA MONOGRAMA H",
+        "CALÇA JEANS WIDE LEG LAVAGEM DIRTY"
+      ],
+      "camiseta": [
+        "CAMISETA LOOSE FIT EST. 97 | OFF WHITE",
+        "CAMISETA LOOSE FIT IRONICALLY HOT | AZUL CLARO",
+        "CAMISA MANGA LONGA VISCOSE | ESTAMPA MONOGRAMA",
+        "CAMISETA BABY TEE FIO EGÍPICIO (HIST)ORY | OFF WHITE"
+      ],
       "jaqueta": [
         "JAQUETA JEANS RETA LAVAGEM ESCURA",
-        "CAMISA JEANS OVERSIZED MANGA LONGA LAVAGEM DIRTY",
-        "CARDIGAN DE GOLA | CAQUI"
+        "CARDIGAN DE GOLA | CAQUI",
+        "CARDIGAN DE GOLA | AREIA"
       ],
       "moletom": [
         "MOLETOM BOX RECORTE H | MESCLA",
         "MOLETOM | MARROM",
         "MOLETOM | CINZA CHUMBO"
       ],
-      "calcado": [
-        "CALÇA BOOT CUT DE MALHA | PRETA"
+      "saia": [
+        "SHORT SAIA ALFAIATARIA| CINZA CHUMBO",
+        "SHORT SAIA ALFAIATARIA | VERMELHO",
+        "SAIA ASSIMÉTRICA ACETINADA | CINZA CHUMBO",
+        "SAIA MIDI COM PREGAS | CINZA"
+      ],
+      "shorts": [
+        "BERMUDA LOOSE FIT GANCHO BAIXO ALFAIATARIA| CINZA",
+        "BERMUDA LOOSE FIT GANCHO BAIXO ACETINADA| PRETA",
+        "BERMUDA CÓS ELÁSTICO | ESTAMPA MONOGRAMA",
+        "SHORT SAIA ALFAIATARIA| CINZA CHUMBO"
+      ],
+      "top": [
+        "REGATA WAFFLE | OFF WHITE",
+        "REGATA WAFFLE | PRETO",
+        "REGATA DUPLA | PRETO",
+        "REGATA DUPLA | OFF WHITE"
       ],
       "vestido": [
         "VESTIDO TRICOT SLIM TRANSPARENTE | PRETO",
         "VESTIDO TRICOT SLIM TRANSPARENTE | BRANCO"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "humanite": {
     "garments": [
@@ -1661,27 +2305,39 @@
       "moletom",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "bone",
+      "calca",
+      "camiseta",
+      "cinto",
+      "hoodie",
+      "moletom",
+      "regata",
+      "top",
+      "touca"
+    ],
     "samples": {
-      "calca": [
-        "'HAVOC' CONVERTIBLE PANTS",
-        "&#039;RIOT&#039; CONVERTIBLE PANTS"
-      ],
-      "top": [
-        "&#039;HIERARCHY&#039; TANK TOP"
+      "acessorio": [
+        "BELT 'CARNIVORE'"
       ],
       "bone": [
-        "&#039;SANGRIA&#039; BEANIE"
+        "'SANGRIA' BEANIE"
+      ],
+      "calca": [
+        "'RIOT' CONVERTIBLE PANTS"
       ],
       "camiseta": [
-        "&#039;DRAIN&#039; TEE"
-      ],
-      "acessorio": [
-        "BELT &#039;CARNIVORE&#039;"
+        "'DRAIN' TEE"
       ],
       "moletom": [
-        "HOODIE &#039;M4&#039;"
+        "HOODIE 'M4'"
+      ],
+      "top": [
+        "'HIERARCHY' TANK TOP"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "kardigan": {
     "garments": [
@@ -1690,103 +2346,135 @@
       "jaqueta",
       "moletom"
     ],
+    "pieces": [
+      "baggy",
+      "bomber",
+      "calca",
+      "camisa",
+      "camiseta",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "polo"
+    ],
     "samples": {
+      "calca": [
+        "Ocean wash bootcut",
+        "Bootcut Waxed",
+        "Ocean wash baggy",
+        "Paris Bootcut"
+      ],
       "camiseta": [
-        "Silent Hill Tee",
-        "Polo back To black V2"
+        "Leather polo preta",
+        "Laura palmer tee",
+        "Viena tee",
+        "Gwen shirt preta"
       ],
       "jaqueta": [
-        "Motor Leather Jacket",
+        "Iron Jacket",
+        "Knight Bomber Jacket",
         "Jaqueta Frankenstein",
-        "Knight Bomber Jacket"
-      ],
-      "calca": [
-        "Iron Jeans"
+        "Noir leather jacket"
       ],
       "moletom": [
+        "Sora hoodie",
         "Alice Hoodie"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "kleos": {
     "garments": [
       "calca"
     ],
-    "samples": {}
+    "pieces": [
+      "calca"
+    ],
+    "samples": {
+      "calca": [
+        "Kleos bootcut Stone",
+        "Kleos bootcut Black"
+      ]
+    },
+    "verified_source": "html_cards_retry"
   },
   "leordre": {
     "garments": [
-      "acessorio",
+      "calca",
+      "camiseta"
+    ],
+    "pieces": [
+      "baggy",
       "calca",
       "camiseta",
-      "jaqueta"
+      "jeans"
     ],
     "samples": {
-      "camiseta": [
-        "CHOPPER TEE",
-        "SAVIOR TEE",
-        "IN MEMORY TEE"
-      ],
-      "jaqueta": [
-        "IN MEMORY JACKET"
-      ],
       "calca": [
         "BAGGY JEANS ULTRALIGHT",
         "BAGGY JEANS DUSTY",
-        "BAGGY JEANS DAYLIGHT"
+        "BAGGY JEANS DAYLIGHT",
+        "BAGGY JEANS GREASE"
       ],
-      "acessorio": [
-        "PUNK BELT"
+      "camiseta": [
+        "SAVIOR TEE",
+        "IN MEMORY TEE",
+        "PUNK LETTERING TEE - BLACK",
+        "TEETHSTAR TEE"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "lepre": {
     "garments": [
-      "acessorio",
+      "calca",
+      "camiseta",
+      "moletom"
+    ],
+    "pieces": [
+      "calca",
+      "camiseta",
+      "jeans",
+      "moletom"
+    ],
+    "samples": {
+      "calca": [
+        "Calça Jeans Lêpre - Light Blue",
+        "Calça Jeans Lêpre - Dark Blue"
+      ],
+      "camiseta": [
+        "Black Longsleeve Lêpre",
+        "Camiseta \"Home atelier\" - Off-white",
+        "Camiseta \"Home atelier\" - Black",
+        "Off-white Longsleeve Lêpre"
+      ],
+      "moletom": [
+        "Moletom Vintage Drawings - Neutral Black"
+      ]
+    },
+    "verified_source": "shopify_json"
+  },
+  "lobobobo": {
+    "garments": [
       "bone",
       "calca",
       "camiseta",
       "jaqueta",
       "moletom",
-      "shorts"
+      "shorts",
+      "top"
     ],
-    "samples": {
-      "bone": [
-        "Gorro Tricô Lêpre",
-        "Gorro Tricô Lêpre",
-        "Boné Jacquard Lêpre - Grey Camo"
-      ],
-      "moletom": [
-        "Moletom Vintage Drawings",
-        "Moletom zíper tricô \"Jacquard\" - Black",
-        "Moletom Vintage Drawings - Neutral Black"
-      ],
-      "camiseta": [
-        "Black Longsleeve Lêpre",
-        "Camiseta \"Home atelier\" - Off-white",
-        "Camiseta \"Home atelier\" - Black"
-      ],
-      "shorts": [
-        "Bermuda Tricô Lêpre - Black"
-      ],
-      "calca": [
-        "Calça Jeans Lêpre - Light Blue",
-        "Calça Jeans Lêpre - Dark Blue"
-      ],
-      "acessorio": [
-        "Cinto \"Lê Belt Engraved”",
-        "Cinto \"Lê Belt\" Engraved",
-        "Colar em Prata 925 Lêpre"
-      ],
-      "jaqueta": [
-        "Jaqueta Lêpre & Dorgas"
-      ]
-    }
-  },
-  "lobobobo": {
-    "garments": [
+    "pieces": [
       "bone",
-      "calca"
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "moletom",
+      "regata",
+      "shorts",
+      "top",
+      "touca"
     ],
     "samples": {
       "bone": [
@@ -1794,8 +2482,28 @@
       ],
       "calca": [
         "CALÇA BALLON SACRILEGE"
+      ],
+      "camiseta": [
+        "MANGA LONGA DYSTOPIA",
+        "CAMISETA ROT IN PEACE",
+        "CAMISETA BOXY SHAPE OF RAGE",
+        "CAMISETA BOXY SOUL REAPER"
+      ],
+      "jaqueta": [
+        "JAQUETA DEAD SIGNAL"
+      ],
+      "moletom": [
+        "MOLETOM SKIN AND BONES"
+      ],
+      "shorts": [
+        "MICRO SHORT - ANGELS WHISPER"
+      ],
+      "top": [
+        "REGATA TRUTH ROTS IN SILENCE",
+        "REGATA BITE BACK"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "lts": {
     "garments": [
@@ -1803,21 +2511,28 @@
       "camiseta",
       "moletom"
     ],
+    "pieces": [
+      "calca",
+      "camiseta",
+      "cargo",
+      "moletom"
+    ],
     "samples": {
+      "calca": [
+        "Calça Cargo LTS Studios / My Eyes"
+      ],
       "camiseta": [
         "Camiseta LTS Basic / My Eyes (R$ 139,00 cheio)",
         "CAMISETA LTS WORLD",
         "CAMISETA LTS GLOBAL"
-      ],
-      "calca": [
-        "Calça Cargo LTS Studios / My Eyes"
       ],
       "moletom": [
         "Moletom Essentials Verde Ervas",
         "MOLETOM LTS ZIP UP AZUL ROYAL",
         "Moletom Essentials Grafite"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "madenlatados": {
     "garments": [
@@ -1826,56 +2541,79 @@
       "calca",
       "camiseta",
       "jaqueta",
+      "moletom"
+    ],
+    "pieces": [
+      "babylook",
+      "blusa",
+      "bolsa",
+      "bomber",
+      "bone",
+      "calca",
+      "camisa",
+      "camiseta",
+      "jaqueta",
+      "jeans",
+      "jersey",
       "moletom",
-      "shorts"
+      "polo",
+      "top"
     ],
     "samples": {
-      "camiseta": [
-        "CAMISETA FULL BACK MURAL (OFF WHITE)",
-        "LONGSLEEVE - DEATH CIRCLE (PRETO)",
-        "CAMISETA BOB BOB MARLEY MARLEY (PRETO)"
+      "bolsa": [
+        "BOLSA SACOLA PLISSADA (BRANCO)",
+        "BOLSA RETANGULAR PADRONAGEM MAD - ROXO",
+        "BOLSA RETANGULAR PADRONAGEM MAD - MAPA DE CALOR"
+      ],
+      "bone": [
+        "BONÉ ABA RETA - TWEED"
       ],
       "calca": [
         "CALÇA BALÃO OG (PRETO)",
-        "CALÇA BALÃO OG (PRETO)",
-        "CALÇA BALÃO (CINZA)"
+        "CALÇA BALÃO (CINZA)",
+        "CALÇA BALÃO (CAQUI)",
+        "CALÇA BALÃO - DENARO RISCA DE GIZ (PRETO)"
       ],
-      "moletom": [
-        "BLUSA MOLETOM PORTAL (BRANCO LINHA PRETA)",
+      "camiseta": [
+        "LONGSLEEVE - DEATH CIRCLE (PRETO)",
         "BLUSA MOLETOM ENIGMA DO CRISTO (TINTURARIA)",
-        "BLUSA MOLETOM VOCÊ JÁ SONHOU COM A LAURYN? (TINTURARIA)"
+        "BLUSA MOLETOM VOCÊ JÁ SONHOU COM A LAURYN? (TINTURARIA)",
+        "CAMISETA BOB BOB MARLEY MARLEY (PRETO)"
       ],
       "jaqueta": [
         "JAQUETA BOMBER - SACRIFÍCIO (LARANJA/FULL-PRINT)"
       ],
-      "bone": [
-        "BONÉ BASEBALL CAP - 50/50",
-        "BONÉ ABA RETA - TWEED"
-      ],
-      "bolsa": [
-        "CAMISETA MOCHILA OBAMA (PRETO)",
-        "CAMISETA MOCHILA OBAMA (OFF WHITE)",
-        "BOLSA SACOLA PLISSADA (BRANCO)"
-      ],
-      "shorts": [
-        "BERMUDA BALÃO 3/4 LONGA - (PRETO)",
-        "BERMUDA BALÃO 3/4 LONGA - (RISCA DE GIZ)"
+      "moletom": [
+        "MOLETOM AUTO-RETRATO (PRETO)"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "martins": {
     "garments": [
-      "acessorio",
-      "bolsa"
+      "bolsa",
+      "camiseta"
+    ],
+    "pieces": [
+      "bolsa",
+      "camisa",
+      "camiseta"
     ],
     "samples": {
-      "acessorio": [
-        "COLAR ESCAPULÁRIO ALEXANDER MCQUEEN"
-      ],
       "bolsa": [
-        "BOLSA KÔIA - ZEBRA PRETO E BRANCO"
+        "BOLSA KÔIA - PATCHWORK",
+        "BOLSA KÔIA - ZEBRA PRETO E BRANCO",
+        "BOLSA KÔIA - ONÇA E PRETO",
+        "BOLSA KÔIA - PRETO E BRANCO"
+      ],
+      "camiseta": [
+        "CAMISA SIMONE OFF WHITE",
+        "CAMISA SIMONE CINZA",
+        "CAMISA SIMONE MARINHO",
+        "CAMISA SIMONE PRETO"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "messa": {
     "garments": [
@@ -1883,138 +2621,200 @@
       "camiseta",
       "jaqueta"
     ],
+    "pieces": [
+      "calca",
+      "camisa",
+      "camiseta",
+      "jaqueta",
+      "jeans"
+    ],
     "samples": {
-      "camiseta": [
-        "Crossword Tee",
-        "Kit-Washed Shirt",
-        "Kage Long Sleeve - Blue"
-      ],
-      "jaqueta": [
-        "Yoroi Denim Jacket",
-        "Oxid Jacket"
-      ],
       "calca": [
         "Sabi Denim Pants",
         "Ura Denim Pants",
         "Yoake Denim Pants"
+      ],
+      "camiseta": [
+        "Kit-Washed Shirt",
+        "Messá Skull Tee",
+        "Kage Long Sleeve - Blue",
+        "Crossword Tee"
+      ],
+      "jaqueta": [
+        "Oxid Jacket"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "misfits": {
     "garments": [
-      "bone",
       "calca",
       "camiseta",
-      "jaqueta",
+      "shorts",
+      "top"
+    ],
+    "pieces": [
+      "babylook",
+      "bermuda",
+      "calca",
+      "camiseta",
+      "cargo",
+      "regata",
       "shorts",
       "top"
     ],
     "samples": {
-      "jaqueta": [
-        "Casaco de Flanela Pandemic"
+      "calca": [
+        "Calça Cargo FlowerS"
       ],
       "camiseta": [
-        "Camiseta Boxy Tamanduá",
         "Camiseta Boxy PARAISO",
-        "Baby Tee PARAISO"
-      ],
-      "top": [
-        "Regata Tamanduá"
+        "Camiseta Boxy Tamanduá",
+        "Camiseta Bauhaus",
+        "Camiseta \"14\""
       ],
       "shorts": [
         "Bermuda PARAISO Sand",
         "Bermuda PARAISO Coffee"
       ],
-      "calca": [
-        "Calça Cargo FlowerS"
+      "top": [
+        "Regata Tamanduá"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "monada": {
     "garments": [
       "moletom",
       "shorts"
     ],
+    "pieces": [
+      "hoodie",
+      "moletom",
+      "shorts"
+    ],
     "samples": {
-      "shorts": [
-        "$PARKO Shorts Black / Grey"
-      ],
       "moletom": [
         "$PARKO Hoodie / Zip Up Hoodie"
+      ],
+      "shorts": [
+        "$PARKO Shorts Black / Grey"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "naice": {
     "garments": [
       "acessorio",
-      "bolsa",
       "bone",
       "calca",
       "camiseta",
       "jaqueta",
-      "moletom"
+      "moletom",
+      "shorts"
+    ],
+    "pieces": [
+      "acessorio",
+      "anel",
+      "bone",
+      "calca",
+      "camiseta",
+      "cinto",
+      "hoodie",
+      "jaqueta",
+      "jorts",
+      "moletom",
+      "pulseira",
+      "shorts",
+      "touca"
     ],
     "samples": {
-      "bolsa": [
-        "SAMPLE - CARTEIRA NAICE MONOGRAMA",
-        "carteira naice monograma 1ezs2",
-        "carteira naice monograma 1ezs2"
-      ],
-      "jaqueta": [
-        "JAQUETA NAICE MACK",
-        "jaqueta la haine pc1ir",
-        "jaqueta naice mack bijp3"
-      ],
       "acessorio": [
-        "anel barcelona 76hqt",
-        "cinto monograma preto 18ppg",
-        "cinto monograma rosa 135jt"
-      ],
-      "moletom": [
-        "calca moletom cinza 8kifk",
-        "hoodie ziper 2n cinza",
-        "hoodie ziper cbf idw6o"
-      ],
-      "calca": [
-        "calca moletom cinza 8kifk",
-        "calca naice mack 2pggq",
-        "calca moletom cinza 8kifk"
-      ],
-      "camiseta": [
-        "camiseta p s g off white 39vlx",
-        "camiseta p s g preta 13vpk",
-        "camiseta asas off white 1pkcq"
+        "ANEL BARCELONA",
+        "CINTO MONOGRAMA PRETO",
+        "CINTO MONOGRAMA ROSA",
+        "PULSEIRA NAICE*CLEEF BARCELONA"
       ],
       "bone": [
-        "touca tricot ncc cinza 13l88",
-        "touca tricot ncc preta 1fwaj",
-        "touca tricot ncc cinza 13l88"
+        "TOUCA TRICOT NCC CINZA",
+        "TOUCA TRICOT NCC PRETA"
+      ],
+      "calca": [
+        "CALÇA MOLETOM CINZA",
+        "CALÇA NAICE MACK"
+      ],
+      "camiseta": [
+        "CAMISETA \"P.S.G\" OFF WHITE",
+        "CAMISETA \"P.S.G\" PRETA",
+        "CAMISETA ASAS - OFF WHITE",
+        "CAMISETA ASAS - PRETA"
+      ],
+      "jaqueta": [
+        "JAQUETA LA HAINE",
+        "JAQUETA NAICE MACK"
+      ],
+      "moletom": [
+        "HOODIE ZIPER 2N - CINZA",
+        "HOODIE ZÍPER CBF"
+      ],
+      "shorts": [
+        "NAICE*JORTS PRETO",
+        "NAICE*JORTS STRASS - PRETO"
       ]
-    }
+    },
+    "verified_source": "html_cards"
   },
   "newcultdestroy": {
     "garments": [
-      "acessorio",
+      "bone",
       "camiseta"
     ],
-    "samples": {}
+    "pieces": [
+      "bone",
+      "camisa",
+      "camiseta",
+      "chapeu",
+      "polo"
+    ],
+    "samples": {
+      "bone": [
+        "DESTROYED HAT"
+      ],
+      "camiseta": [
+        "NEVER SLEEPING - POLO",
+        "Polo \"VORTEX\""
+      ]
+    },
+    "verified_source": "html_cards_retry"
   },
   "nilme": {
     "garments": [
       "acessorio"
     ],
+    "pieces": [
+      "acessorio",
+      "colar",
+      "pulseira"
+    ],
     "samples": {
       "acessorio": [
-        "Choker Madrepérola Lunna",
-        "colar moon pvjqi",
-        "colar pearl ring 1z0tm"
+        "Choker madrepérola II",
+        "Choker madrepérola",
+        "Choker jaspe op II",
+        "Colar Spark"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "nimbo": {
     "garments": [
       "bone",
       "calca"
+    ],
+    "pieces": [
+      "bone",
+      "calca",
+      "cargo"
     ],
     "samples": {
       "bone": [
@@ -2023,39 +2823,44 @@
       "calca": [
         "N-CARGO PANTS [Dark]"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "noirdivison": {
     "garments": [
       "calca",
       "camiseta",
       "jaqueta",
-      "moletom",
-      "shorts"
+      "moletom"
+    ],
+    "pieces": [
+      "bomber",
+      "calca",
+      "camiseta",
+      "jaqueta",
+      "jeans",
+      "moletom"
     ],
     "samples": {
+      "calca": [
+        "Calça : Hybrid Moletom [ Chumbo ]",
+        "Denim : Flare ND",
+        "Calça : Matriz | Stoned",
+        "Calça : Matriz"
+      ],
       "camiseta": [
-        "Camiseta | Barking",
-        "Camiseta | Striker | Off-white",
         "Camiseta | Striker | Preto"
       ],
       "jaqueta": [
-        "Jaqueta Bomber | Brutalismus | Off-white"
+        "Jaqueta Bomber | Smoking | Mescaldo"
       ],
       "moletom": [
-        "Hybrid : Moletom [ Preto ]",
         "Hybrid : Moletom [ Chumbo ]",
+        "Hybrid : Moletom [ Preto ]",
         "Hybrid : Moletom [ Bordô ]"
-      ],
-      "calca": [
-        "Calça : Hybrid Moletom [ Preto ]",
-        "Calça : Hybrid Moletom [ Chumbo ]",
-        "Calça : Hybrid Moletom [ Bordô ]"
-      ],
-      "shorts": [
-        "Bermuda | Rips"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "notfun": {
     "garments": [
@@ -2064,137 +2869,152 @@
       "calcado",
       "camiseta",
       "jaqueta",
-      "moletom"
+      "moletom",
+      "shorts"
+    ],
+    "pieces": [
+      "bolsa",
+      "bone",
+      "bota",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "chapeu",
+      "cueca",
+      "hoodie",
+      "jaqueta",
+      "jersey",
+      "moletom",
+      "shorts",
+      "tricot"
     ],
     "samples": {
-      "jaqueta": [
-        "Memories Jacket Grey",
-        "National Sweater",
-        "National Sweater"
+      "bolsa": [
+        "Bag Crochê"
+      ],
+      "bone": [
+        "The Eyes &#8211; Crochet Hat Blue",
+        "The Eyes &#8211; Crochet Hat Vanilla"
+      ],
+      "calcado": [
+        "Boots Off White &#8211; Regular Tee"
       ],
       "camiseta": [
         "The Last Supper 2.0 &#8211; Regular Tee Preta",
         "The Last Supper 2.0 &#8211; Regular Tee Branca",
-        "Badge Cream &#8211; Waffle Longsleeve"
+        "Members Exclusif",
+        "Escolha de Paz – Regular Tee"
       ],
-      "bolsa": [
-        "Bag Crochê",
-        "Bag Crochê",
-        "Bag Crochê"
-      ],
-      "bone": [
-        "The Eyes &#8211; Crochet Hat Vanilla",
-        "The Eyes &#8211; Crochet Hat Blue",
-        "100% Jesus &#8211; Touca Azul"
-      ],
-      "calcado": [
-        "Boots Off White &#8211; Regular Tee",
-        "Boots Off White &#8211; Regular Tee",
-        "Boots Off White &#8211; Regular Tee"
+      "jaqueta": [
+        "Memories Jacket Navy"
       ],
       "moletom": [
-        "1% Chance, 99% Fé &#8211; Hoodie"
+        "A Verdade Liberta – Waffle",
+        "Cavaleiros da Liberdade – Waffle",
+        "National Sweater",
+        "Creative Dept &#8211; Quarter Zip Moss"
+      ],
+      "shorts": [
+        "Kit Waffle Badge + Boxer",
+        "O Fenômeno &#8211; Boxer"
       ]
-    }
+    },
+    "verified_source": "woocommerce_json"
   },
   "obrigon": {
     "garments": [
       "acessorio",
       "bolsa",
       "bone",
-      "calca",
       "camiseta",
       "jaqueta",
       "saia",
       "shorts",
+      "top"
+    ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "bermuda",
+      "blazer",
+      "bolsa",
+      "bone",
+      "camiseta",
+      "colar",
+      "jaqueta",
+      "saia",
+      "shorts",
       "top",
-      "vestido"
+      "touca"
     ],
     "samples": {
       "acessorio": [
         "Colar Cutis",
         "colar cutis"
       ],
-      "jaqueta": [
-        "Jaqueta Xeno",
-        "casacos e jaquetas",
-        "blazer arac"
+      "bolsa": [
+        "bolsa gon 1",
+        "bolsa gon preta"
       ],
       "bone": [
         "touca chiro",
         "touca visus",
         "touca osseus"
       ],
-      "top": [
-        "top piche 2",
-        "top cutis"
+      "camiseta": [
+        "baby tee griff",
+        "baby tee ink 1"
+      ],
+      "jaqueta": [
+        "Jaqueta Xeno",
+        "blazer arac"
       ],
       "saia": [
         "saia xeno"
       ],
-      "camiseta": [
-        "camisas e camisetas",
-        "baby tee griff",
-        "baby tee ink 1"
-      ],
-      "bolsa": [
-        "bolsas",
-        "bolsa gon 1",
-        "bolsa gon preta"
-      ],
-      "vestido": [
-        "vestidos"
-      ],
-      "calca": [
-        "calcas e shorts"
-      ],
       "shorts": [
-        "calcas e shorts",
         "bermuda capillus",
         "bermuda escam"
+      ],
+      "top": [
+        "top piche 2",
+        "top cutis"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "onyx": {
     "garments": [
-      "acessorio",
+      "calca",
+      "camiseta",
+      "shorts"
+    ],
+    "pieces": [
       "calca",
       "camiseta",
       "shorts"
     ],
     "samples": {
-      "acessorio": [
-        "[AZURATH SILVER BRACELET]",
-        "aceron white bracelet xfskl",
-        "azrath black bracelet 1tcws"
-      ],
       "calca": [
-        "onyx zipknee bootcut pants qvjq4",
-        "onyx alcero flare 19upe",
-        "fivezip pants 1fjj7"
-      ],
-      "shorts": [
-        "onyx azrael shorts 1j6pv"
+        "[ALCERO FLARE]",
+        "[FIVEZIP PANTS]",
+        "[STRIKE] Biker Pants",
+        "[ZIPKNEE BOOTCUT]"
       ],
       "camiseta": [
-        "iron longsleeve 1mezf",
-        "iron tshirt 1izfj"
+        "[IRON TSHIRT]",
+        "[IRON LONGSLEEVE]"
+      ],
+      "shorts": [
+        "[AZRAEL SHORTS]"
       ]
-    }
-  },
-  "outlier": {
-    "garments": [
-      "bolsa",
-      "camiseta",
-      "top"
-    ],
-    "samples": {}
+    },
+    "verified_source": "html_cards_retry"
   },
   "pace": {
     "garments": [
       "acessorio",
       "bolsa",
-      "bone",
       "calca",
       "calcado",
       "camiseta",
@@ -2203,81 +3023,111 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "blazer",
+      "bolsa",
+      "bomber",
+      "bota",
+      "calca",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "casaco",
+      "chaveiro",
+      "cinto",
+      "colete",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "jersey",
+      "kimono",
+      "meia",
+      "moletom",
+      "polo",
+      "pulseira",
+      "regata",
+      "sapato",
+      "shorts",
+      "top",
+      "tricot"
+    ],
     "samples": {
-      "camiseta": [
-        "I WISH TEE OFF WHITE",
-        "DT2 WAFFLE LS VENTIL - BLACK",
-        "DT2 WAFFLE ZIP UP VENTIL - BLACK"
-      ],
-      "jaqueta": [
-        "TOBI LEATHER LONG COAT BLACK",
-        "DT2 POST WORK JACKET - CAMOUFLAGE",
-        "OBA WORK JACKET - GREEN"
-      ],
-      "top": [
-        "DT2 SEAMLESS SPORTS BRA BLACK",
-        "DT2 POST WORK JACKET - CAMOUFLAGE",
-        "DT2 DRUMMER PACE - CAMO"
-      ],
-      "shorts": [
-        "DT2 SEAMLESS SHORT BODYSUIT BLACK",
-        "DT2 DOUBLE LAYERS SHORTS VELVET - BLACK",
-        "PAPER SHORTS - GREY"
-      ],
-      "calca": [
-        "DT2 HIDEKI PANTS VELVET - BLACK",
-        "DT2 WAFFLE PANTS - BLACK",
-        "DT2 WAFFLE ZIP UP VENTIL - BROWN"
-      ],
       "acessorio": [
-        "DK BRACELET GREEN JADE - GOLD",
+        "SAN Vol.01 IDO Steel Cable Bracelet",
         "DK BRACELET TIGER'S EYE - GOLD",
-        "DK BRACELET BLACK TOURMALINE - GOLD"
-      ],
-      "calcado": [
-        "BUNNY TOMO V2 SHOES LEATHER - BLACK",
-        "TEXACO BOOTS V2 - DIRTY WHITE",
-        "TEXACO BOOTS V2 - DUST BROWN"
-      ],
-      "moletom": [
-        "RIPPED ZIP HOODIE STONE - BROWN"
-      ],
-      "bone": [
-        "BR-01 V2 LEATHER TOE CAP LOW - LIGHT BLACK",
-        "BR-01 V2 CANVAS TOE CAP LOW LIGHT - BLACK"
+        "DK BRACELET BLACK TOURMALINE - GOLD",
+        "DK BRACELET HEMATITE - SILVER"
       ],
       "bolsa": [
         "IDO STEEL CABLE CLUTCH PHONE CASE",
         "IDO STEEL CABLE PHONE CASE",
         "IDO STEEL CABLE KEY HOLDER"
+      ],
+      "calca": [
+        "DT2 HIDEKI PANTS VELVET - BLACK",
+        "DT2 WAFFLE PANTS - BLACK",
+        "DT2 WAFFLE PANTS - BROWN",
+        "DT2 POST WORK PANTS - CAMOUFLAGE"
+      ],
+      "calcado": [
+        "BUNNY TOMO V2 SHOES LEATHER - BLACK",
+        "TEXACO BOOTS V2 - DIRTY WHITE"
+      ],
+      "camiseta": [
+        "DT2 WAFFLE LS VENTIL - BLACK",
+        "WAFFLE LS HENLEY TEE - OFF WHITE",
+        "CHALKSTRIPE POLO - GREY",
+        "TEE CHESS - VINTAGE BLACK"
+      ],
+      "jaqueta": [
+        "DT2 POST WORK JACKET - CAMOUFLAGE",
+        "OBA WORK JACKET - GREEN",
+        "6M5 DESERT PARKA - GREEN",
+        "TRUCKER TYP0 JACKET - GREY"
+      ],
+      "moletom": [
+        "DT2 WAFFLE ZIP UP VENTIL - BLACK",
+        "DT2 WAFFLE ZIP UP VENTIL - BROWN",
+        "RIPPED ZIP HOODIE STONE - BROWN"
+      ],
+      "shorts": [
+        "DT2 SEAMLESS SHORT BODYSUIT BLACK",
+        "DT2 DOUBLE LAYERS SHORTS VELVET - BLACK",
+        "PAPER SHORTS - GREY",
+        "PAPER SHORTS ARMY - GREEN"
+      ],
+      "top": [
+        "DT2 SEAMLESS SPORTS BRA BLACK",
+        "DT2 DRUMMER PACE - CAMO",
+        "DT2 DRUMMER SPARK - LIGHT PURPLE",
+        "DT2 DRUMMER CLASSIC - STONE BLACK"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "perschange": {
     "garments": [
       "bolsa",
-      "bone",
-      "calca",
+      "camiseta"
+    ],
+    "pieces": [
+      "bolsa",
+      "camisa",
       "camiseta"
     ],
     "samples": {
       "bolsa": [
-        "Manifesto Mailman Leather Bag",
         "Manifesto Mailman Leather Bag"
       ],
       "camiseta": [
         "Manifesto Working Shirt",
-        "Cowboyfriends T-shirt",
-        "Jesus Christ Was a Cowboy Button Shirt"
-      ],
-      "bone": [
-        "Captory"
-      ],
-      "calca": [
-        "Saint Denis Flare Trousers",
-        "Dear Horse Jeans Trousers"
+        "Jesus Christ Was a Cowboy Button Shirt",
+        "Ace of Spades Sleevless T-Shirt",
+        "Roulette T-shirt"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "piet": {
     "garments": [
@@ -2289,73 +3139,103 @@
       "camiseta",
       "jaqueta",
       "moletom",
+      "saia",
+      "shorts"
+    ],
+    "pieces": [
+      "acessorio",
+      "bermuda",
+      "bolsa",
+      "bomber",
+      "bone",
+      "bota",
+      "calca",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "cargo",
+      "chaveiro",
+      "cinto",
+      "colete",
+      "jaqueta",
+      "meia",
+      "moletom",
+      "saia",
+      "sapato",
       "shorts",
-      "top"
+      "tote"
     ],
     "samples": {
       "acessorio": [
-        "Piet E.E.L Chaveiro - Zamac Vintage",
-        "Cinto PIET Nation - Preto",
-        "Piet E.E.L Meia - Preta"
+        "Piet E.E.L Meia - Preta",
+        "Piet E.E.L Meia - Branca",
+        "Piet E.E.L Chaveiro - Niquel",
+        "Piet E.E.L Chaveiro - Zamac Vintage"
       ],
       "bolsa": [
-        "Mochila Sling Piet + Oakley - Olive Green/Preto",
         "Cargo Canvas Tote Bag - Olive",
-        "Cargo Canvas Tote Bag - Black"
-      ],
-      "camiseta": [
-        "Camiseta Sub-cultural Networking - Preta",
-        "Camiseta PIET Nation 2.0",
-        "Camiseta PIET First Rate Imitators - Bone White"
+        "Cargo Canvas Tote Bag - Black",
+        "Cargo Side Bag - Black",
+        "Cargo Side Bag - Olive"
       ],
       "bone": [
-        "Boné PIET Union Made",
-        "Camiseta PIET First Rate Imitators - Bone White",
-        "Boné PIET F.C. Autógrafo"
-      ],
-      "top": [
-        "Camiseta Sleeveless PIET Peace&Love - Verde",
-        "Camiseta Sleeveless PIET Peace&Love - Vintage Black",
-        "Camiseta Sleeveless PIET Peace&Love - Bege"
-      ],
-      "shorts": [
-        "Bermuda Chino - Xadrez",
-        "Everyday Short - Pinstripe",
-        "Everyday Short - Blue Punnet"
+        "Boné Piet National Youth",
+        "Boné PIET Scribble",
+        "Boné PIET Cotelê",
+        "Boné Piet Classic"
       ],
       "calca": [
-        "Everyday Pants -  Camouflage  Blue",
-        "Everyday Pants -  Pinstripe",
-        "Calça Mesh Camo"
+        "Everyday Pants-  Digi Camo",
+        "Calça Mesh Camo",
+        "Calça Chino Khaki",
+        "Calça Chino Preta"
+      ],
+      "calcado": [
+        "Hoof Zip Boots Piet + Oakley - Khaki",
+        "Soccer Derby PIET - Guava"
+      ],
+      "camiseta": [
+        "Camiseta Dialog - Bone White",
+        "Camisa Manga Longa Patched Flag",
+        "Camisa No Centralized Power",
+        "Camiseta Dread Dream - Vintage Blue"
       ],
       "jaqueta": [
         "Jaqueta Double Face Camo",
         "Colete MA-1 - Preto",
-        "Colete MA-1 - Verde"
-      ],
-      "calcado": [
-        "Hoof Sneakers Piet + Oakley - Blackout",
-        "Hoof Zip Boots Piet + Oakley - Khaki",
-        "Soccer Derby PIET - Guava"
+        "Colete MA-1 - Verde",
+        "Jaqueta MA-1 Bomber - Preta"
       ],
       "moletom": [
-        "Moletom Distressed  - Bege",
         "Moletom Piet + A.MAR - Marinho",
         "Moletom PIET First Rate Imitators - Sand Wash Guava"
+      ],
+      "saia": [
+        "Saia Piet Carpenter - Vintage Purple"
+      ],
+      "shorts": [
+        "Bermuda Military Cargo - Azul Marinho",
+        "Bermuda Military Cargo - Verde",
+        "Everyday Shorts - Digi Camo",
+        "Shorts Oversized Piet + Oakley - Steel Blue"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "prelvde": {
     "garments": [
       "camiseta"
     ],
+    "pieces": [
+      "camiseta"
+    ],
     "samples": {
       "camiseta": [
-        "T-SHIRT DESTROYCAPITALISM",
-        "T-SHIRT DESTROYCAPITALISM",
-        "T-SHIRT NOSFERATU"
+        "T-SHIRT NOSFERATU",
+        "T-SHIRT DESTROYCAPITALISM"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "preux": {
     "garments": [
@@ -2364,25 +3244,28 @@
       "camiseta",
       "moletom"
     ],
+    "pieces": [
+      "bone",
+      "calca",
+      "camiseta",
+      "hoodie",
+      "moletom"
+    ],
     "samples": {
-      "camiseta": [
-        "Camiseta \"Heaven\" Preta",
-        "Camiseta \"Soldier\" Branca",
-        "Camiseta \"Puma\" Preta"
-      ],
-      "moletom": [
-        "Zip-Hoodie \"Seventh\" Preto",
-        "Hoodie \"Trashed\" Smoke",
-        "Zip-Hoodie \"Seventh\" Preto"
-      ],
-      "calca": [
-        "Calça \"Scars\" v2 Blackout",
-        "Calça \"Scars\" LooseFit"
-      ],
       "bone": [
         "Boné \"Forever\" Digital Camo"
+      ],
+      "calca": [
+        "Calça \"Scars\" v2 Blackout"
+      ],
+      "camiseta": [
+        "Camiseta \"Soldier\" Branca"
+      ],
+      "moletom": [
+        "Hoodie \"Trashed\" Smoke"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "quadro": {
     "garments": [
@@ -2396,115 +3279,102 @@
       "moletom",
       "saia",
       "shorts",
+      "top"
+    ],
+    "pieces": [
+      "acessorio",
+      "baggy",
+      "bermuda",
+      "blazer",
+      "bolsa",
+      "bomber",
+      "bone",
+      "bota",
+      "calca",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "casaco",
+      "chapeu",
+      "cinto",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "oculos",
+      "regata",
+      "saia",
+      "sapato",
+      "shorts",
       "top",
-      "vestido"
+      "tricot"
     ],
     "samples": {
-      "bolsa": [
-        "MARUÚ PASSENGER BIG LEATHER BAG BLACK",
-        "FIODOR BLACK",
-        "FIODOR CLASSIC"
+      "acessorio": [
+        "FRINGED LEATHER BELT BLACK",
+        "INTERWINED SUEDE LEATHER BELT COFFEE",
+        "DAYAFTER SUNGLASSES TORTOISE"
       ],
-      "top": [
-        "LINEN DOUBLE TOP WHITE",
-        "LINEN DOUBLE TOP BLACK",
-        "DAILY PACK LOOSE TANK OFF WHITE"
+      "bolsa": [
+        "MARUÚ PASSENGER BAG SMALL SUEDE BLACK",
+        "FRINGED BAG CHARM MALBEC",
+        "FRINGED BAG CHARM METALIC GRAPHITE",
+        "MARUÚ PASSENGER BAG LARGE SUEDE BLACK"
+      ],
+      "bone": [
+        "SLICED 2.0 DAD HAT OFF WHITE",
+        "SLICED 2.0 DAD HAT MAUVE",
+        "SLICED 2.0 DAD HAT BLACK",
+        "QC MOHAWK DAD HAT MARBLE GREEN"
+      ],
+      "calca": [
+        "COTTON KANVAS DISTRESSED BOOTCUT PANTS BLACK",
+        "COTTON KANVAS DISTRESSED BOOTCUT PANTS OFF WHITE",
+        "DAILY PARACHUTE TROUSERS",
+        "MARSO TROUSERS BLACK"
+      ],
+      "calcado": [
+        "CIGGIE CLOG SUEDE COFFEE",
+        "DOOM CHELSEA BOOTS SUEDE BLACK",
+        "DOOM CHELSEA BOOTS LEATHER BLACK",
+        "CIGGIE CLOG SUEDE GREEN"
+      ],
+      "camiseta": [
+        "EVENING SHIRT STRIPPED YELLOW",
+        "EVENING SHIRT BLACK",
+        "PARNAÍBA CHORE SHIRT MILITARY BORDEAUX",
+        "T-SHIRT QUADRO STAMP STANDARD STONED BLACK"
       ],
       "jaqueta": [
         "SHEER ORGANZA JACKET OFF WHITE",
-        "TAILORING LONG COAT MELANGE BEIGE",
-        "TAILORING LONG COAT CHARCOAL"
+        "FUNNEL DETACHABLE OVERCOAT BEIGE",
+        "FUNNEL DETACHABLE OVERCOAT BLACK",
+        "COTTON KANVAS DISTRESSED BLAZER BLACK"
       ],
-      "shorts": [
-        "BLOOMER COTTON SHORTS OFF WHITE",
-        "BLOOMER COTTON SHORTS BLACK",
-        "TAILORING MICROSHORTS MELANGE BEIGE"
-      ],
-      "vestido": [
-        "TAILORING DROPWAIST MICRODRESS MELANGE BEIGE",
-        "TAILORING DROPWAIST MICRODRESS CHARCOAL"
+      "moletom": [
+        "PHILLI KNITTED SWEATER BLACK",
+        "PHILLI KNITTED SWEATER NAVY BLUE",
+        "OMEGA ZIP HOODIE NAVY BLUE",
+        "BUTTON UP ZIPPED HOODIE MELANGE TABACO"
       ],
       "saia": [
         "SHEER ORGANZA PENCIL SKIRT OFF WHITE",
         "SHEER ORGANZA PENCIL SKIRT BLACK"
       ],
-      "acessorio": [
-        "FRINGED BAG CHARM MALBEC",
-        "FRINGED BAG CHARM METALIC GRAPHITE",
-        "FRINGED LEATHER BELT TURQUOISE"
-      ],
-      "calca": [
-        "COTTON KANVAS DISTRESSED BOOTCUT PANTS BLACK",
-        "COTTON KANVAS DISTRESSED BOOTCUT PANTS OFF WHITE",
-        "DAILY PARACHUTE TROUSERS"
-      ],
-      "camiseta": [
-        "EVENING SHIRT STRIPPED YELLOW",
-        "EVENING SHIRT BLACK",
-        "PARNAÍBA CHORE SHIRT MILITARY GREEN"
-      ],
-      "bone": [
-        "SLICED 2.0 DAD HAT OFF WHITE",
-        "SLICED 2.0 DAD HAT MAUVE",
-        "SLICED 2.0 DAD HAT BLACK"
-      ],
-      "moletom": [
-        "OMEGA ZIP HOODIE BLACK",
-        "OMEGA ZIP HOODIE NAVY BLUE",
-        "BUTTON UP ZIPPED HOODIE MELANGE TABACO"
-      ],
-      "calcado": [
-        "DOOM CHELSEA BOOTS SUEDE BLACK",
-        "DOOM CHELSEA BOOTS LEATHER BLACK"
-      ]
-    }
-  },
-  "rapha": {
-    "garments": [
-      "acessorio",
-      "bolsa",
-      "bone",
-      "calca",
-      "camiseta",
-      "shorts",
-      "top"
-    ],
-    "samples": {
-      "acessorio": [
-        "Black Bandana",
-        "AGED BELT",
-        "CHROME BELT"
-      ],
       "shorts": [
-        "JORTS WASHED DENIM",
-        "JORTS LIGHT DENIM",
-        "JORTS WASHED DENIM"
-      ],
-      "calca": [
-        "JORTS LIGHT DENIM",
-        "JORTS WASHED DENIM",
-        "JORTS DIRTY DENIM"
-      ],
-      "camiseta": [
-        "OFF WHITE STRASS SLEEVELESS TEE",
-        "BLACK STRASS SLEEVELESS TEE",
-        "OFF WHITE STRASS BABY TEE"
+        "BLOOMER COTTON SHORTS OFF WHITE",
+        "BLOOMER COTTON SHORTS BLACK",
+        "PARNAIBA SHORTS MILITARY GREEN",
+        "PARNAIBA SHORTS BORDEUAX"
       ],
       "top": [
-        "OFF WHITE STRASS SLEEVELESS TEE",
-        "BLACK STRASS SLEEVELESS TEE",
-        "BLACK TANK TOP"
-      ],
-      "bone": [
-        "RED TRUCKER HAT",
-        "BLUE TRUCKER HAT",
-        "GREEN TRUCKER HAT"
-      ],
-      "bolsa": [
-        "BLACK POCKET BAG",
-        "CAMO POCKET BAG"
+        "LINEN DOUBLE TOP WHITE",
+        "LINEN DOUBLE TOP BLACK",
+        "DAILY PACK LOOSE TANK OFF WHITE",
+        "DAILY PACK LOOSE TANK BLACK"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "reborn": {
     "garments": [
@@ -2514,36 +3384,49 @@
       "camiseta",
       "top"
     ],
+    "pieces": [
+      "babylook",
+      "bolsa",
+      "bone",
+      "calca",
+      "camiseta",
+      "regata",
+      "top"
+    ],
     "samples": {
-      "camiseta": [
-        "BABY TEE REBORN LOGO - OFF WHITE",
-        "Camiseta Pixote",
-        "Camiseta Sin Miedo"
-      ],
-      "calca": [
-        "CALÇA TRAKCSUIT AZUL",
-        "CALÇA TRAKCSUIT AZUL"
-      ],
       "bolsa": [
         "Bolsa Third World"
       ],
+      "bone": [
+        "Boné Pearl"
+      ],
+      "calca": [
+        "CALÇA TRAKCSUIT AZUL"
+      ],
+      "camiseta": [
+        "Camiseta Pixote",
+        "Camiseta Sin Miedo",
+        "Camiseta My Bro’s",
+        "REBORN LOGO TEE - OFF WHITE"
+      ],
       "top": [
         "Regata Reckless Habits"
-      ],
-      "bone": [
-        "Boné Pearl",
-        "Gorro scientist"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "refine": {
     "garments": [
       "camiseta",
       "shorts"
     ],
+    "pieces": [
+      "camiseta",
+      "jorts",
+      "shorts"
+    ],
     "samples": {
       "camiseta": [
-        "CAMISETA BRANCA REFINE BORDADO",
         "CAMISETA BRANCA REFINE BORDADO",
         "CAMISETA PRETA REFINE BORDADO"
       ],
@@ -2551,177 +3434,285 @@
         "Jorts RustEdge Stone",
         "Jorts RustEdge Índigo"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "requiem": {
     "garments": [
-      "acessorio"
+      "acessorio",
+      "calca"
     ],
-    "samples": {}
+    "pieces": [
+      "acessorio",
+      "calca",
+      "pulseira"
+    ],
+    "samples": {
+      "acessorio": [
+        "Bracelet Vessel White",
+        "Bracelet Vessel Silver Croco",
+        "Bracelet Vessel Croco"
+      ],
+      "calca": [
+        "Static Bootcut"
+      ]
+    },
+    "verified_source": "html_cards_retry"
   },
   "sample": {
     "garments": [
-      "bone",
-      "calca",
       "camiseta",
-      "moletom",
-      "shorts",
+      "top"
+    ],
+    "pieces": [
+      "camiseta",
+      "jersey",
+      "regata",
       "top"
     ],
     "samples": {
-      "moletom": [
-        "\"THE S\" Moletom Zíper",
-        "\"ARMY GREEN\" HOODIE",
-        "\"THE S\" Moletom Zíper"
-      ],
-      "shorts": [
-        "\"3S\" BLUE NAVY MESH SHORTS",
-        "\"SPIKE LOGO \" Shorts Mesh Estampado"
-      ],
-      "calca": [
-        "\"ARMY GREEN\" PANTS"
-      ],
       "camiseta": [
-        "\"710 ZAZA\" Camiseta",
-        "\"18CQA\" Camiseta",
-        "\"LASAGNA\" Camiseta"
-      ],
-      "bone": [
-        "\"THE S\" Boné Fitted",
-        "\"SPIKE\" Boné Running"
+        "\"SMPL FC\" Camiseta Jersey",
+        "\"TRIPLE S\" Camiseta"
       ],
       "top": [
         "\"13TH\" Regata Muscle"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "santapeste": {
     "garments": [
+      "moletom"
+    ],
+    "pieces": [
       "moletom"
     ],
     "samples": {
       "moletom": [
         "Moletom Ceifador"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "scorpy": {
     "garments": [
-      "acessorio",
       "bolsa",
-      "calcado",
       "camiseta",
-      "moletom",
       "saia",
-      "shorts",
-      "top",
-      "vestido"
+      "top"
+    ],
+    "pieces": [
+      "babylook",
+      "bolsa",
+      "camisa",
+      "camiseta",
+      "polo",
+      "regata",
+      "saia",
+      "top"
     ],
     "samples": {
-      "saia": [
-        "SAIA SOAD®",
-        "SAIA SOAD®",
-        "SAIA SOAD®"
-      ],
-      "camiseta": [
-        "TUBE TOP SOAD®",
-        "TUBE TOP SOAD®",
-        "TUBE TOP SOAD®"
-      ],
-      "top": [
-        "TUBE TOP SOAD®",
-        "TUBE TOP SOAD®",
-        "TUBE TOP SOAD®"
-      ],
       "bolsa": [
         "BOLSA THE BODY®",
         "BOLSA DENTES®",
-        "BOLSA THE SHINING®"
+        "BOLSA THE SHINING®",
+        "BOLSA PENNYWISE®"
+      ],
+      "camiseta": [
+        "BABY TEE SOAD®",
+        "BABY TEE THE BODY4®",
+        "BABY TEE THE BODY3®",
+        "BABY TEE THE BODY2®"
+      ],
+      "saia": [
+        "SAIA SOAD®",
+        "SAIA THE BODY2®",
+        "SAIA THE BODY®",
+        "SAIA LAURA PALMER®"
+      ],
+      "top": [
+        "TUBE TOP SOAD®",
+        "REGATA TARGET® (BRANCA)",
+        "REGATA TARGET®",
+        "REGATA RED STAR"
       ]
-    }
-  },
-  "sczosix": {
-    "garments": [
-      "acessorio",
-      "bolsa",
-      "bone",
-      "calca",
-      "jaqueta",
-      "shorts"
-    ],
-    "samples": {}
+    },
+    "verified_source": "shopify_json"
   },
   "secta": {
     "garments": [
       "acessorio",
       "calca",
+      "camiseta",
       "jaqueta"
+    ],
+    "pieces": [
+      "acessorio",
+      "cachecol",
+      "calca",
+      "camisa",
+      "camiseta",
+      "cinto",
+      "colar",
+      "jaqueta",
+      "jeans",
+      "pulseira"
     ],
     "samples": {
       "acessorio": [
-        "secta black bracelet"
+        "secta cross pendant \"white sigilism\"",
+        "secta crystal bracelet II",
+        "secta fur belt black",
+        "secta green scarf"
+      ],
+      "calca": [
+        "secta raw denim flare",
+        "secta straight switch flare"
+      ],
+      "camiseta": [
+        "secta essential tee black",
+        "secta henley black",
+        "secta essential tee white",
+        "secta henley pack"
       ],
       "jaqueta": [
-        "secta blackmary jacket"
+        "secta bloodmary jacket"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "sexsymbol": {
     "garments": [
-      "bone"
+      "calca",
+      "camiseta",
+      "moletom",
+      "shorts",
+      "top"
+    ],
+    "pieces": [
+      "babylook",
+      "calca",
+      "camiseta",
+      "cropped",
+      "hoodie",
+      "moletom",
+      "regata",
+      "shorts",
+      "top"
     ],
     "samples": {
-      "bone": [
-        "JAGUAR BEANIE"
+      "calca": [
+        "FLARE JAGUAR S.S"
+      ],
+      "camiseta": [
+        "Baby tee vermelha “gostosas não fod com fascista”",
+        "Baby tee preta “gostosas não fod com fascista”",
+        "Baby tee sex symbol"
+      ],
+      "moletom": [
+        "HOODIE VERMELHO",
+        "HOODIE FUR PRETO"
+      ],
+      "shorts": [
+        "Shorts sex symbol",
+        "SHORTS JAGUAR"
+      ],
+      "top": [
+        "REGATA JAGUAR FEM",
+        "LONG CROPPED JAGUAR"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "shift": {
     "garments": [
       "camiseta"
     ],
-    "samples": {
-      "camiseta": [
-        "SHFTDSNT/NARCISSIST_01:BLACK [BABY] TEE",
-        "SHFTDSNT/NARCISSIST_01:BLACK TEE",
-        "SHFTDSNT/NBA_01:BLACK [BABY] TEE"
-      ]
-    }
-  },
-  "sixthaven": {
-    "garments": [
-      "calca",
-      "camiseta"
+    "pieces": [
+      "babylook",
+      "camiseta",
+      "top"
     ],
     "samples": {
       "camiseta": [
-        "Say No To Sin Tee Black"
-      ],
-      "calca": [
-        "BLOOD LEATHER PANTS"
+        "SHFTDSNT/NBA_01:BLACK [BABY] TEE",
+        "SHFTDSNT/NBA_01:WHITE [BABY] TEE",
+        "SHFTDSNT/NBA_01:RED [BABY] TEE",
+        "SHFTDSNT/NARCISSIST_01:BLACK [BABY] TEE"
       ]
-    }
+    },
+    "verified_source": "woocommerce_json"
+  },
+  "sixthaven": {
+    "garments": [
+      "camiseta",
+      "jaqueta"
+    ],
+    "pieces": [
+      "camiseta",
+      "jaqueta",
+      "puffer"
+    ],
+    "samples": {
+      "camiseta": [
+        "Say No To Sin Tee Black",
+        "Say No To Sin Tee White",
+        "Anxiety Tee",
+        "Addicted Tee"
+      ],
+      "jaqueta": [
+        "Punk Puffer Black"
+      ]
+    },
+    "verified_source": "html_cards_retry"
   },
   "skopos": {
     "garments": [
+      "camiseta"
+    ],
+    "pieces": [
       "camiseta"
     ],
     "samples": {
       "camiseta": [
         "Camiseta Slub Raw Hem"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "soldi": {
     "garments": [
-      "camiseta"
+      "calca",
+      "camiseta",
+      "moletom"
     ],
-    "samples": {}
+    "pieces": [
+      "calca",
+      "camiseta",
+      "hoodie",
+      "moletom"
+    ],
+    "samples": {
+      "calca": [
+        "TRIBAL_SWEATPANTS_01"
+      ],
+      "camiseta": [
+        "MIRACLE_LONGSLEEVE_01",
+        "SKULL_TEE_02",
+        "SKULL_MUSCLE_TEE_01",
+        "FORGED_IN_CHAOS_TEE_01"
+      ],
+      "moletom": [
+        "SOLDIER_HOODIE_01",
+        "TRIBAL_HOODIE_01"
+      ]
+    },
+    "verified_source": "html_cards_retry"
   },
   "sopro": {
     "garments": [
       "acessorio",
-      "bolsa",
       "calca",
       "camiseta",
       "jaqueta",
@@ -2730,50 +3721,70 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "calca",
+      "camisa",
+      "camiseta",
+      "cinto",
+      "cropped",
+      "cueca",
+      "jaqueta",
+      "meia",
+      "moletom",
+      "polo",
+      "regata",
+      "saia",
+      "shorts",
+      "top",
+      "tricot"
+    ],
     "samples": {
-      "calca": [
-        "Calça Desvio",
-        "Calça Desvio",
-        "Calça de Linho Lar"
-      ],
-      "camiseta": [
-        "Camiseta Over Flores de Casa",
-        "Camisa de Linho Tradição",
-        "Camiseta Baby Look Ternura"
-      ],
-      "top": [
-        "Regata Refúgio",
-        "Regata Libre",
-        "Regata Cuerpo"
-      ],
-      "shorts": [
-        "Shorts Poda",
-        "Shorts Vazio",
-        "Shorts Camino"
-      ],
-      "saia": [
-        "Saia Brecha",
-        "Shorts Saia Virada de Jogo"
-      ],
       "acessorio": [
         "Cinto Couro Liso Stans",
         "Cinto Croco Stans",
-        "Meia Bordada Sopro"
+        "Meia Bordada Sopro",
+        "Meia Soquete Sopro"
       ],
-      "bolsa": [
-        "Porta Cartão Stans",
-        "Calça de Sarja Bag Apito"
+      "calca": [
+        "Calça Desvio",
+        "Calça de Alfaiataria Ofício",
+        "Calça de Cotele Treino de Quarta",
+        "Calça de Sarja Camuflada Time da Sopro"
       ],
-      "moletom": [
-        "Moletom Precio",
-        "Regata Machão Oração",
-        "Camiseta Boxy Casitas"
+      "camiseta": [
+        "Camisa de Linho Tradição",
+        "Camiseta Baby Look Ternura",
+        "Camiseta Terra Batida",
+        "Camiseta Cultivo"
       ],
       "jaqueta": [
         "Jaqueta de Cotele Capitão",
         "Jaqueta de Couro Convocação"
+      ],
+      "moletom": [
+        "Moletom Precio",
+        "Moletom Careca Dia de Jogo",
+        "Tricot Torcida Feminina",
+        "Moletom Careca Prorrogação"
+      ],
+      "saia": [
+        "Saia Brecha"
+      ],
+      "shorts": [
+        "Samba Canção Listrada Clara",
+        "Samba Canção Listrada Marinho",
+        "Samba Canção Time da Sopro",
+        "Samba Canção Lucky Boy Azul"
+      ],
+      "top": [
+        "Regata Refúgio",
+        "Regata Libre",
+        "Regata Cuerpo",
+        "Regata Machão Oração"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "sow": {
     "garments": [
@@ -2787,155 +3798,189 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "baggy",
+      "bolsa",
+      "bone",
+      "calca",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "cargo",
+      "casaco",
+      "chapeu",
+      "cropped",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "jorts",
+      "moletom",
+      "polo",
+      "regata",
+      "sapato",
+      "shorts",
+      "top",
+      "tote",
+      "touca",
+      "tricot"
+    ],
     "samples": {
-      "top": [
-        "Adidas Tank (S)",
-        "T-Funk Hi S X Tati - High-Top Skate Shoes (11US)",
-        "Cropped Workwear Jacket"
-      ],
-      "jaqueta": [
-        "ASYM Jacket I",
-        "Reversible Fleece RANSOM - M / L",
-        "Surreal Stretchy Fleece - L"
-      ],
       "bolsa": [
         "Flipside, reversible tote bag (green)",
-        "Flipside, reversible tote bag (grey)",
-        "Flipside, reversible tote bag (blue and white)"
-      ],
-      "camiseta": [
-        "Slate, shirt",
-        "Basecamp, shirt",
-        "Alpenglow, shirt"
-      ],
-      "shorts": [
-        "Sideline, shorts (off-white)",
-        "Sideline, shorts (black)",
-        "Scramble, jeans (blue)"
-      ],
-      "calca": [
-        "Scramble, jeans (blue)",
-        "Scramble, jeans (black)",
-        "Rework, jeans (blue)"
-      ],
-      "moletom": [
-        "Siberia Hills Hoodie - XL (oversized)",
-        "Cargo Hoodie - XL",
-        "Thrashed Crewneck Hoodie - L/XL"
+        "Flipside, reversible tote bag (blue and white)",
+        "Flipside, reversible tote bag (brown)",
+        "Flipside, reversible tote bag (blue)"
       ],
       "bone": [
         "Green Camo Reversible Beanie",
         "Black Camo Reversible Beanie",
-        "Nike SB Dunks Low Bone (11US)"
+        "Nike SB Dunks Low Bone (11US)",
+        "Natural High Dad Hat"
+      ],
+      "calca": [
+        "Scramble, jeans (blue)",
+        "Cargo Hoodie - XL",
+        "BASKETCASE Straight Leg Denim - 44",
+        "VOLCOM TieDye Sweatpants - M"
       ],
       "calcado": [
         "T-Funk Hi S X Tati - High-Top Skate Shoes (11US)",
         "Hogan Shoes (11US)"
+      ],
+      "camiseta": [
+        "Harmony T-shirt",
+        "Without War T-shirt",
+        "Slate, shirt",
+        "Basecamp, shirt"
+      ],
+      "jaqueta": [
+        "Suede Parka - M",
+        "Green Tech Jacket - L",
+        "ASYM Jacket II",
+        "ASYM Jacket I"
+      ],
+      "moletom": [
+        "Siberia Hills Hoodie - XL (oversized)",
+        "Surreal Stretchy Fleece - L",
+        "Thrashed Crewneck Hoodie - L/XL",
+        "OFFWHITE T-Shirt Hoodie - XL (oversized)"
+      ],
+      "shorts": [
+        "Sideline, shorts (off-white)",
+        "Sideline, shorts (black)",
+        "BUTTER Black Jorts - 42",
+        "BUTTER Blue Jorts - 42"
+      ],
+      "top": [
+        "Adidas Tank (S)"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "spice": {
     "garments": [
       "calca",
       "camiseta",
       "jaqueta",
-      "shorts",
-      "top"
+      "shorts"
+    ],
+    "pieces": [
+      "bomber",
+      "calca",
+      "camisa",
+      "camiseta",
+      "jaqueta",
+      "jeans",
+      "shorts"
     ],
     "samples": {
-      "jaqueta": [
-        "'REPLICA' BOMBER JACKET",
-        "'REPLICA' BOMBER JACKET"
-      ],
-      "camiseta": [
-        "'ARAME' REGULAR T-SHIRT",
-        "'FIVE SPICE POWDER' RELAXED TEE",
-        "'TILTED CAR' RELAXED TEE"
-      ],
-      "top": [
-        "'ARAME' REGULAR T-SHIRT"
-      ],
       "calca": [
         "ICE GREEN JEANS - REGULAR FIT",
         "WIDE COTTON TECH PANTS - PRÉ-VENDA"
       ],
+      "camiseta": [
+        "'ARAME' REGULAR T-SHIRT",
+        "'FIVE SPICE POWDER' RELAXED TEE",
+        "'TILTED CAR' RELAXED TEE",
+        "SPICE CONCRETE TECH SHIRT"
+      ],
+      "jaqueta": [
+        "'REPLICA' BOMBER JACKET"
+      ],
       "shorts": [
         "WIDE PLAID SHORTS",
         "WIDE CANVAS SHORTS - OLIVE GREEN",
-        "WIDE CANVAS SHORTS - BLACK"
+        "WIDE CANVAS SHORTS - BLACK",
+        "WIDE COTTON TECH SHORTS - PRÉ VENDA"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "spicyjam": {
     "garments": [
       "bone",
-      "calca",
-      "camiseta",
-      "moletom",
+      "shorts"
+    ],
+    "pieces": [
+      "bermuda",
+      "bone",
       "shorts"
     ],
     "samples": {
-      "shorts": [
-        "BERMUDA 3/4 LONGA &quot;PRETO&quot;",
-        "BERMUDA 3/4 LONGA &quot;XADREZ&quot;",
-        "BERMUDA 3/4 LONGA &quot;RISCA&quot;"
-      ],
       "bone": [
-        "Emblem Denim Dad Cap",
-        "PEACE DADDY CAP &quot;CINZA&quot;",
-        "PEACE DADDY CAP &quot;VERDE&quot;"
+        "PEACE DADDY CAP \"CINZA\"",
+        "PEACE DADDY CAP \"VERDE\"",
+        "DENIM CAP \"AZUL\"",
+        "DENIM CAP \"PRETO\""
       ],
-      "moletom": [
-        "&quot;FLAME&quot; BAGGY HOODIE",
-        "&quot;CITY&quot; BAGGY HOODIE",
-        "&quot;LION&quot; BAGGY HOODIE"
-      ],
-      "calca": [
-        "&quot;FLAME&quot; BAGGY HOODIE",
-        "&quot;CITY&quot; BAGGY HOODIE",
-        "&quot;LION&quot; BAGGY HOODIE"
-      ],
-      "camiseta": [
-        "BOXY POLO LONGA (BRANCA)",
-        "BOXY POLO LONG (PRETA)",
-        "&quot;DESTROY&quot; CAMISETA MOLETOM"
+      "shorts": [
+        "BERMUDA 3/4 LONGA \"RISCA\"",
+        "BERMUDA 3/4 LONGA \"XADREZ\"",
+        "BERMUDA 3/4 LONGA \"PRETO\""
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "stacci": {
     "garments": [
       "acessorio",
       "camiseta",
-      "saia",
-      "top",
-      "vestido"
+      "shorts"
+    ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "camiseta",
+      "colar",
+      "shorts",
+      "top"
     ],
     "samples": {
-      "top": [
-        "Regata Polkadots",
-        "top orquídea"
+      "acessorio": [
+        "colar Brasil"
       ],
       "camiseta": [
-        "T-Shirt Vivienne Westwood",
-        "baby tee cereja do bolo",
-        "Meditating Baby Tee"
+        "Meditating Baby Tee",
+        "Baby Tee Funk",
+        "GAG Baby Tee",
+        "Tiramissyou Baby Tee"
       ],
-      "vestido": [
-        "vestido tulipa negra",
-        "vestido camélia"
-      ],
-      "saia": [
-        "saia dália",
-        "saia mandacaru"
-      ],
-      "acessorio": [
-        "colar flor de estrela"
+      "shorts": [
+        "Mini Shorts Polkadots"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "stlacerda": {
     "garments": [
-      "acessorio",
+      "bolsa",
+      "camiseta",
+      "saia",
+      "shorts",
+      "top",
+      "vestido"
+    ],
+    "pieces": [
       "bolsa",
       "camiseta",
       "saia",
@@ -2944,35 +3989,34 @@
       "vestido"
     ],
     "samples": {
-      "saia": [
-        "Saia Brasília",
-        "Saia Brasília",
-        "Saia São Paulo"
-      ],
-      "top": [
-        "Kit tops",
-        "Kit tops",
-        "Top Minas"
-      ],
-      "shorts": [
-        "Short Avó",
-        "Short Minas",
-        "Mãe Mini Shorts"
+      "bolsa": [
+        "Bolsa Brasília"
       ],
       "camiseta": [
         "Camiseta Sky",
         "Camiseta Earth"
       ],
-      "bolsa": [
-        "Bolsa Brasília",
-        "Bolsa Mãe",
-        "Bolsa Avó"
+      "saia": [
+        "Saia Brasília",
+        "Saia São Paulo",
+        "Saia Earth",
+        "Saia Sky"
+      ],
+      "shorts": [
+        "Mãe Mini Shorts",
+        "Avó Mini Shorts"
+      ],
+      "top": [
+        "Kit tops",
+        "Top Minas",
+        "Top São Paulo",
+        "Top Brasília"
       ],
       "vestido": [
-        "Vestido Sky",
         "Vestido Earth"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "svarchive": {
     "garments": [
@@ -2984,83 +4028,89 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "bone",
+      "calca",
+      "camisa",
+      "camiseta",
+      "cargo",
+      "jaqueta",
+      "moletom",
+      "regata",
+      "shorts",
+      "top",
+      "touca"
+    ],
     "samples": {
+      "bone": [
+        "Cap Maison Ref Taylor 1/1",
+        "Boné Trucker Sv Archive",
+        "Boné Trucker Street Verse",
+        "Boné trucker Sasuske"
+      ],
       "calca": [
-        "Scarlet Venom Shorts",
         "Tactical Cargo Pants",
-        "Blood Red Flare Pants"
+        "Blood Red Flare Pants",
+        "Obsidian Zip Flare Pants",
+        "Calça moletom Street Verse"
+      ],
+      "camiseta": [
+        "Baby look Flirt",
+        "Baby look Bétula",
+        "Baby look Herllraiser",
+        "Baby look your ex's favorite girl"
+      ],
+      "jaqueta": [
+        "Crimson Zip Jacket"
+      ],
+      "moletom": [
+        "moletom playboi carti",
+        "Moletom Justin e Jaden",
+        "Moletom Around the world",
+        "Moletom Vampire"
       ],
       "shorts": [
         "Scarlet Venom Shorts",
         "Acid Python Shorts"
       ],
-      "bone": [
-        "Cap Maison Ref Taylor 1/1",
-        "Boné Trucker Sv Archive",
-        "Boné Trucker Street Verse"
-      ],
-      "camiseta": [
-        "Crimson Zip Jacket",
-        "Boné Trucker Sv Archive",
-        "Boné trucker Sasuske"
-      ],
-      "jaqueta": [
-        "Crimson Zip Jacket",
-        "Camiseta Nascido para matar (Full metal jacket ) 4.0",
-        "Camiseta Nascido para matar (Full metal jacket ) 3.0"
-      ],
-      "moletom": [
-        "moletom playboi carti",
-        "Moletom Justin e Jaden",
-        "Moletom Around the world"
-      ],
       "top": [
         "Regata oversize Jason",
         "Baby look top hot to be your ex",
-        "Regata Suga"
+        "Regata Suga",
+        "Regata Jimin"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "twovariant": {
     "garments": [
-      "bone",
       "calca",
-      "jaqueta",
-      "moletom",
-      "top"
+      "camiseta"
+    ],
+    "pieces": [
+      "calca",
+      "camiseta"
     ],
     "samples": {
-      "moletom": [
-        "hoodie variant sox",
-        "hoodie variant sox",
-        "hoodie variant sox"
-      ],
       "calca": [
-        "utility jeans",
-        "utility jeans",
-        "utility jeans"
+        "WOLF PANTS"
       ],
-      "jaqueta": [
-        "v jacket",
-        "v jacket",
-        "v jacket"
-      ],
-      "bone": [
-        "cap v",
-        "cap v",
-        "cap v"
-      ],
-      "top": [
-        "cropped patchwork",
-        "cropped patchwork",
-        "cropped patchwork"
+      "camiseta": [
+        "CHAMPION T-SHIRT"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "ukio": {
     "garments": [
       "calca",
       "calcado"
+    ],
+    "pieces": [
+      "bota",
+      "calca",
+      "calcado",
+      "jeans"
     ],
     "samples": {
       "calca": [
@@ -3069,12 +4119,12 @@
       "calcado": [
         "Fredie Boots (FEITO SOB ENCOMENDA)"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "ums": {
     "garments": [
       "acessorio",
-      "bolsa",
       "bone",
       "calca",
       "calcado",
@@ -3084,65 +4134,95 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "anel",
+      "babylook",
+      "blazer",
+      "bomber",
+      "bone",
+      "bota",
+      "calca",
+      "calcado",
+      "camisa",
+      "camiseta",
+      "cargo",
+      "carteira",
+      "cinto",
+      "colar",
+      "corrente",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "moletom",
+      "pulseira",
+      "regata",
+      "shorts",
+      "top",
+      "touca"
+    ],
     "samples": {
       "acessorio": [
-        "MINI GHOSTFACE CHAIN",
         "MINI CROWN OF THORN 1000000 GHOSTFACE CHAIN",
-        "MINI GHOSTFACE CHAIN"
-      ],
-      "jaqueta": [
-        "REVERSIBLE PATCH WORK LEATHER BOMBER JACKET",
-        "GREY FLANNEL BLAZER",
-        "WHITE BULLET V-NECK JACKET - UMS 458-LL X AMORTRASH"
+        "MINI GHOSTFACE CHAIN",
+        "MINI CROWN OF THORN GHOSTFACE CHAIN",
+        "TEMPLAR CROSS CHAIN"
       ],
       "bone": [
         "CRUCIFIX MAGENTA BEANIE",
         "CRUCIFIX PURPLE BEANIE",
-        "CRUCIFIX TIFFANY BEANIE"
+        "CRUCIFIX TIFFANY BEANIE",
+        "CRUCIFIX WHITE BEANIE"
+      ],
+      "calca": [
+        "EMO GOTH CARGO PANTS",
+        "GREY FLANNEL PANTS",
+        "DAGGERS CARGO PANTS",
+        "WHITE ZIPER CARGO PANTS - UMS 458-LL X AMORTRASH"
       ],
       "calcado": [
         "RED HIKING BOOTS",
         "TIFFANY HIKING BOOTS",
-        "WHITE HIKING BOOTS"
+        "WHITE HIKING BOOTS",
+        "BLACK HIKING BOOTS"
       ],
       "camiseta": [
         "MOTION TSHIRT",
         "GABRIEL PORTRAIT TSHIRT",
-        "ULISSES PORTRAIT TSHIRT"
+        "ULISSES PORTRAIT TSHIRT",
+        "TRIBAL GHOSTFACE"
       ],
-      "calca": [
-        "CRUCIFIX JEANS TRUCKER CAP",
-        "EMO GOTH CARGO PANTS",
-        "GREY FLANNEL PANTS"
+      "jaqueta": [
+        "GREY FLANNEL BLAZER",
+        "WHITE BULLET V-NECK JACKET - UMS 458-LL X AMORTRASH",
+        "NAVY CAMO TRUCKER JACKET",
+        "CARPENTER SNOW WOODLAND JACKET"
+      ],
+      "moletom": [
+        "DAGGERS DOUBLE-ZIP HOODIE",
+        "BLACK DESTROYED DOUBLE-ZIP HOODIE",
+        "PINK DESTROYED DOUBLE-ZIP HOODIE",
+        "SNOW CAMO HOODIE"
+      ],
+      "shorts": [
+        "BALLHOG MESH SHORTS",
+        "BLACK MULTI-POCKET CARGO SHORTS",
+        "DENIM MULTI-POCKET CARGO SHORTS",
+        "[PRÉ VENDA] BASKETBALL WHITE SHORTS - UMS 458-LL x FEMZOR"
       ],
       "top": [
         "FUCKOUT TANK TOP",
         "SKULL TANK TOP",
         "BASIC TANK TOP"
-      ],
-      "moletom": [
-        "DAGGERS DOUBLE-ZIP HOODIE",
-        "BLACK DESTROYED DOUBLE-ZIP HOODIE",
-        "PINK DESTROYED DOUBLE-ZIP HOODIE"
-      ],
-      "shorts": [
-        "BALLHOG MESH SHORTS",
-        "BLACK MULTI-POCKET CARGO SHORTS",
-        "DENIM MULTI-POCKET CARGO SHORTS"
-      ],
-      "bolsa": [
-        "UMS458-LL WALLET CHAIN",
-        "SQUARE CROSS WALLET CHAIN",
-        "SKULL WALLET CHAIN"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "ung": {
     "garments": [
       "acessorio",
       "bolsa",
       "bone",
-      "calca",
       "camiseta",
       "jaqueta",
       "moletom",
@@ -3150,185 +4230,201 @@
       "shorts",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "bolsa",
+      "bone",
+      "camiseta",
+      "carteira",
+      "hoodie",
+      "jaqueta",
+      "jeans",
+      "jorts",
+      "moletom",
+      "pochete",
+      "regata",
+      "saia",
+      "shorts",
+      "top",
+      "touca",
+      "tricot"
+    ],
     "samples": {
-      "bolsa": [
-        "carteira calça :)",
-        "ung belt bag",
-        "carteira calça :)"
-      ],
-      "calca": [
-        "carteira calça :)",
-        "carteira calça :)"
-      ],
-      "jaqueta": [
-        "misprint jacket",
-        "misprint jacket"
-      ],
-      "shorts": [
-        "lucky cat shorts - preto",
-        "lucky cat shorts - off white",
-        "pink jorts"
-      ],
-      "camiseta": [
-        "daydream long sleeve",
-        "baby tee stay unseen",
-        "daydream long sleeve"
-      ],
-      "saia": [
-        "grey mini skirt",
-        "mini denim skirt"
-      ],
       "acessorio": [
-        "ung belt bag"
+        "carteira calça :)"
       ],
-      "moletom": [
-        "unseen hoodie"
+      "bolsa": [
+        "ung belt bag"
       ],
       "bone": [
         "pink pony beanie - rosa",
         "little guardians beanie - amarelo"
       ],
+      "camiseta": [
+        "baby tee stay unseen",
+        "baby tee not that deep",
+        "baby tee yellow star",
+        "not replaceable baby tee"
+      ],
+      "jaqueta": [
+        "misprint jacket"
+      ],
+      "moletom": [
+        "tricot stay unseen",
+        "unseen hoodie"
+      ],
+      "saia": [
+        "grey mini skirt",
+        "mini denim skirt"
+      ],
+      "shorts": [
+        "lucky cat shorts - cinza",
+        "pink jorts",
+        "lucky cat shorts - preto",
+        "lucky cat shorts - off white"
+      ],
       "top": [
         "bubble tank top"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "unselfishlover": {
     "garments": [
       "calca",
-      "camiseta",
+      "jaqueta",
+      "saia",
+      "top",
+      "vestido"
+    ],
+    "pieces": [
+      "calca",
+      "casaco",
       "jaqueta",
       "saia",
       "top",
       "vestido"
     ],
     "samples": {
-      "vestido": [
-        "Cowboy's Tears Dress - Red & Pink",
-        "‘May - Flower’ dress - Sample sale",
-        "‘Paris 1985’ dress - Sample sale"
+      "calca": [
+        "Estrelar trousers - Blue",
+        "Anytime Cowboy trousers - Aubergine",
+        "Faux Real x Unselfish Lover  - Trousers",
+        "Faux Real Lavender Trousers"
       ],
       "jaqueta": [
         "Anemone jacket - Sample sale",
         "Anemone Set",
-        "Anemone Jacket - Forest Green"
-      ],
-      "top": [
-        "Virgínia Plain Top - Yellow",
-        "Virgínia Plain Top - Green",
-        "Virgínia Plain Top - brown"
+        "Anemone Jacket - Forest Green",
+        "Anemone Jacket"
       ],
       "saia": [
         "Cheree Skirt - Sage Green Plaid",
         "1973 Skirt",
-        "Ellie skirt - Black"
+        "Ellie skirt - Black",
+        "Fire Spirit Skirt - Cherry Red & Lilac"
       ],
-      "calca": [
-        "Estrelar trousers - Blue",
-        "Anytime Cowboy trousers - Aubergine",
-        "Faux Real x Unselfish Lover  - Trousers"
+      "top": [
+        "Virgínia Plain Top - Yellow",
+        "Virgínia Plain Top - Green",
+        "Virgínia Plain Top - brown",
+        "Virginia Plain top"
       ],
-      "camiseta": [
-        "Cowboy’s Tears - Forest green",
-        "Cademar Velvet Dress"
+      "vestido": [
+        "‘May - Flower’ dress - Sample sale",
+        "‘Paris 1985’ dress - Sample sale",
+        "Dance at Bougival dress - Sample sale",
+        "Hydrangea dress - Sample sale"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "velvet": {
     "garments": [
       "acessorio",
       "camiseta",
+      "shorts"
+    ],
+    "pieces": [
+      "acessorio",
+      "babylook",
+      "camiseta",
+      "cueca",
+      "meia",
       "shorts",
       "top"
     ],
     "samples": {
+      "acessorio": [
+        "Meia 7/8 Horsy"
+      ],
       "camiseta": [
-        "Regular Tee Pretty Sober",
         "Baby Tee Angelical Wings",
-        "Baby Tee Click to Download"
+        "Baby Tee Click to Download",
+        "Baby Tee Prescription Meds",
+        "BABY TEE PONY STAR"
       ],
       "shorts": [
         "Boxer Shorts Angelical Wings",
         "Boxer Shorts Click to Download",
         "Shorts Pony Star"
-      ],
-      "acessorio": [
-        "Meia 7/8 Horsy"
-      ],
-      "top": [
-        "Tank Top Girls vs. Nerds"
       ]
-    }
+    },
+    "verified_source": "html_cards_retry"
   },
   "ventana": {
     "garments": [
-      "acessorio",
       "bolsa",
-      "bone",
       "calca",
       "camiseta",
       "jaqueta",
-      "moletom",
       "saia",
-      "shorts",
-      "top",
+      "vestido"
+    ],
+    "pieces": [
+      "blazer",
+      "blusa",
+      "bolsa",
+      "calca",
+      "camisa",
+      "camiseta",
+      "jaqueta",
+      "jeans",
+      "polo",
+      "saia",
       "vestido"
     ],
     "samples": {
+      "bolsa": [
+        "BOLSA ATRAVESSA VENTANA®"
+      ],
+      "calca": [
+        "Calça Cortina e Jeans",
+        "Calça RWK couro"
+      ],
       "camiseta": [
-        "Polo Cinza Mescla",
-        "CAMISA VNTA RWK",
-        "VESTIDO CAMISA FRONT"
+        "Polo Ventana",
+        "Camisa Golão Verão Ventana®",
+        "Camiseta Off com Off Ventana®",
+        "Camiseta Marrom Ventana®"
       ],
       "jaqueta": [
-        "Blazer Crochê e Xadrez",
-        "Blazer suéter RWK",
-        "BLAZER CROCHê e xadrez"
+        "BLAZER CROCHê e xadrez",
+        "Blazer Silk Ventana® Preto",
+        "Blazer Silk Ventana® Xadrez"
+      ],
+      "saia": [
+        "3 em 1. Vestido/blusa/saia"
       ],
       "vestido": [
         "Vestido crochê flor",
         "Vestido crochê e sanfona",
-        "3 em 1. Vestido/blusa/saia"
-      ],
-      "saia": [
-        "3 em 1. Vestido/blusa/saia",
-        "Brasil Ventana Cup skirt",
-        "Camisa golão Bi"
-      ],
-      "calca": [
-        "calça balão xá",
-        "Moletom Jeans Patchwork",
-        "Calça Larga sobras"
-      ],
-      "top": [
-        "REGATA VENTANA XÁ",
-        "Corset Over ilhós Ventana®",
-        "Top bordado Ventana®"
-      ],
-      "shorts": [
-        "SHORT XÁ",
-        "Short Sanfona Ventana",
-        "Mini shortinho retalhos"
-      ],
-      "moletom": [
-        "Moletom estonado Ventana",
-        "Moletom Jeans Patchwork",
-        "Moletom Ventana® cinza crochê"
-      ],
-      "bone": [
-        "Gorro Utensílio de Cozinha 26",
-        "Gorro Capa de  Filtro",
-        "Gorro Utensílio de Cozinha"
-      ],
-      "bolsa": [
-        "Bolsa Tapeçaria Ventana®",
-        "Bolsa Tapete e Cinto",
-        "Bolsa cachecol"
-      ],
-      "acessorio": [
-        "Bolsa Tapete e Cinto"
+        "Vestido vovó cortina",
+        "VESTIDO CAMISETA VENTANA"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "viga": {
     "garments": [
@@ -3336,23 +4432,37 @@
       "bolsa",
       "calcado"
     ],
+    "pieces": [
+      "acessorio",
+      "bolsa",
+      "bota",
+      "calcado",
+      "carteira",
+      "cinto",
+      "sapato",
+      "tote"
+    ],
     "samples": {
+      "acessorio": [
+        "VIGA Wallet Coffee",
+        "Money Pocket Wallet Classic Black",
+        "Money Pocket Wallet Coffee",
+        "Money Pocket Wallet Pine Nut"
+      ],
       "bolsa": [
+        "Rivet Bag Black",
         "Rivet Bag Pine Nut",
-        "Mini Mom’s Bag Sand",
-        "Rivet Bag Black"
+        "Handbag Black \"Coração do companheiro\"",
+        "Ecobag Deep Blue"
       ],
       "calcado": [
         "Clog Mule Soft Gray",
         "Clog Mule Black",
-        "Derby Black \"Pensamentos Idos\""
-      ],
-      "acessorio": [
-        "Tresse Belt Olive Black",
-        "Stoned Belt",
-        "Pine Nut Tresse Belt"
+        "Derby Black \"Pensamentos Idos\"",
+        "Derby Wide Toe Olive Black"
       ]
-    }
+    },
+    "verified_source": "shopify_json"
   },
   "vilela": {
     "garments": [
@@ -3363,48 +4473,55 @@
       "jaqueta",
       "top"
     ],
+    "pieces": [
+      "acessorio",
+      "bolsa",
+      "bota",
+      "calcado",
+      "camiseta",
+      "jaqueta",
+      "meia",
+      "mochila",
+      "tenis",
+      "top"
+    ],
     "samples": {
-      "calcado": [
-        "Coturno Vilela Boots Infantil Ziper - Preto",
-        "Coturno Vilela Boots Cano Alto Com 5 Fivelas - Preto",
-        "Coturno Vilela Boots Cano Mdio Costura No Bico - Preto"
-      ],
-      "top": [
-        "Tnis Mad Rats Hi Top - Preto",
-        "Top Calvin Klein Arco-ris - Preto",
-        "Tnis Mad Rats Hi Top - Preto"
-      ],
-      "camiseta": [
-        "Camiseta Stamp AC/DC Power Up PC014",
-        "Camiseta Stamp AC/DC Back In Black TS752",
-        "Camiseta Stamp AC/DC Power Up PC014"
-      ],
       "acessorio": [
-        "Meia Lupo Infantil Disney - Rapunzel 02300-285-5500R",
-        "Meia Lupo Infantil Disney - Rapunzel 02300-285-5500R",
         "Meia Lupo Infantil Disney - Rapunzel 02300-285-5500R"
       ],
       "bolsa": [
         "Mochila Jansport Disney High Stakes Super Cute Minnie - Rosa",
-        "Mochila Jansport Disney High Stakes Florest Camp",
-        "Mochila Jansport Disney High Stakes Super Cute Minnie - Rosa"
+        "Mochila Jansport Disney High Stakes Florest Camp"
+      ],
+      "calcado": [
+        "Coturno Vilela Boots Infantil Ziper - Preto",
+        "Coturno Vilela Boots Cano Alto Com 5 Fivelas - Preto",
+        "Coturno Vilela Boots Cano Mdio Costura No Bico - Preto",
+        "Tnis Mad Rats Hi Top - Preto"
+      ],
+      "camiseta": [
+        "Camiseta Stamp AC/DC Power Up PC014",
+        "Camiseta Stamp AC/DC Back In Black TS752"
       ],
       "jaqueta": [
         "Jaqueta Mitts Couro Liso Masculino - Preto",
         "Jaqueta Mitts Couro Liso Feminino - Preto",
         "Jaqueta Mitts Couro Retalhos Masculino - Preto"
+      ],
+      "top": [
+        "Top Calvin Klein Arco-ris - Preto"
       ]
-    }
-  },
-  "vinegar": {
-    "garments": [
-      "acessorio"
-    ],
-    "samples": {}
+    },
+    "verified_source": "reclassified_samples"
   },
   "vscwear": {
     "garments": [
       "acessorio",
+      "jaqueta"
+    ],
+    "pieces": [
+      "acessorio",
+      "chaveiro",
       "jaqueta"
     ],
     "samples": {
@@ -3414,16 +4531,21 @@
       "jaqueta": [
         "Jaqueta Crimson Cross Unissex"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   },
   "wordly": {
     "garments": [
+      "bolsa"
+    ],
+    "pieces": [
       "bolsa"
     ],
     "samples": {
       "bolsa": [
         "Bolsa Blommor Martins 2.0"
       ]
-    }
+    },
+    "verified_source": "reclassified_samples"
   }
 }

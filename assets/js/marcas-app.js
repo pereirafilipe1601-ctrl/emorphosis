@@ -11,7 +11,6 @@
 
   let brandsData = [];
   let activeFilter = "all";
-  let activeGarment = "all";
   let searchQuery = "";
   let currentSubtab = "catalogo";
 
@@ -939,10 +938,35 @@
     }
   }
 
+  function normalizeSearchText(str) {
+    return String(str || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9@._\-\s]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function tokenMatchesGarment(garmentTokens, term) {
+    if (!term || !garmentTokens.length) return false;
+    const candidates = [term];
+    if (term.length >= 4 && term.endsWith("s")) candidates.push(term.slice(0, -1));
+    if (term.length >= 5 && term.endsWith("es")) candidates.push(term.slice(0, -2));
+    if (term === "aneis") candidates.push("anel");
+    if (term === "moletons") candidates.push("moletom");
+    if (term === "macacoes") candidates.push("macacao");
+    return garmentTokens.some((tok) =>
+      candidates.some((c) => tok === c || (c.length >= 3 && tok.startsWith(c)))
+    );
+  }
+
   function applyCatalogFilter() {
     sortCatalogGridDom();
     const cards = document.querySelectorAll("#brands-grid .brand-card");
-    const q = searchQuery.trim().toLowerCase();
+    const rawQ = searchQuery.trim();
+    const qNorm = normalizeSearchText(rawQ);
+    const qTerms = qNorm ? qNorm.split(/\s+/).filter(Boolean) : [];
     const lang = i18n().getLang();
     const isSliderActive = sliderMaxPrice < SLIDER_NO_LIMIT;
     const hasAnyPriceFilter =
@@ -953,9 +977,10 @@
     let sumVisibleAvg = 0;
 
     cards.forEach((el) => {
-      const nameStr = el.getAttribute("data-name") || "";
+      const nameNorm = normalizeSearchText(el.getAttribute("data-name") || "");
       const catStr = el.getAttribute("data-categories") || "";
-      const garmentAttr = el.getAttribute("data-garments") || "";
+      const catNorm = normalizeSearchText(catStr);
+      const garmentAttr = normalizeSearchText(el.getAttribute("data-garments") || "");
       const garmentTokens = garmentAttr ? garmentAttr.split(/\s+/).filter(Boolean) : [];
       const minRaw = el.getAttribute("data-min-price");
       const avgRaw = el.getAttribute("data-avg-price");
@@ -965,14 +990,21 @@
       const avgPrice = hasPrice ? parseFloat(avgRaw) : null;
 
       const matchSearch =
-        !q || nameStr.includes(q) || catStr.includes(q) || garmentAttr.includes(q);
+        !qTerms.length ||
+        qTerms.every((term) => {
+          const clean = term.replace(/^@+/, "");
+          if (!clean) return true;
+          return (
+            nameNorm.includes(clean) ||
+            catNorm.includes(clean) ||
+            tokenMatchesGarment(garmentTokens, clean)
+          );
+        });
       const matchCat = activeFilter === "all" || catStr.includes(activeFilter);
-      const matchGarment =
-        activeGarment === "all" || garmentTokens.includes(activeGarment);
       const matchSlider = !isSliderActive || (hasPrice && minPrice <= sliderMaxPrice);
       const matchAvg = matchesAvgTier(avgPrice, hasPrice, activeAvgTier);
 
-      if (matchSearch && matchCat && matchGarment && matchSlider && matchAvg) {
+      if (matchSearch && matchCat && matchSlider && matchAvg) {
         el.style.display = "";
         visibleCount++;
         if (hasPrice && avgPrice !== null) {
@@ -984,28 +1016,25 @@
       }
     });
 
-    const garmentStatusEl = document.getElementById("garment-filter-status");
-    const garmentClearBtn = document.getElementById("garment-filter-clear-btn");
-    if (garmentStatusEl) {
-      const lang = window.EmorphosisI18n ? window.EmorphosisI18n.getLang() : "pt";
-      if (activeGarment === "all") {
-        garmentStatusEl.textContent =
-          lang === "en"
-            ? `${visibleCount} brand(s) shown`
-            : `${visibleCount} marca(s) exibida(s)`;
+    const hintWrap = document.getElementById("search-match-hint");
+    const hintText = document.getElementById("search-hint-text");
+    if (hintWrap && hintText) {
+      if (!rawQ) {
+        hintWrap.hidden = true;
       } else {
-        const activeBtn = document.querySelector(`.garment-pill[data-garment="${activeGarment}"]`);
-        const lbl = activeBtn
-          ? (activeBtn.querySelector(".garment-pill-name")?.textContent || activeGarment).trim()
-          : activeGarment.toUpperCase();
-        garmentStatusEl.textContent =
-          lang === "en"
-            ? `${visibleCount} brand(s) with ${lbl}`
-            : `${visibleCount} marca(s) com ${lbl}`;
+        hintWrap.hidden = false;
+        if (visibleCount === 0) {
+          hintText.textContent =
+            lang === "en"
+              ? `No brands found for "${rawQ}"`
+              : `Nenhuma marca encontrada para "${rawQ}"`;
+        } else {
+          hintText.textContent =
+            lang === "en"
+              ? `${visibleCount} brand(s) found for "${rawQ}"`
+              : `${visibleCount} marca(s) encontrada(s) para "${rawQ}"`;
+        }
       }
-    }
-    if (garmentClearBtn) {
-      garmentClearBtn.hidden = activeGarment === "all";
     }
 
     const countEl = document.getElementById("brand-count");
@@ -1149,36 +1178,14 @@
       });
     }
 
-    const resetGarmentState = () => {
-      activeGarment = "all";
-      document.querySelectorAll(".garment-pill").forEach((p) => {
-        const isAll = (p.getAttribute("data-garment") || "all") === "all";
-        p.classList.toggle("active", isAll);
-        p.setAttribute("aria-pressed", isAll ? "true" : "false");
-      });
-    };
-
-    document.querySelectorAll(".garment-pill").forEach((pill) => {
-      pill.addEventListener("click", () => {
-        const chosen = pill.getAttribute("data-garment") || "all";
-        if (chosen !== "all" && activeGarment === chosen) {
-          resetGarmentState();
-        } else {
-          activeGarment = chosen;
-          document.querySelectorAll(".garment-pill").forEach((p) => {
-            const isThis = (p.getAttribute("data-garment") || "all") === activeGarment;
-            p.classList.toggle("active", isThis);
-            p.setAttribute("aria-pressed", isThis ? "true" : "false");
-          });
+    const searchHintClear = document.getElementById("search-hint-clear");
+    if (searchHintClear) {
+      searchHintClear.addEventListener("click", () => {
+        searchQuery = "";
+        if (searchInput) {
+          searchInput.value = "";
+          searchInput.focus();
         }
-        applyCatalogFilter();
-      });
-    });
-
-    const garmentClearBtn = document.getElementById("garment-filter-clear-btn");
-    if (garmentClearBtn) {
-      garmentClearBtn.addEventListener("click", () => {
-        resetGarmentState();
         applyCatalogFilter();
       });
     }
@@ -2550,7 +2557,7 @@
   // ==========================================================================
   async function loadBrands() {
     try {
-      const res = await fetch("assets/data/marcas.json?v=20261205b");
+      const res = await fetch("assets/data/marcas.json?v=20261205d");
       if (res.ok) {
         brandsData = await res.json();
       }

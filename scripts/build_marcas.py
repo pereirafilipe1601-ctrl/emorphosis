@@ -23,7 +23,7 @@ UNLINKED_DIR = ROOT / "database" / "imagens_sem_link"
 PRICE_PATH = ROOT / "database" / "brand_prices.json"
 LOCATION_PATH = ROOT / "database" / "brand_locations.json"
 GARMENTS_PATH = ROOT / "database" / "garments_catalog.json"
-ASSET_VER = "20261205c"
+ASSET_VER = "20261205d"
 
 GARMENT_SPECS = [
     ("saia", "SAIA", "garment.saia"),
@@ -40,19 +40,71 @@ GARMENT_SPECS = [
     ("acessorio", "ACESSÓRIOS", "garment.acessorio"),
 ]
 GARMENT_LABEL_PT = {k: lbl for k, lbl, _ in GARMENT_SPECS}
-GARMENT_SEARCH_ALIASES = {
-    "saia": "saia skirt",
-    "vestido": "vestido dress",
-    "top": "top cropped regata tank corset",
-    "camiseta": "camiseta camisa tee t-shirt",
-    "moletom": "moletom hoodie sweatshirt",
-    "jaqueta": "jaqueta casaco blazer jacket coat",
-    "calca": "calca calça pants trousers jeans cargo",
-    "shorts": "shorts bermuda",
-    "bone": "bone boné cap beanie touca balaclava hat",
-    "bolsa": "bolsa bag tote backpack mochila",
-    "calcado": "calcado calçado bota boots sneaker tenis derby",
-    "acessorio": "acessorio acessórios jewelry joalheria cinto colar anel",
+# Exact 1-to-1 per-piece synonym expansion (PT + EN, accent-free normalized).
+# Avoids cross-piece leakage (e.g. a brand with only "regata" won't match "corset").
+PIECE_SYNONYMS: dict[str, str] = {
+    "saia": "saia saias minisaia skirt skirts",
+    "vestido": "vestido vestidos dress dresses",
+    "macacao": "macacao macacoes macaquinho jumpsuit jardineira romper",
+    "calca": "calca calcas pant pants trouser trousers",
+    "jeans": "jeans denim",
+    "cargo": "cargo",
+    "baggy": "baggy",
+    "shorts": "short shorts",
+    "bermuda": "bermuda bermudas",
+    "jorts": "jort jorts",
+    "cueca": "cueca cuecas boxer",
+    "jaqueta": "jaqueta jaquetas jacket jackets",
+    "casaco": "casaco casacos coat coats sobretudo trench parka",
+    "blazer": "blazer blazers",
+    "puffer": "puffer",
+    "bomber": "bomber",
+    "colete": "colete coletes vest",
+    "cardigan": "cardigan cardiga",
+    "kimono": "kimono",
+    "moletom": "moletom moletons sweatshirt crewneck blusao fleece",
+    "hoodie": "hoodie hoodies canguru moletom",
+    "tricot": "tricot trico sueter sweater knit knitwear",
+    "camiseta": "camiseta camisetas tee tees tshirt t-shirt",
+    "camisa": "camisa camisas camisao shirt shirts",
+    "polo": "polo",
+    "jersey": "jersey",
+    "blusa": "blusa blusas",
+    "babylook": "babylook babytee",
+    "regata": "regata regatas tank tanktop",
+    "cropped": "cropped crop",
+    "corset": "corset corpete bustier",
+    "body": "body bodysuit",
+    "top": "top tops",
+    "bone": "bone bones cap caps trucker",
+    "touca": "touca toucas beanie gorro",
+    "balaclava": "balaclava",
+    "chapeu": "chapeu chapeus hat bucket boina",
+    "bucket": "bucket",
+    "bolsa": "bolsa bolsas bag bags ecobag",
+    "mochila": "mochila mochilas backpack",
+    "pochete": "pochete pochetes",
+    "tote": "tote ecobag",
+    "calcado": "calcado calcados footwear",
+    "bota": "bota botas boot boots coturno",
+    "tenis": "tenis sneaker sneakers",
+    "sapato": "sapato sapatos shoe shoes loafer derby mocassim mule",
+    "sandalia": "sandalia sandalias chinelo slide papete",
+    "acessorio": "acessorio acessorios accessories joalheria jewelry",
+    "anel": "anel aneis ring rings",
+    "colar": "colar colares necklace choker",
+    "corrente": "corrente correntes chain chainmail",
+    "brinco": "brinco brincos earring earrings earcuff",
+    "pulseira": "pulseira pulseiras bracelete bracelet",
+    "cinto": "cinto cintos belt belts",
+    "oculos": "oculos sunglasses eyewear",
+    "meia": "meia meias sock socks",
+    "luva": "luva luvas glove gloves",
+    "gravata": "gravata gravatas tie",
+    "chaveiro": "chaveiro chaveiros keychain",
+    "carteira": "carteira carteiras wallet",
+    "cachecol": "cachecol scarf",
+    "bandana": "bandana lenco",
 }
 
 MAPPING: dict[str, tuple[str, str, str]] = {
@@ -392,6 +444,11 @@ def main() -> None:
             if isinstance(g_entry, dict)
             else (g_entry if isinstance(g_entry, list) else [])
         )
+        g_pieces = (
+            g_entry.get("pieces", g_list)
+            if isinstance(g_entry, dict)
+            else g_list
+        )
         g_samples = g_entry.get("samples", {}) if isinstance(g_entry, dict) else {}
 
         brands.append(
@@ -405,6 +462,7 @@ def main() -> None:
                 "categories": cats,
                 "vibes": vibes,
                 "garments": g_list,
+                "garment_pieces": g_pieces,
                 "garment_samples": g_samples,
                 "price_found": found_price,
                 "min_price": min_p,
@@ -444,54 +502,20 @@ def main() -> None:
     cnt_600 = sum(1 for b in brands if b["price_found"] and b["avg_price"] is not None and 350 < b["avg_price"] <= 600)
     cnt_over_600 = sum(1 for b in brands if b["price_found"] and b["avg_price"] is not None and b["avg_price"] > 600)
 
-    g_counts = {k: sum(1 for b in brands if k in b["garments"]) for k, _, _ in GARMENT_SPECS}
-    garment_pill_buttons = [
-        (
-            f'<button type="button" class="garment-pill active" data-garment="all" aria-pressed="true">'
-            f'<span class="garment-pill-name" data-i18n="garment.all">TODAS</span>'
-            f'<span class="garment-pill-count">({len(brands)})</span></button>'
-        )
-    ]
-    for g_key, g_lbl, g_i18n in GARMENT_SPECS:
-        cnt = g_counts.get(g_key, 0)
-        if cnt <= 0:
-            continue
-        garment_pill_buttons.append(
-            f'<button type="button" class="garment-pill" data-garment="{g_key}" aria-pressed="false">'
-            f'<span class="garment-pill-name" data-i18n="{g_i18n}">{html.escape(g_lbl)}</span>'
-            f'<span class="garment-pill-count">({cnt})</span></button>'
-        )
-    garment_pills_joined = "\n            ".join(garment_pill_buttons)
-    garment_filter_html = f"""
-        <div class="garment-filter-wrap" id="garment-filter-wrap" role="region" aria-label="Filtro por tipo de peça ou roupa">
-          <div class="garment-filter-header">
-            <div class="garment-filter-titles">
-              <span class="garment-filter-label" data-i18n="garment.label">FILTRAR POR PEÇA / ROUPA:</span>
-              <span class="garment-filter-sub" data-i18n="garment.sub">Mostra marcas que possuem esta peça no catálogo</span>
-            </div>
-            <div class="garment-filter-meta">
-              <span class="garment-filter-status" id="garment-filter-status">{len(brands)} marca(s) exibida(s)</span>
-              <button type="button" class="garment-clear-btn" id="garment-filter-clear-btn" data-i18n="garment.clear" hidden>Limpar peça</button>
-            </div>
-          </div>
-          <div class="garment-pills" id="garment-pills">
-            {garment_pills_joined}
-          </div>
-        </div>"""
-
     # Grid 3xN direto (<a class="brand-card"> dentro de .brands-grid, com ícone de info no canto inferior esquerdo)
     cards = []
     for idx, b in enumerate(brands):
         cat_str = " ".join(b["categories"])
         g_list = b["garments"]
+        g_pieces = b.get("garment_pieces") or g_list
         g_attr_str = " ".join(
             sorted(
                 set(
-                    g_list
+                    list(g_pieces)
                     + [
                         tok
-                        for g in g_list
-                        for tok in GARMENT_SEARCH_ALIASES.get(g, "").split()
+                        for p in g_pieces
+                        for tok in PIECE_SYNONYMS.get(p, p).split()
                     ]
                 )
             )
@@ -634,12 +658,16 @@ def main() -> None:
               type="search"
               id="brand-search"
               class="catalog-search-lg"
-              placeholder="Buscar marca ou @instagram..."
+              placeholder="Buscar marca, @instagram ou peça (ex: saia, jaqueta, boné, bota)..."
               data-i18n-placeholder="marcas.search_placeholder"
               autocomplete="off"
             />
             <span class="brand-count" id="brand-count">{len(brands)}</span>
           </div>
+        </div>
+        <div class="search-match-hint" id="search-match-hint" hidden>
+          <span class="search-hint-text" id="search-hint-text"></span>
+          <button type="button" class="search-hint-clear" id="search-hint-clear" data-i18n="marcas.search_clear">Limpar</button>
         </div>
 
         <!-- Menu Expansível ("Três Riscos"): Modos (Catálogo / Quiz / Fit Lab) + Separação + Filtros -->
@@ -680,7 +708,6 @@ def main() -> None:
 
       <!-- SUB-ABA 1: CATÁLOGO 3xN + BARRA LATERAL MINIMIZÁVEL DE PREÇO & MÉDIA -->
       <section id="subview-catalogo" class="subview-section">
-        {garment_filter_html}
         <!-- Barra Lateral de Filtro de Preço e Média (Pode ser Minimizada e Maximizada) -->
         <div class="price-sidebar-wrap" id="price-sidebar-wrap">
           <!-- Botão / Aba Lateral quando Minimizada (para Maximizar) -->

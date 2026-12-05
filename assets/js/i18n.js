@@ -19,7 +19,8 @@
       "marcas.tab_catalog": "CATÁL0G0 (149)",
       "marcas.tab_quiz": "QU1Z GRINGA → BR",
       "marcas.tab_collections": "C0L3ÇÕ3S & F1T LAB",
-      "marcas.search_placeholder": "Buscar marca ou @instagram...",
+      "marcas.search_placeholder": "Buscar marca, @instagram ou peça (ex: saia, jaqueta, boné, bota)...",
+      "marcas.search_clear": "Limpar",
 
       "marcas.menu_modes": "SEÇÃO DA PÁGINA:",
       "filter.menu_label": "FILTRAR CATEGORIA:",
@@ -192,7 +193,8 @@
       "marcas.tab_catalog": "CATAL0G (149)",
       "marcas.tab_quiz": "INTL → BR QU1Z",
       "marcas.tab_collections": "C0LL3CTI0NS & F1T LAB",
-      "marcas.search_placeholder": "Search brand or @instagram...",
+      "marcas.search_placeholder": "Search brand, @instagram, or piece (e.g. skirt, jacket, cap, boots)...",
+      "marcas.search_clear": "Clear",
 
       "marcas.menu_modes": "PAGE SECTION:",
       "filter.menu_label": "CATEGORY FILTER:",
