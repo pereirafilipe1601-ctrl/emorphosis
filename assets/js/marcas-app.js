@@ -991,8 +991,8 @@
       if (activeGarment === "all") {
         garmentStatusEl.textContent =
           lang === "en"
-            ? `${visible} brand(s) shown`
-            : `${visible} marca(s) exibida(s)`;
+            ? `${visibleCount} brand(s) shown`
+            : `${visibleCount} marca(s) exibida(s)`;
       } else {
         const activeBtn = document.querySelector(`.garment-pill[data-garment="${activeGarment}"]`);
         const lbl = activeBtn
@@ -1000,8 +1000,8 @@
           : activeGarment.toUpperCase();
         garmentStatusEl.textContent =
           lang === "en"
-            ? `${visible} brand(s) with ${lbl}`
-            : `${visible} marca(s) com ${lbl}`;
+            ? `${visibleCount} brand(s) with ${lbl}`
+            : `${visibleCount} marca(s) com ${lbl}`;
       }
     }
     if (garmentClearBtn) {
