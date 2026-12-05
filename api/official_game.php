@@ -39,6 +39,17 @@ $usersFile   = $storageDir . '/users.json';
 $authSecret  = emorphosis_runtime_secret('USER_AUTH_SECRET');
 $gameSecret  = hash_hmac('sha256', 'emorphosis_official_game_hmac_v1', $authSecret);
 $adminSecret = trim((string)emorphosis_config('ADMIN_DROP_TOKEN', ''));
+$OG_ENGINE_VER = '20261205g';
+
+function og_approved_world_from_state(array $state): array {
+    $approved = [];
+    foreach (($state['mutations'] ?? []) as $m) {
+        if (!is_array($m)) continue;
+        if ((string)($m['status'] ?? 'approved') !== 'approved') continue;
+        $approved[] = $m;
+    }
+    return og_compute_world_state($approved);
+}
 
 function og_make_user_token(string $email, string $secret): string {
     return hash_hmac('sha256', strtolower(trim($email)) . '|emorphosis_user_v1', $secret);
@@ -1268,6 +1279,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
 
     echo json_encode([
         'ok'                => true,
+        'engine_ver'        => $OG_ENGINE_VER,
         'leaderboard'       => $publicBoard,
         'world'             => $world,
         'mutations_count'   => count($approvedMutations),
@@ -1535,7 +1547,13 @@ if ($action === 'moderate') {
         }
     }
     if ($updated) og_save_state($stateFile, $state);
-    echo json_encode(['ok' => true, 'updated' => $updated, 'decision' => $decision]);
+    echo json_encode([
+        'ok'         => true,
+        'engine_ver' => $OG_ENGINE_VER,
+        'updated'    => $updated,
+        'decision'   => $decision,
+        'world'      => og_approved_world_from_state($state),
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     exit;
 }
 
@@ -1573,7 +1591,12 @@ if ($action === 'delete_chat') {
         }
     }
     if ($deleted) og_save_state($stateFile, $state);
-    echo json_encode(['ok' => true, 'deleted' => $deleted]);
+    echo json_encode([
+        'ok'         => true,
+        'engine_ver' => $OG_ENGINE_VER,
+        'deleted'    => $deleted,
+        'world'      => og_approved_world_from_state($state),
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     exit;
 }
 
@@ -1788,6 +1811,7 @@ if ($action === 'mutate_chat') {
 
     echo json_encode([
         'ok'                => true,
+        'engine_ver'        => $OG_ENGINE_VER,
         'id'                => $entry['id'],
         'seq_num'           => $nextSeq,
         'status'            => $status,
@@ -1799,6 +1823,7 @@ if ($action === 'mutate_chat') {
         'effect_label'      => $mutation['label'],
         'wall_tag'          => $wallTag,
         'text_zone'         => $textZone,
+        'world'             => og_approved_world_from_state($state),
         'user_posted_today' => !$isModerator,
         'message'           => $msg,
     ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);

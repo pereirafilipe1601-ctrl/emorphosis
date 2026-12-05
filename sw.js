@@ -3,7 +3,7 @@
  * - CSS/JS/JSON/Imagens leves: Stale-While-Revalidate (carregamento instantâneo + atualização em segundo plano)
  * - Vídeos (.mp4) / Range requests / POST: sempre direto da rede (nunca quebra streaming 206)
  */
-const CACHE_NAME = "emorphosis-pwa-v18";
+const CACHE_NAME = "emorphosis-pwa-v20";
 const PRECACHE_URLS = [
   "/offline.html",
   "/manifest.webmanifest",
@@ -27,6 +27,29 @@ self.addEventListener("activate", (event) => {
     )
   );
   self.clients.claim();
+});
+
+self.addEventListener("message", (event) => {
+  const msg = event.data || {};
+  if (msg.type === "FLUSH_GAME_CACHE") {
+    event.waitUntil(
+      caches.keys().then((keys) =>
+        Promise.all(
+          keys.map((k) =>
+            caches.open(k).then((cache) =>
+              cache.keys().then((reqs) =>
+                Promise.all(
+                  reqs
+                    .filter((r) => /\.(js|css|html|php)(\?|$)/i.test(new URL(r.url).pathname) || new URL(r.url).pathname === "/")
+                    .map((r) => cache.delete(r))
+                )
+              )
+            )
+          )
+        )
+      ).catch(() => {})
+    );
+  }
 });
 
 self.addEventListener("fetch", (event) => {
@@ -76,8 +99,24 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Assets estáticos (CSS, JS, JSON, imagens): Stale-While-Revalidate
-  if (/\.(css|js|json|png|jpg|jpeg|webp|svg|woff2?)(\?|$)/i.test(url.pathname)) {
+  // Scripts JS & CSS: Network-First para refletir mutações e atualizações na hora!
+  if (/\.(js|css)(\?|$)/i.test(url.pathname)) {
+    event.respondWith(
+      fetch(req, { cache: "no-store" })
+        .then((res) => {
+          if (res && res.status === 200) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
+
+  // Imagens / JSON / fontes: Stale-While-Revalidate
+  if (/\.(json|png|jpg|jpeg|webp|svg|woff2?)(\?|$)/i.test(url.pathname)) {
     event.respondWith(
       caches.match(req).then((cached) => {
         const networkFetch = fetch(req)

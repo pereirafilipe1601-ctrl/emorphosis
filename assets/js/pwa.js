@@ -2,10 +2,15 @@
 (function () {
   "use strict";
 
-  // 1. Registra o Service Worker
+  // 1. Registra o Service Worker sempre buscando a versão mais recente (sem cache HTTP)
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
-      navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(function () {});
+      navigator.serviceWorker
+        .register("/sw.js?v=20261205h", { scope: "/", updateViaCache: "none" })
+        .then(function (reg) {
+          if (reg && typeof reg.update === "function") reg.update().catch(function () {});
+        })
+        .catch(function () {});
     });
   }
 

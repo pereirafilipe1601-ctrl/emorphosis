@@ -11,7 +11,8 @@
 (function () {
   "use strict";
 
-  if (window.EmorphosisOfficialGame) return;
+  const ENGINE_VER = "20261205g";
+  if (window.EmorphosisOfficialGame && window.EmorphosisOfficialGame.version === ENGINE_VER) return;
 
   const SESSION_KEY       = "emorphosis_user_session_v1";
   const ADMIN_STORAGE_KEY = "emorphosis_admin_token_v1";
@@ -1246,18 +1247,27 @@
             b.addEventListener("click", async () => {
               const mid = b.getAttribute("data-og-del");
               const sNow = getSession();
-              await fetch(getApiUrl("api/official_game.php"), {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                  action: "delete_chat",
-                  mutation_id: mid,
-                  author_email: sNow ? sNow.email : "",
-                  author_token: sNow ? sNow.token : "",
-                  admin_token: getAdminToken()
-                })
-              }).catch(() => {});
-              fetchServerState();
+              try {
+                const delRes = await fetch(getApiUrl("api/official_game.php"), {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  cache: "no-store",
+                  body: JSON.stringify({
+                    action: "delete_chat",
+                    mutation_id: mid,
+                    author_email: sNow ? sNow.email : "",
+                    author_token: sNow ? sNow.token : "",
+                    admin_token: getAdminToken()
+                  })
+                });
+                const delData = await delRes.json().catch(() => null);
+                if (delData && delData.world) {
+                  serverState.world = delData.world;
+                  renderServerStateUI();
+                }
+              } catch (_) {}
+              await flushClientCachesAndSw();
+              await fetchServerState();
             });
           });
         }
@@ -1297,25 +1307,86 @@
             mb.addEventListener("click", async () => {
               mb.disabled = true;
               const sNow = getSession();
-              await fetch(getApiUrl("api/official_game.php"), {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                  action: "moderate",
-                  mutation_id: mb.getAttribute("data-og-mid"),
-                  decision: mb.getAttribute("data-og-mod"),
-                  author_email: sNow ? sNow.email : "",
-                  author_token: sNow ? sNow.token : "",
-                  admin_token: getAdminToken()
-                })
-              }).catch(() => {});
-              fetchServerState();
+              try {
+                const modRes = await fetch(getApiUrl("api/official_game.php"), {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  cache: "no-store",
+                  body: JSON.stringify({
+                    action: "moderate",
+                    mutation_id: mb.getAttribute("data-og-mid"),
+                    decision: mb.getAttribute("data-og-mod"),
+                    author_email: sNow ? sNow.email : "",
+                    author_token: sNow ? sNow.token : "",
+                    admin_token: getAdminToken()
+                  })
+                });
+                const modData = await modRes.json().catch(() => null);
+                if (modData && modData.world) {
+                  serverState.world = modData.world;
+                  renderServerStateUI();
+                }
+              } catch (_) {}
+              await flushClientCachesAndSw();
+              await fetchServerState();
             });
           });
         } else {
           modBox.hidden = true;
         }
       }
+    }
+
+    async function flushClientCachesAndSw() {
+      try {
+        if ("caches" in window) {
+          const keys = await window.caches.keys();
+          await Promise.all(
+            keys.map(async (k) => {
+              const cache = await window.caches.open(k);
+              const reqs = await cache.keys();
+              await Promise.all(
+                reqs
+                  .filter((r) => {
+                    try {
+                      const p = new URL(r.url).pathname;
+                      return /\.(js|css|html|php)(\?|$)/i.test(p) || p === "/";
+                    } catch (_) {
+                      return false;
+                    }
+                  })
+                  .map((r) => cache.delete(r))
+              );
+            })
+          );
+        }
+      } catch (_) {}
+      try {
+        if ("serviceWorker" in navigator) {
+          if (navigator.serviceWorker.controller) {
+            navigator.serviceWorker.controller.postMessage({ type: "FLUSH_GAME_CACHE" });
+          }
+          const regs = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(regs.map((reg) => reg.update().catch(() => {})));
+        }
+      } catch (_) {}
+    }
+
+    let hotReloadingEngine = false;
+    function hotReloadNewerEngine(newVer, reopenTab) {
+      if (hotReloadingEngine || !newVer || newVer === ENGINE_VER) return;
+      hotReloadingEngine = true;
+      const oldScript = document.querySelector('script[src*="official-game.js"]');
+      if (oldScript) oldScript.remove();
+      const s = document.createElement("script");
+      s.src = getApiUrl(`assets/js/official-game.js?v=${encodeURIComponent(newVer)}&_t=${Date.now()}`);
+      s.onload = () => {
+        if (window.EmorphosisOfficialGame && typeof window.EmorphosisOfficialGame.open === "function") {
+          closeApp();
+          window.EmorphosisOfficialGame.open(reopenTab || activeSideTab);
+        }
+      };
+      document.body.appendChild(s);
     }
 
     async function fetchServerState() {
@@ -1327,12 +1398,17 @@
       }
       const adm = getAdminToken();
       if (adm) params.set("admin_token", adm);
+      params.set("_t", String(Date.now()));
       try {
         const res = await fetch(getApiUrl("api/official_game.php?" + params.toString()), { cache: "no-store" });
         const data = await res.json();
         if (data && data.ok) {
           serverState = data;
           renderServerStateUI();
+          if (data.engine_ver && data.engine_ver !== ENGINE_VER) {
+            await flushClientCachesAndSw();
+            hotReloadNewerEngine(data.engine_ver, activeSideTab);
+          }
         }
       } catch (_) {
         renderServerStateUI();
@@ -1361,9 +1437,10 @@
       if (drConfirmBtn) drConfirmBtn.disabled = true;
       if (fbEl) { fbEl.textContent = "Aplicando metamorfose após revisão dupla..."; fbEl.className = "form-feedback"; }
       try {
-        const res = await fetch(getApiUrl("api/official_game.php"), {
+        const res = await fetch(getApiUrl("api/official_game.php?_t=" + Date.now()), {
           method: "POST",
           headers: { "Content-Type": "application/json" },
+          cache: "no-store",
           body: JSON.stringify(Object.assign({}, payload, { action: "mutate_chat", double_check_confirmed: true }))
         });
         const data = await res.json();
@@ -1377,6 +1454,12 @@
             el.classList.toggle("is-selected", idx === 0);
             el.setAttribute("aria-selected", idx === 0 ? "true" : "false");
           });
+          // Atualiza o cache do navegador/SW e aplica o novo estado do mundo IMEDIATAMENTE!
+          await flushClientCachesAndSw();
+          if (data.world) {
+            serverState.world = data.world;
+            renderServerStateUI();
+          }
           const isHeld = Boolean(data.flagged || data.logical_review);
           if (fbEl) {
             fbEl.textContent = data.message || "Mutação enviada!";
@@ -1387,6 +1470,10 @@
             triggerBannerToast("🧬 METAMORFOSE APLICADA!", data.effect_label || "Mundo alterado ao vivo!");
           } else if (data.logical_review) {
             triggerBannerToast("🧠 2ª REVISÃO TÉCNICA PENDENTE", "1ª Ética aprovada! Aguardando confirmação técnica antes de ir ao vivo.");
+          }
+          if (data.engine_ver && data.engine_ver !== ENGINE_VER) {
+            hotReloadNewerEngine(data.engine_ver, "mutate");
+            return;
           }
           await fetchServerState();
         } else {
@@ -4330,6 +4417,7 @@
   }
 
   window.EmorphosisOfficialGame = {
+    version: ENGINE_VER,
     open: openOfficialEmorphosisGame
   };
 })();

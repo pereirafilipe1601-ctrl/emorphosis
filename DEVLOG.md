@@ -26,7 +26,10 @@ Mantido separado do [GEMINI.md](./GEMINI.md) para respeitar o limite de `24.000`
   - Novos efeitos de mundo: `road_fire_on` (fogo/lava no asfalto), `meteors_on` (chuva de meteoros com aviso vermelho), `snow_on` (nevasca + telhados nevados), `helicopters_on` (helicópteros com holofotes volumétricos), `aurora_on` (aurora cyber) e `quake_on` (terremotos).
   - Novos poderes: `power_fire` (chamas com dano contínuo 🔥), `power_lightning` (raio em cadeia ⚡) e `power_slowmo` (Crono-Reflexo / bullet time ⏱️).
   - Parser V5 (`parsed_v5`) com descrição automática das mecânicas na **2ª Revisão Técnica** e correção do bug `finishCombatOrSpawnBoss()` → `finishCombatOrBoss()`.
-- Atualizados `ASSET_VER` para `20261205e`, loader em `assets/js/auth-user.js` (`official-game.js?v=20261205e`) e `sw.js` (`emorphosis-pwa-v18`).
+- **Auto-atualização de cache em tempo real no Chat Mutante (`20261205g`/`h`):**
+  - Corrigido gargalo de CDN/PWA: `/sw.js` sem query estava preso no cache de 7 dias (`max-age=604800`, `emorphosis-pwa-v1`) na Hostinger; agora [pwa.js](file:///c:/Users/trsha/.gemini/antigravity/scratch/emorphosis/assets/js/pwa.js) registra `/sw.js?v=20261205h` com `updateViaCache: "none"`, [.htaccess](file:///c:/Users/trsha/.gemini/antigravity/scratch/emorphosis/.htaccess) aplica `no-cache, no-store, must-revalidate` em `sw.js`, `official-game.js`, `auth-user.js` e `pwa.js`, e [sw.js](file:///c:/Users/trsha/.gemini/antigravity/scratch/emorphosis/sw.js) (`emorphosis-pwa-v20`) serve `.js`/`.css` em **Network-First** + aceita mensagem `FLUSH_GAME_CACHE`.
+  - Ao enviar, moderar ou excluir qualquer mutação, `api/official_game.php` devolve `world` + `engine_ver` na própria resposta e `official-game.js` limpa o cache do navegador/SW (`flushClientCachesAndSw()`), aplica `data.world` instantaneamente no canvas, faz hot-reload automático do motor se houver versão mais nova e força `&_t=Date.now()` nos `GET` de estado.
+- Atualizados `ASSET_VER` para `20261205g`, `pwa.js?v=20261205h`, `auth-user.js?v=20261205g` e `sw.js` (`emorphosis-pwa-v20`).
 
 ### Contexto / Porquê
 - Transformar os pedidos do Chat Mutante de ajustes puramente cosméticos em mudanças profundas de jogabilidade, combate e ambientação viva para tornar as partidas muito mais divertidas e recompensadoras.

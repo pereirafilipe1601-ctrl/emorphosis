@@ -1698,7 +1698,7 @@
   if (!window.__EMORPHOSIS_AUTH_LOADED__ && !document.querySelector('script[src*="auth-user.js"]')) {
     const authScript = document.createElement("script");
     const isSubdir = (window.location.pathname || "").includes("/sonhos/") || (window.location.pathname || "").includes("/usuarios/");
-    authScript.src = (isSubdir ? "../" : "") + "assets/js/auth-user.js?v=20261203t";
+    authScript.src = (isSubdir ? "../" : "") + "assets/js/auth-user.js?v=20261205g";
     authScript.defer = true;
     document.head.appendChild(authScript);
   }

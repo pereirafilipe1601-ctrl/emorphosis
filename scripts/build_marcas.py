@@ -23,7 +23,7 @@ UNLINKED_DIR = ROOT / "database" / "imagens_sem_link"
 PRICE_PATH = ROOT / "database" / "brand_prices.json"
 LOCATION_PATH = ROOT / "database" / "brand_locations.json"
 GARMENTS_PATH = ROOT / "database" / "garments_catalog.json"
-ASSET_VER = "20261205e"
+ASSET_VER = "20261205g"
 
 GARMENT_SPECS = [
     ("saia", "SAIA", "garment.saia"),
