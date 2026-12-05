@@ -641,7 +641,7 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
         'corvo|passaro|ave|crow|drone|aliado|pet|robozinho|mini|companheiro|' .
         'predio|predios|edificio|edificios|arranha|skyline|torre|torres|fundos|fundo|atras|tras|ceu|ceus|outdoor|outdoors|telao|teloes|letreiro|letreiros|placa|placas|horizonte|topo|nuvem|nuvens|chao|asfalto|pista|estrada|calcada|pedaco|pedacos|parte|partes|trecho|trechos|buraco|buracos|fenda|fendas|cratera|crateras|abismo|quebrad\w*|inteira|completa|conserta|consertar|muro|muros|parede|paredes|beco|graffiti|grafite|pichacao|rua|ruas|cidade|cenario|cena|mundo|jogo|fase|setor|' .
         'escreva|escreve|escrever|escrevi|pinta|pinte|pintar|picha|piche|pichar|grafita|grafitar|escrito|dizendo|frase|texto|textos|frases|mensagem|stencil|acida|' .
-        'coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|tira|tire|tirar|tirando|remove|remover|apaga|apagar|limpa|limpar|deixa|deixe|muda|mude|troca|troque|ativa|ativo|ativar|desativa|desativar|liga|ligar|desliga|desligar|para|parar|aumenta|diminui|mais|menos|sem|com|paleta|tema|cor|cores|ritmo|velocidade|efeito|modo|estilo|dobro|normal|padrao|' .
+        'coloca|coloque|colocar|bota|bote|botar|poe|ponha|adiciona|adicione|adicionar|tira|tire|tirar|tirando|remove|remover|apaga|apagar|limpa|limpar|deixa|deixe|deixar|muda|mude|mudar|troca|troque|trocar|faz|faca|fazer|cria|crie|criar|ativa|ativo|ativar|desativa|desativar|liga|ligar|desliga|desligar|para|parar|aumenta|aumentar|diminui|diminuir|mais|menos|sem|com|paleta|tema|cor|cores|ritmo|velocidade|efeito|modo|estilo|dobro|normal|padrao|' .
         'quero|queria|pode|podia|poderia|gostaria|manda|mandar|fica|ficar|ter|tenha|agora|hoje|aqui|todo|toda|todos|todas|' .
         'o|a|os|as|um|uma|uns|umas|no|na|nos|nas|do|da|dos|das|de|em|pra|pro|por|pelo|pela|ao|aos|e|ou|mas|que|se|tudo|bem|muito|pouco|favor|pfv|me|emorphosis' .
     ')\b/u';
@@ -696,7 +696,7 @@ function og_parse_metamorphosis(string $rawText, string $explicitPreset = 'auto'
     return [
         'key'                  => $effects[0],
         'effects'              => $effects,
-        'label'                => implode(' + ', array_slice($labels, 0, 3)),
+        'label'                => implode(' + ', array_slice($labels, 0, 5)),
         'clean_text'           => $cleanText,
         'text_zone'            => $cleanText !== '' ? ($textZone !== '' ? $textZone : 'street_wall') : '',
         'needs_logical_review' => $needsReview,

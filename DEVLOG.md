@@ -117,7 +117,9 @@ Mantido separado do [GEMINI.md](./GEMINI.md) para respeitar o limite de `24.000`
 **Arquivos principais:** `database/marcas.txt`, `database/brand_prices.json`, `database/brand_locations.json`, `scripts/build_marcas.py`, `m4rcas.html`, `assets/data/marcas.json`, `c0mun1dad3.html`, `c4l3ndar10.html`, `assets/js/calendar-owner.js`, `api/drops_submit.php`, `api/official_game.php`, `assets/js/official-game.js`, `jogo/index.html`, `assets/js/main.js`, `assets/js/marcas-app.js`, `assets/js/marca-profile.js`, `assets/js/auth-user.js`
 
 ### O que mudou
-- **C0MUN1DAD3 (`c0mun1dad3.html`)**: validada a integração completa da integrante `#016 // MILE BOTTEGA` (`@mile.bot_`), miniatura WebP, CSS da grade e ausência de regressões.
+- **C0MUN1DAD3 (`c0mun1dad3.html`, `sw.js`, `assets/img/comunidade/milebot_hq_1..6.jpg` + `thumbs/*.webp`)**:
+  - Corrigido cache-busting de `assets/css/style.css` (`?v=20261205c`) em todos os HTMLs e `sw.js` (`emorphosis-pwa-v16`) para evitar que browsers/CDN servissem o CSS antigo sem `.community-slot-16` (que fazia o slot #16 flutuar em `x:0, y:0` sobre o slot #1 do System Studios).
+  - Atualizada a ficha completa de `#016 // MILE BOTTEGA` (`@mile.bot_` — Milena Bottega, Fashion Designer SP/CWB, criadora da `@marca.01_` zero waste, TCC Nota Máxima USP publicado na Revista E&S) em PT e EN, adicionando 6 trabalhos reais em alta resolução (`milebot_hq_1..6.jpg`) com miniaturas WebP e links diretos para os posts no Instagram.
 - **M4RCAS (`scripts/build_marcas.py`, `database/*`, `m4rcas.html`, `assets/data/marcas.json`, `assets/js/marcas-app.js`, `assets/js/i18n.js`)**:
   - Realizada varredura completa das 151 marcas (perfis do Instagram, miniaturas visuais e URLs de loja).
   - Confirmada a presença de `@scorpy__________`, `@sv.archive_____________` e `@halfoz.com.br` com logos, preços e localizações.
