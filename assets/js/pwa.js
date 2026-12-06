@@ -6,7 +6,7 @@
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", function () {
       navigator.serviceWorker
-        .register("/sw.js?v=20261205h", { scope: "/", updateViaCache: "none" })
+        .register("/sw.js?v=20261205i", { scope: "/", updateViaCache: "none" })
         .then(function (reg) {
           if (reg && typeof reg.update === "function") reg.update().catch(function () {});
         })

@@ -1694,13 +1694,22 @@
     }
   }
 
-  // Carrega automaticamente o controlador global de Login Google, Perfil & Notificações de Novas Marcas
-  if (!window.__EMORPHOSIS_AUTH_LOADED__ && !document.querySelector('script[src*="auth-user.js"]')) {
+  // Carrega automaticamente o controlador global de Login Google, Perfil & Jogo Oficial
+  // Aguarda o HTML ser parseado (DOMContentLoaded) para nunca competir com <script src="...auth-user.js"> da página!
+  function ensureGlobalAuthScript() {
+    if (window.__EMORPHOSIS_AUTH_LOADED__ || document.querySelector('script[src*="auth-user.js"]')) {
+      return;
+    }
     const authScript = document.createElement("script");
     const isSubdir = (window.location.pathname || "").includes("/sonhos/") || (window.location.pathname || "").includes("/usuarios/");
-    authScript.src = (isSubdir ? "../" : "") + "assets/js/auth-user.js?v=20261205g";
+    authScript.src = (isSubdir ? "../" : "") + "assets/js/auth-user.js?v=20261205i";
     authScript.defer = true;
     document.head.appendChild(authScript);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", ensureGlobalAuthScript, { once: true });
+  } else {
+    ensureGlobalAuthScript();
   }
 
   // ==========================================================================

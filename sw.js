@@ -3,7 +3,7 @@
  * - CSS/JS/JSON/Imagens leves: Stale-While-Revalidate (carregamento instantâneo + atualização em segundo plano)
  * - Vídeos (.mp4) / Range requests / POST: sempre direto da rede (nunca quebra streaming 206)
  */
-const CACHE_NAME = "emorphosis-pwa-v20";
+const CACHE_NAME = "emorphosis-pwa-v21";
 const PRECACHE_URLS = [
   "/offline.html",
   "/manifest.webmanifest",

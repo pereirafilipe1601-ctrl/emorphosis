@@ -11,7 +11,7 @@
 (function () {
   "use strict";
 
-  const ENGINE_VER = "20261205g";
+  const ENGINE_VER = "20261205i";
   if (window.EmorphosisOfficialGame && window.EmorphosisOfficialGame.version === ENGINE_VER) return;
 
   const SESSION_KEY       = "emorphosis_user_session_v1";
@@ -3692,20 +3692,20 @@
               ctx.fillRect((sx - sr * 0.5) | 0, (sy - sr * 0.5) | 0, sr | 0, sr | 0);
             }
 
-            // Labaredas pixel-art em 3 camadas ao longo de todo o telhado!
-            const step = 14;
-            for (let lx = bx + 4; lx < bx + b.w - 8; lx += step) {
+            // Labaredas pixel-art em 3 camadas + núcleo branco-amarelo de alto contraste (visível até na paleta vermelha!)
+            const step = 13;
+            for (let lx = bx + 3; lx < bx + b.w - 7; lx += step) {
               const wave = Math.sin(worldClock * 13 + lx * 0.18 + bi * 2.1);
-              const fh = 18 + ((lx * 7 + bi * 13) % 16) + wave * 7;
-              // Camada externa vermelha
-              ctx.fillStyle = "#ff2e00";
-              ctx.fillRect(lx | 0, (by - fh) | 0, 12, (fh + 4) | 0);
-              // Camada média laranja
-              ctx.fillStyle = "#ff8200";
-              ctx.fillRect((lx + 2) | 0, (by - fh * 0.72) | 0, 8, (fh * 0.72 + 2) | 0);
-              // Núcleo amarelo vivo
-              ctx.fillStyle = "#ffe54d";
-              ctx.fillRect((lx + 4) | 0, (by - fh * 0.4) | 0, 4, (fh * 0.4 + 1) | 0);
+              const fh = 22 + ((lx * 7 + bi * 13) % 18) + wave * 8;
+              // Camada externa vermelha/laranja
+              ctx.fillStyle = "#ff3b00";
+              ctx.fillRect(lx | 0, (by - fh) | 0, 12, (fh + 5) | 0);
+              // Camada média laranja dourado
+              ctx.fillStyle = "#ff9900";
+              ctx.fillRect((lx + 2) | 0, (by - fh * 0.75) | 0, 8, (fh * 0.75 + 3) | 0);
+              // Núcleo amarelo-branco brilhante
+              ctx.fillStyle = "#fff380";
+              ctx.fillRect((lx + 4) | 0, (by - fh * 0.44) | 0, 4, (fh * 0.44 + 1) | 0);
             }
 
             // Chamas saindo das janelas superiores!

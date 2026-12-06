@@ -39,7 +39,7 @@ $usersFile   = $storageDir . '/users.json';
 $authSecret  = emorphosis_runtime_secret('USER_AUTH_SECRET');
 $gameSecret  = hash_hmac('sha256', 'emorphosis_official_game_hmac_v1', $authSecret);
 $adminSecret = trim((string)emorphosis_config('ADMIN_DROP_TOKEN', ''));
-$OG_ENGINE_VER = '20261205g';
+$OG_ENGINE_VER = '20261205i';
 
 function og_approved_world_from_state(array $state): array {
     $approved = [];
