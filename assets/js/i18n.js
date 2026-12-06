@@ -152,17 +152,33 @@
       "cal.link_ph": "Link do post / anúncio do drop (opcional)",
       "cal.submit_btn": "ENVIAR PARA O RADAR",
 
-      "sobre.kicker": "MANIFESTO & CONEXÃO NACIONAL",
-      "sobre.title": "EMORPHOSIS — Ecossistema da Moda Independente Brasileira",
+      "sobre.kicker": "MANIFESTO · UNIÃO & COMUNIDADE",
+      "sobre.title": "EMORPHOSIS — Um Só Lugar Para Toda a Cena Independente",
       "sobre.p1":
-        "A Emorphosis nasceu para catalogar, conectar e amplificar marcas independentes, ateliês autorais e criadores experimentais de todo o Brasil em uma única plataforma viva.",
+        "A Emorphosis nasceu de uma convicção simples e verdadeira: ninguém deveria precisar caminhar sozinho para fazer sua arte existir. Criamos este espaço para ajudar o próximo, dar voz a quem produz com alma e aproximar marcas independentes, artistas, ateliês e pessoas apaixonadas pela cultura autoral em um só lugar.",
       "sobre.p2":
-        "Nossa meta é consolidar a Emorphosis entre as 5 principais plataformas e referências de moda independente do Brasil — conectando referências globais à produção autoral brasileira, organizando o calendário de drops e criando ferramentas interativas de descoberta.",
-      "sobre.stat1_label": "Marcas Brasileiras Catalogadas",
-      "sobre.stat2_label": "Polos Criativos (BR + UK)",
-      "sobre.stat3_label": "Meta de Referência Nacional",
+        "Mais do que um catálogo, somos uma ponte construída na união. Quando juntamos criadores de todos os cantos do Brasil — sem panelinhas, sem barreiras e sem competir por espaço — transformamos corres individuais em uma rede viva onde cada pessoa fortalece a outra.",
+      "sobre.p3":
+        "Ajudar a comunidade é o coração de tudo o que fazemos aqui: mapear marcas do país inteiro, organizar lançamentos, abrir espaço para novos nomes e construir ferramentas gratuitas de descoberta para que a moda e a arte independente brasileira cresçam juntas.",
+      "sobre.stat1_label": "Marcas Brasileiras Reunidas",
+      "sobre.stat2_label": "Cidades Conectadas (BR + UK)",
+      "sobre.stat3_val": "1 COMUNIDADE",
+      "sobre.stat3_label": "União, Apoio & Troca Real",
+      "sobre.phil_kicker": "NOSSA FILOSOFIA",
+      "sobre.phil_title": "Por Que Existimos",
+      "sobre.pil1_title": "Ajudar o Próximo",
+      "sobre.pil1_desc":
+        "Acreditamos que talento existe em cada esquina do Brasil, mas visibilidade nem sempre chega de forma justa. Estender a mão, divulgar quem está começando e abrir portas é a base real de uma cena forte.",
+      "sobre.pil2_title": "Juntar Todos em Um Só Lugar",
+      "sobre.pil2_desc":
+        "Marcas, estilistas, fotógrafos, artistas visuais e quem valoriza criação autoral não precisam viver espalhados em bolhas distantes. Reunimos toda essa energia em uma casa aberta, viva e acessível.",
+      "sobre.pil3_title": "União Que Move a Comunidade",
+      "sobre.pil3_desc":
+        "Trocamos a lógica individualista pela força do coletivo. Quando a comunidade compartilha referências, apoia lançamentos e caminha lado a lado, o que era um sonho isolado vira movimento.",
       "sobre.team_kicker": "NÚCLEO CRIATIVO & OPERACIONAL",
       "sobre.team_title": "Equipe Emorphosis",
+      "sobre.team_intro":
+        "Pessoas de diferentes cidades unidas pelo mesmo propósito: manter esse espaço vivo, colaborativo e sempre de portas abertas para fortalecer quem cria.",
       "sobre.role_giovane":
         "Implementação de features no site, arquitetura web e filtros interativos Gringa → BR.",
       "sobre.role_kimura":
@@ -326,17 +342,33 @@
       "cal.link_ph": "Instagram post / drop link (optional)",
       "cal.submit_btn": "SEND TO RADAR",
 
-      "sobre.kicker": "MANIFESTO & NATIONAL SCENE",
-      "sobre.title": "EMORPHOSIS — Brazilian Independent Fashion Ecosystem",
+      "sobre.kicker": "MANIFESTO · UNITY & COMMUNITY",
+      "sobre.title": "EMORPHOSIS — One Home for the Entire Independent Scene",
       "sobre.p1":
-        "Emorphosis was built to catalog, connect, and amplify independent labels, artisanal ateliers, and experimental designers from across Brazil in one living platform.",
+        "Emorphosis was born from a simple, honest conviction: no one should have to walk alone to bring their art into the world. We built this space to help one another, give a voice to people creating with soul, and bring independent labels, artists, ateliers, and fans of original culture together in one place.",
       "sobre.p2":
-        "Our goal is to establish Emorphosis among the top 5 independent fashion platforms and references in Brazil — bridging global references with local artisanal creation, tracking drops, and building interactive discovery tools.",
-      "sobre.stat1_label": "Cataloged Brazilian Brands",
-      "sobre.stat2_label": "Creative Hubs (BR + UK)",
-      "sobre.stat3_label": "National Platform Vision",
+        "More than a directory, we are a bridge built on unity. When we gather creators from every corner of Brazil — without gatekeeping, cliques, or competition for space — individual journeys become a living network where everyone lifts each other up.",
+      "sobre.p3":
+        "Supporting the community is at the heart of everything we do: mapping brands nationwide, organizing drop calendars, making room for emerging voices, and building free discovery tools so Brazilian independent fashion and art grow together.",
+      "sobre.stat1_label": "Brazilian Brands United",
+      "sobre.stat2_label": "Connected Cities (BR + UK)",
+      "sobre.stat3_val": "1 COMMUNITY",
+      "sobre.stat3_label": "Unity, Support & Real Exchange",
+      "sobre.phil_kicker": "OUR PHILOSOPHY",
+      "sobre.phil_title": "Why We Exist",
+      "sobre.pil1_title": "Helping One Another",
+      "sobre.pil1_desc":
+        "We believe talent lives on every corner of Brazil, even when visibility isn't distributed fairly. Lending a hand, amplifying emerging creators, and opening doors is the real foundation of a strong scene.",
+      "sobre.pil2_title": "Bringing Everyone Together",
+      "sobre.pil2_desc":
+        "Labels, designers, photographers, visual artists, and people who love independent craft don't need to stay scattered in isolated bubbles. We gather all that energy inside one open, living, accessible home.",
+      "sobre.pil3_title": "Unity That Moves the Community",
+      "sobre.pil3_desc":
+        "We trade individualism for collective strength. When a community shares references, supports each other's drops, and walks side by side, what started as a solitary dream becomes a movement.",
       "sobre.team_kicker": "CREATIVE & TECH COLLECTIVE",
       "sobre.team_title": "Emorphosis Team",
+      "sobre.team_intro":
+        "People across different cities united by the same purpose: keeping this space alive, collaborative, and always open-armed to uplift everyone who creates.",
       "sobre.role_giovane":
         "Website feature engineering, web architecture, and interactive Intl → BR filter systems.",
       "sobre.role_kimura":

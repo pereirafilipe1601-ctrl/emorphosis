@@ -7,6 +7,21 @@ Mantido separado do [GEMINI.md](./GEMINI.md) para respeitar o limite de `24.000`
 
 ---
 
+## [2026-12-05] — Novo Manifesto na Aba S0BR3 (União & Comunidade) + Localizações da Equipe
+**Responsável:** Equipe Emorphosis (+ Antigravity)
+**Arquivos principais:** `s0br3.html`, `assets/js/i18n.js`, `assets/css/style.css`, `assets/js/pwa.js`, `sw.js`
+
+### O que mudou
+- Reescrito o manifesto da aba `S0BR3` (PT e EN em `s0br3.html` e `assets/js/i18n.js`) destacando a filosofia de **ajudar o próximo**, **juntar todas as pessoas em um só lugar**, **união do projeto** e **fortalecimento da comunidade independente**.
+- Adicionada a seção **NOSSA FILOSOFIA — Por Que Existimos** com 3 cards em grade responsiva (`.sobre-pillars-grid` / `.sobre-pillar-card` em `assets/css/style.css`): `01 // Ajudar o Próximo`, `02 // Juntar Todos em Um Só Lugar` e `03 // União Que Move a Comunidade`.
+- Adicionadas as localizações na equipe: **`lipesanst` (`Curitiba · PR`)** e **`C6ut6` (`Minas Gerais · MG`)**, além de introdução coletiva para a equipe e limpeza dos links de topo para `/`.
+- Atualizados cache-busting (`20261205j`) e `sw.js` (`emorphosis-pwa-v22`).
+
+### Contexto / Porquê
+- Refletir com autenticidade na página `S0BR3` o propósito humano e comunitário da Emorphosis e completar as cidades de origem de todos os integrantes do núcleo.
+
+---
+
 ## [2026-12-05] — Motor de Metamorfose V5 no Chat Mutante (Aliados de Combate, 4 Bosses com Mecânicas Únicas e Cenário Dinâmico)
 **Responsável:** Equipe Emorphosis (+ Antigravity)
 **Arquivos principais:** `api/official_game.php`, `assets/js/official-game.js`, `assets/js/auth-user.js`, `scripts/build_marcas.py`, `sw.js`, `index.html`, `m4rcas.html`
